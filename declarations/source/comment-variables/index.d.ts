@@ -1,361 +1,361 @@
 export declare const errors: {
-    input: {
-        "messages": {
-            "configPathSupposedToBeString": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBESTRING";
-                "value": "`configPath` is supposed to be a string.";
+    readonly input: {
+        readonly messages: {
+            readonly configPathSupposedToBeString: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBESTRING";
+                readonly value: "`configPath` is supposed to be a string.";
             };
-            "configPathSupposedToBeDotJs": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEDOTJS";
-                "value": "`configPath` is supposed to be strictly JavaScript (`.js` only).";
+            readonly configPathSupposedToBeDotJs: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEDOTJS";
+                readonly value: "`configPath` is supposed to be strictly JavaScript (`.js` only).";
             };
-            "configPathSupposedToBeAbsolute": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEABSOLUTE";
-                "value": "`configPath` is supposed to be absolute.";
+            readonly configPathSupposedToBeAbsolute: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEABSOLUTE";
+                readonly value: "`configPath` is supposed to be absolute.";
             };
-            "noConfigFileFound": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#NOCONFIGFILEFOUND";
-                "value": "No config file found for Comment Variables.";
+            readonly noConfigFileFound: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#NOCONFIGFILEFOUND";
+                readonly value: "No config file found for Comment Variables.";
             };
-            "configPathSupposedToBeFile": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEFILE";
-                "value": "`configPath` is supposed to be a file.";
+            readonly configPathSupposedToBeFile: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEFILE";
+                readonly value: "`configPath` is supposed to be a file.";
             };
-            "configModuleCouldntResolve": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGMODULECOULDNTRESOLVE";
-                "value": "Config module could not get resolved. (Most probably due to fatal syntax.)";
+            readonly configModuleCouldntResolve: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGMODULECOULDNTRESOLVE";
+                readonly value: "Config module could not get resolved. (Most probably due to fatal syntax.)";
             };
-            "configCouldntPreZod": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGCOULDNTPREZOD";
-                "value": "The config could not pass pre-validation from zod.";
+            readonly configCouldntPreZod: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGCOULDNTPREZOD";
+                readonly value: "The config could not pass pre-validation from zod.";
             };
-            "configMustBeObject": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGMUSTBEOBJECT";
-                "value": "Invalid config format. The config must only be default-exported as an object.";
+            readonly configMustBeObject: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGMUSTBEOBJECT";
+                readonly value: "Invalid config format. The config must only be default-exported as an object.";
             };
         };
-        "statuses": {
-            "CONFIGPATH_NOT_STRING": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#STATUSES#CONFIGPATH_NOT_STRING";
-                "value": "\"`configPath` is supposed to be a string.\"";
+        readonly statuses: {
+            readonly CONFIGPATH_NOT_STRING: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#STATUSES#CONFIGPATH_NOT_STRING";
+                readonly value: "\"`configPath` is supposed to be a string.\"";
             };
-            "CONFIGPATH_NOT_DOT_JS": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#STATUSES#CONFIGPATH_NOT_DOT_JS";
-                "value": "\"`configPath` is supposed to be strictly JavaScript (`.js` only).\"";
+            readonly CONFIGPATH_NOT_DOT_JS: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#STATUSES#CONFIGPATH_NOT_DOT_JS";
+                readonly value: "\"`configPath` is supposed to be strictly JavaScript (`.js` only).\"";
             };
-            "CONFIGPATH_NOT_ABSOLUTE": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#STATUSES#CONFIGPATH_NOT_ABSOLUTE";
-                "value": "\"`configPath` is supposed to be absolute.\"";
+            readonly CONFIGPATH_NOT_ABSOLUTE: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#STATUSES#CONFIGPATH_NOT_ABSOLUTE";
+                readonly value: "\"`configPath` is supposed to be absolute.\"";
             };
-            "CONFIG_FILE_NOT_FOUND": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#STATUSES#CONFIG_FILE_NOT_FOUND";
-                "value": "\"No config file found for Comment Variables.\"";
+            readonly CONFIG_FILE_NOT_FOUND: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#STATUSES#CONFIG_FILE_NOT_FOUND";
+                readonly value: "\"No config file found for Comment Variables.\"";
             };
-            "CONFIGPATH_NOT_FILE": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#STATUSES#CONFIGPATH_NOT_FILE";
-                "value": "\"`configPath` is supposed to be a file.\"";
+            readonly CONFIGPATH_NOT_FILE: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#STATUSES#CONFIGPATH_NOT_FILE";
+                readonly value: "\"`configPath` is supposed to be a file.\"";
             };
-            "CONFIG_MODULE_NOT_RESOLVED": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#STATUSES#CONFIG_MODULE_NOT_RESOLVED";
-                "value": "\"Config module could not get resolved. (Most probably due to fatal syntax.)\"";
+            readonly CONFIG_MODULE_NOT_RESOLVED: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#STATUSES#CONFIG_MODULE_NOT_RESOLVED";
+                readonly value: "\"Config module could not get resolved. (Most probably due to fatal syntax.)\"";
             };
-            "CONFIG_PRE_INVALID": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#STATUSES#CONFIG_PRE_INVALID";
-                "value": "\"The config could not pass pre-validation from zod.\"";
+            readonly CONFIG_PRE_INVALID: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#STATUSES#CONFIG_PRE_INVALID";
+                readonly value: "\"The config could not pass pre-validation from zod.\"";
             };
-            "CONFIG_NOT_OBJECT": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#STATUSES#CONFIG_NOT_OBJECT";
-                "value": "\"Invalid config format. The config must only be default-exported as an object.\"";
+            readonly CONFIG_NOT_OBJECT: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#STATUSES#CONFIG_NOT_OBJECT";
+                readonly value: "\"Invalid config format. The config must only be default-exported as an object.\"";
             };
         };
     };
-    config: {
-        "messages": {
-            "librariesCouldntZod": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESCOULDNTZOD";
-                "value": "The config's `libraries` key's value could not pass validation from zod.";
+    readonly config: {
+        readonly messages: {
+            readonly librariesCouldntZod: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESCOULDNTZOD";
+                readonly value: "The config's `libraries` key's value could not pass validation from zod.";
             };
-            "librariesShouldBeRecord": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESSHOULDBERECORD";
-                "value": "The config `libraries` key's value, if provided, should only be a record (representing library keys paired with their selected variations).";
+            readonly librariesShouldBeRecord: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESSHOULDBERECORD";
+                readonly value: "The config `libraries` key's value, if provided, should only be a record (representing library keys paired with their selected variations).";
             };
-            "librariesMustNotBeEmpty": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTNOTBEEMPTY";
-                "value": "The config `libraries` key's record must not be empty.";
+            readonly librariesMustNotBeEmpty: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTNOTBEEMPTY";
+                readonly value: "The config `libraries` key's record must not be empty.";
             };
-            "librariesMustSubKey": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTSUBKEY";
-                "value": "The config `libraries` key's record has one or more keys that do not conform with the Comment Variables subkey (`COMMENTVARIABLES_SUBKEY`) format. This cannot happen when using a `libraryKey` obtained from a conform external library's resolved public Comment Variables data.";
+            readonly librariesMustSubKey: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTSUBKEY";
+                readonly value: "The config `libraries` key's record has one or more keys that do not conform with the Comment Variables subkey (`COMMENTVARIABLES_SUBKEY`) format. This cannot happen when using a `libraryKey` obtained from a conform external library's resolved public Comment Variables data.";
             };
-            "librariesRecordMustBeRecords": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESRECORDMUSTBERECORDS";
-                "value": "The config `libraries` key's record's values must only be records as well (representing Comment Variables keys from external libraries paired with their actual values).";
+            readonly librariesRecordMustBeRecords: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESRECORDMUSTBERECORDS";
+                readonly value: "The config `libraries` key's record's values must only be records as well (representing Comment Variables keys from external libraries paired with their actual values).";
             };
-            "librariesRecordsMustNotBeEmpty": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESRECORDSMUSTNOTBEEMPTY";
-                "value": "The config `libraries` key's record's records must not be empty.";
+            readonly librariesRecordsMustNotBeEmpty: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESRECORDSMUSTNOTBEEMPTY";
+                readonly value: "The config `libraries` key's record's records must not be empty.";
             };
-            "librariesMustKey": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTKEY";
-                "value": "The config `libraries` key's record's records' keys include one or more keys that do not conform with the Comment Variables key (`COMMENTVARIABLES#KEY`) format. This cannot happen when using a library variation `libraryVariations.<normalizedVariant>` obtained from a conform external library's resolved public Comment Variables data.";
+            readonly librariesMustKey: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTKEY";
+                readonly value: "The config `libraries` key's record's records' keys include one or more keys that do not conform with the Comment Variables key (`COMMENTVARIABLES#KEY`) format. This cannot happen when using a library variation `libraryVariations.<normalizedVariant>` obtained from a conform external library's resolved public Comment Variables data.";
             };
-            "librariesValuesMustBeStrings": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESMUSTBESTRINGS";
-                "value": "The config `libraries` key's record's records' values must only be strings (representing the actual values of the external libraries' Comment Variables keys these strings are paired with).";
+            readonly librariesValuesMustBeStrings: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESMUSTBESTRINGS";
+                readonly value: "The config `libraries` key's record's records' values must only be strings (representing the actual values of the external libraries' Comment Variables keys these strings are paired with).";
             };
-            "librariesValuesCannotBeEmptyStrings": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESCANNOTBEEMPTYSTRINGS";
-                "value": "The config `libraries` key's record's records' values cannot be empty strings.";
+            readonly librariesValuesCannotBeEmptyStrings: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESCANNOTBEEMPTYSTRINGS";
+                readonly value: "The config `libraries` key's record's records' values cannot be empty strings.";
             };
-            "librariesValuesCannotBeEmptyTrimmed": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED";
-                "value": "The config `libraries` key's record's records' values cannot be empty trimmed.";
+            readonly librariesValuesCannotBeEmptyTrimmed: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED";
+                readonly value: "The config `libraries` key's record's records' values cannot be empty trimmed.";
             };
         };
-        "statuses": {
-            "LIBRARIES_INVALID": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_INVALID";
-                "value": "\"The config's `libraries` key's value could not pass validation from zod.\"";
+        readonly statuses: {
+            readonly LIBRARIES_INVALID: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_INVALID";
+                readonly value: "\"The config's `libraries` key's value could not pass validation from zod.\"";
             };
-            "LIBRARIES_NOT_RECORD": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_NOT_RECORD";
-                "value": "\"The config `libraries` key's value, if provided, should only be a record (representing library keys paired with their selected variations).\"";
+            readonly LIBRARIES_NOT_RECORD: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_NOT_RECORD";
+                readonly value: "\"The config `libraries` key's value, if provided, should only be a record (representing library keys paired with their selected variations).\"";
             };
-            "LIBRARIES_EMPTY": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_EMPTY";
-                "value": "\"The config `libraries` key's record must not be empty.\"";
+            readonly LIBRARIES_EMPTY: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_EMPTY";
+                readonly value: "\"The config `libraries` key's record must not be empty.\"";
             };
-            "LIBRARIES_NOT_SUBKEY_CONFORM": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_NOT_SUBKEY_CONFORM";
-                "value": "\"The config `libraries` key's record has one or more keys that do not conform with the Comment Variables subkey (`COMMENTVARIABLES_SUBKEY`) format. This cannot happen when using a `libraryKey` obtained from a conform external library's resolved public Comment Variables data.\"";
+            readonly LIBRARIES_NOT_SUBKEY_CONFORM: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_NOT_SUBKEY_CONFORM";
+                readonly value: "\"The config `libraries` key's record has one or more keys that do not conform with the Comment Variables subkey (`COMMENTVARIABLES_SUBKEY`) format. This cannot happen when using a `libraryKey` obtained from a conform external library's resolved public Comment Variables data.\"";
             };
-            "LIBRARIES_RECORD_NOT_RECORDS": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_RECORD_NOT_RECORDS";
-                "value": "\"The config `libraries` key's record's values must only be records as well (representing Comment Variables keys from external libraries paired with their actual values).\"";
+            readonly LIBRARIES_RECORD_NOT_RECORDS: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_RECORD_NOT_RECORDS";
+                readonly value: "\"The config `libraries` key's record's values must only be records as well (representing Comment Variables keys from external libraries paired with their actual values).\"";
             };
-            "LIBRARIES_RECORDS_EMPTY": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_RECORDS_EMPTY";
-                "value": "\"The config `libraries` key's record's records must not be empty.\"";
+            readonly LIBRARIES_RECORDS_EMPTY: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_RECORDS_EMPTY";
+                readonly value: "\"The config `libraries` key's record's records must not be empty.\"";
             };
-            "LIBRARIES_NOT_KEY_CONFORM": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_NOT_KEY_CONFORM";
-                "value": "\"The config `libraries` key's record's records' keys include one or more keys that do not conform with the Comment Variables key (`COMMENTVARIABLES#KEY`) format. This cannot happen when using a library variation `libraryVariations.<normalizedVariant>` obtained from a conform external library's resolved public Comment Variables data.\"";
+            readonly LIBRARIES_NOT_KEY_CONFORM: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_NOT_KEY_CONFORM";
+                readonly value: "\"The config `libraries` key's record's records' keys include one or more keys that do not conform with the Comment Variables key (`COMMENTVARIABLES#KEY`) format. This cannot happen when using a library variation `libraryVariations.<normalizedVariant>` obtained from a conform external library's resolved public Comment Variables data.\"";
             };
-            "LIBRARIES_RECORD_RECORDS_VALUES_NOT_STRINGS": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_RECORD_RECORDS_VALUES_NOT_STRINGS";
-                "value": "\"The config `libraries` key's record's records' values must only be strings (representing the actual values of the external libraries' Comment Variables keys these strings are paired with).\"";
+            readonly LIBRARIES_RECORD_RECORDS_VALUES_NOT_STRINGS: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_RECORD_RECORDS_VALUES_NOT_STRINGS";
+                readonly value: "\"The config `libraries` key's record's records' values must only be strings (representing the actual values of the external libraries' Comment Variables keys these strings are paired with).\"";
             };
-            "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_STRINGS": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_STRINGS";
-                "value": "\"The config `libraries` key's record's records' values cannot be empty strings.\"";
+            readonly LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_STRINGS: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_STRINGS";
+                readonly value: "\"The config `libraries` key's record's records' values cannot be empty strings.\"";
             };
-            "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED": {
-                "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED";
-                "value": "\"The config `libraries` key's record's records' values cannot be empty trimmed.\"";
+            readonly LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED: {
+                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED";
+                readonly value: "\"The config `libraries` key's record's records' values cannot be empty trimmed.\"";
             };
         };
     };
 };
 export declare const errorsInputMessages: {
-    configPathSupposedToBeString: {
-        "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBESTRING";
-        "value": "`configPath` is supposed to be a string.";
+    readonly configPathSupposedToBeString: {
+        readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBESTRING";
+        readonly value: "`configPath` is supposed to be a string.";
     };
-    configPathSupposedToBeDotJs: {
-        "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEDOTJS";
-        "value": "`configPath` is supposed to be strictly JavaScript (`.js` only).";
+    readonly configPathSupposedToBeDotJs: {
+        readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEDOTJS";
+        readonly value: "`configPath` is supposed to be strictly JavaScript (`.js` only).";
     };
-    configPathSupposedToBeAbsolute: {
-        "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEABSOLUTE";
-        "value": "`configPath` is supposed to be absolute.";
+    readonly configPathSupposedToBeAbsolute: {
+        readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEABSOLUTE";
+        readonly value: "`configPath` is supposed to be absolute.";
     };
-    noConfigFileFound: {
-        "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#NOCONFIGFILEFOUND";
-        "value": "No config file found for Comment Variables.";
+    readonly noConfigFileFound: {
+        readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#NOCONFIGFILEFOUND";
+        readonly value: "No config file found for Comment Variables.";
     };
-    configPathSupposedToBeFile: {
-        "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEFILE";
-        "value": "`configPath` is supposed to be a file.";
+    readonly configPathSupposedToBeFile: {
+        readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEFILE";
+        readonly value: "`configPath` is supposed to be a file.";
     };
-    configModuleCouldntResolve: {
-        "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGMODULECOULDNTRESOLVE";
-        "value": "Config module could not get resolved. (Most probably due to fatal syntax.)";
+    readonly configModuleCouldntResolve: {
+        readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGMODULECOULDNTRESOLVE";
+        readonly value: "Config module could not get resolved. (Most probably due to fatal syntax.)";
     };
-    configCouldntPreZod: {
-        "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGCOULDNTPREZOD";
-        "value": "The config could not pass pre-validation from zod.";
+    readonly configCouldntPreZod: {
+        readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGCOULDNTPREZOD";
+        readonly value: "The config could not pass pre-validation from zod.";
     };
-    configMustBeObject: {
-        "key": "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGMUSTBEOBJECT";
-        "value": "Invalid config format. The config must only be default-exported as an object.";
+    readonly configMustBeObject: {
+        readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#INPUT#MESSAGES#CONFIGMUSTBEOBJECT";
+        readonly value: "Invalid config format. The config must only be default-exported as an object.";
     };
 };
 export declare const errorsConfigMessages: {
-    librariesCouldntZod: {
-        "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESCOULDNTZOD";
-        "value": "The config's `libraries` key's value could not pass validation from zod.";
+    readonly librariesCouldntZod: {
+        readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESCOULDNTZOD";
+        readonly value: "The config's `libraries` key's value could not pass validation from zod.";
     };
-    librariesShouldBeRecord: {
-        "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESSHOULDBERECORD";
-        "value": "The config `libraries` key's value, if provided, should only be a record (representing library keys paired with their selected variations).";
+    readonly librariesShouldBeRecord: {
+        readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESSHOULDBERECORD";
+        readonly value: "The config `libraries` key's value, if provided, should only be a record (representing library keys paired with their selected variations).";
     };
-    librariesMustNotBeEmpty: {
-        "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTNOTBEEMPTY";
-        "value": "The config `libraries` key's record must not be empty.";
+    readonly librariesMustNotBeEmpty: {
+        readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTNOTBEEMPTY";
+        readonly value: "The config `libraries` key's record must not be empty.";
     };
-    librariesMustSubKey: {
-        "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTSUBKEY";
-        "value": "The config `libraries` key's record has one or more keys that do not conform with the Comment Variables subkey (`COMMENTVARIABLES_SUBKEY`) format. This cannot happen when using a `libraryKey` obtained from a conform external library's resolved public Comment Variables data.";
+    readonly librariesMustSubKey: {
+        readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTSUBKEY";
+        readonly value: "The config `libraries` key's record has one or more keys that do not conform with the Comment Variables subkey (`COMMENTVARIABLES_SUBKEY`) format. This cannot happen when using a `libraryKey` obtained from a conform external library's resolved public Comment Variables data.";
     };
-    librariesRecordMustBeRecords: {
-        "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESRECORDMUSTBERECORDS";
-        "value": "The config `libraries` key's record's values must only be records as well (representing Comment Variables keys from external libraries paired with their actual values).";
+    readonly librariesRecordMustBeRecords: {
+        readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESRECORDMUSTBERECORDS";
+        readonly value: "The config `libraries` key's record's values must only be records as well (representing Comment Variables keys from external libraries paired with their actual values).";
     };
-    librariesRecordsMustNotBeEmpty: {
-        "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESRECORDSMUSTNOTBEEMPTY";
-        "value": "The config `libraries` key's record's records must not be empty.";
+    readonly librariesRecordsMustNotBeEmpty: {
+        readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESRECORDSMUSTNOTBEEMPTY";
+        readonly value: "The config `libraries` key's record's records must not be empty.";
     };
-    librariesMustKey: {
-        "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTKEY";
-        "value": "The config `libraries` key's record's records' keys include one or more keys that do not conform with the Comment Variables key (`COMMENTVARIABLES#KEY`) format. This cannot happen when using a library variation `libraryVariations.<normalizedVariant>` obtained from a conform external library's resolved public Comment Variables data.";
+    readonly librariesMustKey: {
+        readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTKEY";
+        readonly value: "The config `libraries` key's record's records' keys include one or more keys that do not conform with the Comment Variables key (`COMMENTVARIABLES#KEY`) format. This cannot happen when using a library variation `libraryVariations.<normalizedVariant>` obtained from a conform external library's resolved public Comment Variables data.";
     };
-    librariesValuesMustBeStrings: {
-        "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESMUSTBESTRINGS";
-        "value": "The config `libraries` key's record's records' values must only be strings (representing the actual values of the external libraries' Comment Variables keys these strings are paired with).";
+    readonly librariesValuesMustBeStrings: {
+        readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESMUSTBESTRINGS";
+        readonly value: "The config `libraries` key's record's records' values must only be strings (representing the actual values of the external libraries' Comment Variables keys these strings are paired with).";
     };
-    librariesValuesCannotBeEmptyStrings: {
-        "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESCANNOTBEEMPTYSTRINGS";
-        "value": "The config `libraries` key's record's records' values cannot be empty strings.";
+    readonly librariesValuesCannotBeEmptyStrings: {
+        readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESCANNOTBEEMPTYSTRINGS";
+        readonly value: "The config `libraries` key's record's records' values cannot be empty strings.";
     };
-    librariesValuesCannotBeEmptyTrimmed: {
-        "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED";
-        "value": "The config `libraries` key's record's records' values cannot be empty trimmed.";
+    readonly librariesValuesCannotBeEmptyTrimmed: {
+        readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED";
+        readonly value: "The config `libraries` key's record's records' values cannot be empty trimmed.";
     };
 };
 export declare const forComposedVariables: {
-    variables: {
-        "resolveConfigReadonly": {
-            "key": "EN#FORCOMPOSEDVARIABLES#VARIABLES#RESOLVECONFIGREADONLY";
-            "value": "resolveConfigReadonly";
+    readonly variables: {
+        readonly resolveConfigReadonly: {
+            readonly key: "EN#FORCOMPOSEDVARIABLES#VARIABLES#RESOLVECONFIGREADONLY";
+            readonly value: "resolveConfigReadonly";
         };
-        "defaultConfigFileName": {
-            "key": "EN#FORCOMPOSEDVARIABLES#VARIABLES#DEFAULTCONFIGFILENAME";
-            "value": "defaultConfigFileName";
+        readonly defaultConfigFileName: {
+            readonly key: "EN#FORCOMPOSEDVARIABLES#VARIABLES#DEFAULTCONFIGFILENAME";
+            readonly value: "defaultConfigFileName";
         };
-        "packageJsonFileName": {
-            "key": "EN#FORCOMPOSEDVARIABLES#VARIABLES#PACKAGEJSONFILENAME";
-            "value": "packageJsonFileName";
+        readonly packageJsonFileName: {
+            readonly key: "EN#FORCOMPOSEDVARIABLES#VARIABLES#PACKAGEJSONFILENAME";
+            readonly value: "packageJsonFileName";
         };
     };
-    arguments: {};
+    readonly arguments: {};
 };
 export declare const composedVariablesExclusives: {
-    variables: {
-        "_COMMENT": {
-            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#_COMMENT";
-            "value": "$COMMENT";
+    readonly variables: {
+        readonly _COMMENT: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#_COMMENT";
+            readonly value: "$COMMENT";
         };
-        "subkeySeparator": {
-            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#SUBKEYSEPARATOR";
-            "value": "subkeySeparator";
+        readonly subkeySeparator: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#SUBKEYSEPARATOR";
+            readonly value: "subkeySeparator";
         };
-        "defaultConfigFileName": {
-            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#DEFAULTCONFIGFILENAME";
-            "value": "comments.config.js";
+        readonly defaultConfigFileName: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#DEFAULTCONFIGFILENAME";
+            readonly value: "comments.config.js";
         };
-        "packageJsonFileName": {
-            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#PACKAGEJSONFILENAME";
-            "value": "package.json";
+        readonly packageJsonFileName: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#PACKAGEJSONFILENAME";
+            readonly value: "package.json";
         };
-        "libraries": {
-            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#LIBRARIES";
-            "value": "libraries";
+        readonly libraries: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#LIBRARIES";
+            readonly value: "libraries";
         };
-        "sameReference": {
-            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#SAMEREFERENCE";
-            "value": "sameReference";
+        readonly sameReference: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#SAMEREFERENCE";
+            readonly value: "sameReference";
         };
-        "configDataKeyRegex": {
-            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#CONFIGDATAKEYREGEX";
-            "value": "configDataKeyRegex";
+        readonly configDataKeyRegex: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#CONFIGDATAKEYREGEX";
+            readonly value: "configDataKeyRegex";
         };
-        "configDataSubkeyRegex": {
-            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#CONFIGDATASUBKEYREGEX";
-            "value": "configDataSubkeyRegex";
+        readonly configDataSubkeyRegex: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#CONFIGDATASUBKEYREGEX";
+            readonly value: "configDataSubkeyRegex";
         };
-        "flattenedConfigDataKeyLocalRegex": {
-            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#FLATTENEDCONFIGDATAKEYLOCALREGEX";
-            "value": "flattenedConfigDataKeyLocalRegex";
+        readonly flattenedConfigDataKeyLocalRegex: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#FLATTENEDCONFIGDATAKEYLOCALREGEX";
+            readonly value: "flattenedConfigDataKeyLocalRegex";
         };
-        "flattenedConfigDataKeyGlobalRegex": {
-            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#FLATTENEDCONFIGDATAKEYGLOBALREGEX";
-            "value": "flattenedConfigDataKeyGlobalRegex";
+        readonly flattenedConfigDataKeyGlobalRegex: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#FLATTENEDCONFIGDATAKEYGLOBALREGEX";
+            readonly value: "flattenedConfigDataKeyGlobalRegex";
         };
-        "flattenedConfigDataPlaceholderLocalRegex": {
-            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#FLATTENEDCONFIGDATAPLACEHOLDERLOCALREGEX";
-            "value": "flattenedConfigDataPlaceholderLocalRegex";
+        readonly flattenedConfigDataPlaceholderLocalRegex: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#FLATTENEDCONFIGDATAPLACEHOLDERLOCALREGEX";
+            readonly value: "flattenedConfigDataPlaceholderLocalRegex";
         };
-        "flattenedConfigDataPlaceholderGlobalRegex": {
-            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#FLATTENEDCONFIGDATAPLACEHOLDERGLOBALREGEX";
-            "value": "flattenedConfigDataPlaceholderGlobalRegex";
-        };
-    };
-    arguments: {
-        "configPath": {
-            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#CONFIGPATH";
-            "value": "configPath";
+        readonly flattenedConfigDataPlaceholderGlobalRegex: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#FLATTENEDCONFIGDATAPLACEHOLDERGLOBALREGEX";
+            readonly value: "flattenedConfigDataPlaceholderGlobalRegex";
         };
     };
-    commentVariables: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#COMMENTVARIABLES";
-        "value": "Comment Variables";
+    readonly arguments: {
+        readonly configPath: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#CONFIGPATH";
+            readonly value: "configPath";
+        };
     };
-    dotJs: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DOTJS";
-        "value": ".js";
+    readonly commentVariables: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#COMMENTVARIABLES";
+        readonly value: "Comment Variables";
     };
-    couldntPreZod: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#COULDNTPREZOD";
-        "value": "could not pass pre-validation from zod";
+    readonly dotJs: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DOTJS";
+        readonly value: ".js";
     };
-    couldntZod: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#COULDNTZOD";
-        "value": "could not pass validation from zod";
+    readonly couldntPreZod: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#COULDNTPREZOD";
+        readonly value: "could not pass pre-validation from zod";
     };
-    _theConfig: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_THECONFIG";
-        "value": "The config";
+    readonly couldntZod: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#COULDNTZOD";
+        readonly value: "could not pass validation from zod";
     };
-    keyValue: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#KEYVALUE";
-        "value": "key's value";
+    readonly _theConfig: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_THECONFIG";
+        readonly value: "The config";
     };
-    ifProvided: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#IFPROVIDED";
-        "value": "if provided";
+    readonly keyValue: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#KEYVALUE";
+        readonly value: "key's value";
     };
-    shouldOnlyBe: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SHOULDONLYBE";
-        "value": "should only be";
+    readonly ifProvided: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#IFPROVIDED";
+        readonly value: "if provided";
     };
-    mustOnlyBe: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#MUSTONLYBE";
-        "value": "must only be";
+    readonly shouldOnlyBe: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SHOULDONLYBE";
+        readonly value: "should only be";
     };
-    _asserts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_ASSERTS";
-        "value": "Asserts";
+    readonly mustOnlyBe: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#MUSTONLYBE";
+        readonly value: "must only be";
     };
-    whenItShould: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WHENITSHOULD";
-        "value": "when it should";
+    readonly _asserts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_ASSERTS";
+        readonly value: "Asserts";
     };
-    thatShouldFailure: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#THATSHOULDFAILURE";
-        "value": "that should be encountered during failure";
+    readonly whenItShould: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WHENITSHOULD";
+        readonly value: "when it should";
     };
-    _void: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_VOID";
-        "value": "Void";
+    readonly thatShouldFailure: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#THATSHOULDFAILURE";
+        readonly value: "that should be encountered during failure";
+    };
+    readonly _void: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_VOID";
+        readonly value: "Void";
     };
 };

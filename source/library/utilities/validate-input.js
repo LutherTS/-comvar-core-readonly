@@ -20,8 +20,6 @@ import {
   configModuleCouldntResolve,
 } from "../../constants/errors/input/messages.js";
 
-// import { freshImport } from "./fresh-import-a.js";
-
 /**
  * @typedef {import("../../types/index.ts").ConfigModule} ConfigModule
  */
@@ -88,15 +86,6 @@ export const validateInput = async (/** @type {string} */ configPath) => {
       inputStaticErrorMessages_errorStatuses[configModuleCouldntResolve],
     );
   }
-
-  // // Acquires the config from the file through a fresh import (cache-free).
-  // const configModule = await freshImport(configPath);
-  // if (configModule === null) {
-  //   return makeSuccessFalseTypeError(
-  //     `ERROR. ${configModuleCouldntResolve}`,
-  //     inputStaticErrorMessages_errorStatuses[configModuleCouldntResolve],
-  //   );
-  // }
 
   return /** @type {const} */ ({
     configModule,

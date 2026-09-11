@@ -182,10 +182,6 @@
                 "value": "Useful to watch in order to refresh the Comment Variables config for `libraries` every time the project's `package.json` is updated (but not when it's created or deleted)."
               }
             },
-            "MODULE_TO_LOAD": {
-              "key": "EN#TSDOC#SRC#LIB#CONSTS#MODULE_TO_LOAD",
-              "value": "The shared `env` between `fresh-import-a.js` and `fresh-import-b.js` for the `freshImport` utility."
-            },
             "regexes": {
               "public": {
                 "configDataKey": {
@@ -222,10 +218,6 @@
                   "key": "EN#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#RESOLVECONFIGREADONLY",
                   "value": "Initially verifies, validates and resolves the config path to retrieve the config and provide its `libraries` key data."
                 }
-              },
-              "freshImport": {
-                "key": "EN#TSDOC#SRC#LIB#DEFS#UTILS#FRESHIMPORT",
-                "value": "Guarantees a fresh import of the config, negating the innate (and hidden) cache of the dynamic `import` utility."
               }
             }
           },
@@ -236,10 +228,6 @@
                   "key": "EN#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#CONFIGPATH",
                   "value": "The absolute path of the config regardless of the manner through which it is provided. That being said, Comment Variables now requires a default `comments.config.js` at the project's root directory for both its `@comvar/cli` and its extensions for VS Code."
                 }
-              },
-              "moduleUrl": {
-                "key": "EN#TSDOC#SRC#LIB#PARAMS#UTILS#MODULEURL",
-                "value": "The absolute path of the module to import."
               }
             }
           },
@@ -250,10 +238,6 @@
                   "key": "EN#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#RESOLVECONFIGREADONLY",
                   "value": "The config and its `libraries` data, or lack thereof for the latter via `null`, inside a `{success: true}` object, at its `config` and `libraries` keys respectively, along with the flattened, non-null `libraryVariationKeys_libraryVariationValues` data for easier consumption. Also includes the `code` and the ESLint `SourceCode` of the config file, along with its lists of imported JSON files to be watched for changes. In case of an error, a `{success: false}` object is returned instead so that errors can be reused adequately on the CLI and in the extensions for VS Code."
                 }
-              },
-              "freshImport": {
-                "key": "EN#TSDOC#SRC#LIB#RETURNS#UTILS#FRESHIMPORT",
-                "value": "Either an object with its `default` property sets to the default export of the module successfully loaded, or `null` when an error arises. (Debugging is currently manual by looking at the error being caught in the child process.)"
               }
             }
           }

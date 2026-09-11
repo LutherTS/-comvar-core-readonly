@@ -1,9 +1,11 @@
-import { successFalse, successTrue, typeError } from "@lutherts/error-handling";
-
 import {
-  errorNotStandardized,
-  ERROR_NOT_STANDARDIZED,
-} from "../../constants/errors/index.js";
+  successFalse,
+  successTrue,
+  typeError,
+  ERROR_NOT_STANDARDIZED_MESSAGE,
+  ERROR_NOT_STANDARDIZED_STATUS,
+} from "@lutherts/error-handling";
+
 import { configPreStaticErrorMessages_errorStatuses } from "../../constants/errors/input/index.js";
 import {
   configCouldntPreZod,
@@ -48,8 +50,8 @@ export const preValidateConfig = (/** @type {ConfigModule} */ configModule) => {
           } else {
             // If neither the message nor the status is known, the error is considered unstandardized.
             return /** @type {const} */ ({
-              message: errorNotStandardized,
-              status: ERROR_NOT_STANDARDIZED,
+              message: ERROR_NOT_STANDARDIZED_MESSAGE,
+              status: ERROR_NOT_STANDARDIZED_STATUS,
               ...typeError,
             });
           }

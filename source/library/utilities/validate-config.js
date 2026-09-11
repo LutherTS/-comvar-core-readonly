@@ -4,13 +4,11 @@ import {
   typeError,
   makeSuccessFalseTypeError,
   trimStringWithLimit,
+  ERROR_NOT_STANDARDIZED_MESSAGE,
+  ERROR_NOT_STANDARDIZED_STATUS,
 } from "@lutherts/error-handling";
 
-import {
-  errorNotStandardized,
-  ERROR_NOT_STANDARDIZED,
-  MISPLACED_LIBRARY_VARIATION,
-} from "../../constants/errors/index.js";
+import { MISPLACED_LIBRARY_VARIATION } from "../../constants/errors/index.js";
 import { librariesStaticErrorMessages_errorStatuses } from "../../constants/errors/config/index.js";
 import {
   librariesCouldntZod,
@@ -79,8 +77,8 @@ export const validateConfig = (/** @type {Config} */ config) => {
             });
           } else {
             return /** @type {const} */ ({
-              message: errorNotStandardized,
-              status: ERROR_NOT_STANDARDIZED,
+              message: ERROR_NOT_STANDARDIZED_MESSAGE,
+              status: ERROR_NOT_STANDARDIZED_STATUS,
               ...typeError,
             });
           }

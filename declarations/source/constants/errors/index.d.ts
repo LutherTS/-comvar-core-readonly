@@ -1,5 +1,3 @@
-import { errorNotStandardized, ERROR_NOT_STANDARDIZED } from "@lutherts/error-handling";
-export { errorNotStandardized, ERROR_NOT_STANDARDIZED };
 export declare const allStaticErrorMessages_errorStatuses: Readonly<{
     "Invalid config format. The config must only be default-exported as an object.": "CONFIG_NOT_OBJECT";
     "`configPath` is supposed to be a string.": "CONFIGPATH_NOT_STRING";

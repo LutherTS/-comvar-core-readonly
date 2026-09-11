@@ -36,6 +36,46 @@ export const resolvedConfigData = /** @type {const} */ ({
             "CONFIG_MUST_BE_OBJECT_STATUS": {
               "key": "EN#TSDOC#SRC#COMVAR#ITEMS#CONFIG_MUST_BE_OBJECT_STATUS",
               "value": "\"Invalid config format. The config must only be default-exported as an object.\""
+            },
+            "LIBRARIES_COULDNT_ZOD_STATUS": {
+              "key": "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_COULDNT_ZOD_STATUS",
+              "value": "\"The config's `libraries` key's value could not pass validation from zod.\""
+            },
+            "LIBRARIES_SHOULD_BE_RECORD_STATUS": {
+              "key": "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_SHOULD_BE_RECORD_STATUS",
+              "value": "\"The config `libraries` key's value, if provided, should only be a record (representing library keys paired with their selected variations).\""
+            },
+            "LIBRARIES_MUST_NOT_BE_EMPTY_STATUS": {
+              "key": "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_MUST_NOT_BE_EMPTY_STATUS",
+              "value": "\"The config `libraries` key's record must not be empty.\""
+            },
+            "LIBRARIES_MUST_SUB_KEY_STATUS": {
+              "key": "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_MUST_SUB_KEY_STATUS",
+              "value": "\"The config `libraries` key's record has one or more keys that do not conform with the Comment Variables subkey (`COMMENTVARIABLES_SUBKEY`) format. This cannot happen when using a `libraryKey` obtained from a conform external library's resolved public Comment Variables data.\""
+            },
+            "LIBRARIES_MUST_BE_RECORDS_STATUS": {
+              "key": "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_MUST_BE_RECORDS_STATUS",
+              "value": "\"The config `libraries` key's record's values must only be records as well (representing Comment Variables keys from external libraries paired with their actual values).\""
+            },
+            "LIBRARIES_RECORDS_MUST_NOT_BE_EMPTY_STATUS": {
+              "key": "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_RECORDS_MUST_NOT_BE_EMPTY_STATUS",
+              "value": "\"The config `libraries` key's record's records must not be empty.\""
+            },
+            "LIBRARIES_MUST_KEY_STATUS": {
+              "key": "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_MUST_KEY_STATUS",
+              "value": "\"The config `libraries` key's record's records' keys include one or more keys that do not conform with the Comment Variables key (`COMMENTVARIABLES#KEY`) format. This cannot happen when using a library variation `libraryVariations.<normalizedVariant>` obtained from a conform external library's resolved public Comment Variables data.\""
+            },
+            "LIBRARIES_VALUES_MUST_BE_STRINGS_STATUS": {
+              "key": "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_VALUES_MUST_BE_STRINGS_STATUS",
+              "value": "\"The config `libraries` key's record's records' values must only be strings (representing the actual values of the external libraries' Comment Variables keys these strings are paired with).\""
+            },
+            "LIBRARIES_VALUES_CANNOT_BE_EMPTY_STRINGS_STATUS": {
+              "key": "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_VALUES_CANNOT_BE_EMPTY_STRINGS_STATUS",
+              "value": "\"The config `libraries` key's record's records' values cannot be empty strings.\""
+            },
+            "LIBRARIES_VALUES_CANNOT_BE_EMPTY_TRIMMED_STATUS": {
+              "key": "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_VALUES_CANNOT_BE_EMPTY_TRIMMED_STATUS",
+              "value": "\"The config `libraries` key's record's records' values cannot be empty trimmed.\""
             }
           }
         },
@@ -353,75 +393,159 @@ export const resolvedConfigData = /** @type {const} */ ({
       "phrases": {},
       "runtimeVariables": {
         "errors": {
-          "messages": {
-            "input": {
-              "messages": {
-                "configPathSupposedToBeString": {
-                  "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBESTRING",
-                  "value": "`configPath` is supposed to be a string."
-                },
-                "configPathSupposedToBeDotJs": {
-                  "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEDOTJS",
-                  "value": "`configPath` is supposed to be strictly JavaScript (`.js` only)."
-                },
-                "configPathSupposedToBeAbsolute": {
-                  "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEABSOLUTE",
-                  "value": "`configPath` is supposed to be absolute."
-                },
-                "noConfigFileFound": {
-                  "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#INPUT#MESSAGES#NOCONFIGFILEFOUND",
-                  "value": "No config file found for Comment Variables."
-                },
-                "configPathSupposedToBeFile": {
-                  "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEFILE",
-                  "value": "`configPath` is supposed to be a file."
-                },
-                "configModuleCouldntResolve": {
-                  "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#INPUT#MESSAGES#CONFIGMODULECOULDNTRESOLVE",
-                  "value": "Config module could not get resolved. (Most probably due to fatal syntax.)"
-                },
-                "configCouldntPreZod": {
-                  "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#INPUT#MESSAGES#CONFIGCOULDNTPREZOD",
-                  "value": "The config could not pass pre-validation from zod."
-                },
-                "configMustBeObject": {
-                  "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#INPUT#MESSAGES#CONFIGMUSTBEOBJECT",
-                  "value": "Invalid config format. The config must only be default-exported as an object."
-                }
+          "input": {
+            "messages": {
+              "configPathSupposedToBeString": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBESTRING",
+                "value": "`configPath` is supposed to be a string."
               },
-              "statuses": {
-                "CONFIGPATH_NOT_STRING": {
-                  "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#INPUT#STATUSES#CONFIGPATH_NOT_STRING",
-                  "value": "CONFIG_PATH_NOT_STRING"
-                },
-                "CONFIGPATH_NOT_DOT_JS": {
-                  "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#INPUT#STATUSES#CONFIGPATH_NOT_DOT_JS",
-                  "value": "CONFIG_PATH_NOT_DOT_JS"
-                },
-                "CONFIGPATH_NOT_ABSOLUTE": {
-                  "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#INPUT#STATUSES#CONFIGPATH_NOT_ABSOLUTE",
-                  "value": "CONFIG_PATH_NOT_ABSOLUTE"
-                },
-                "CONFIG_FILE_NOT_FOUND": {
-                  "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#INPUT#STATUSES#CONFIG_FILE_NOT_FOUND",
-                  "value": "CONFIG_FILE_NOT_FOUND"
-                },
-                "CONFIGPATH_NOT_FILE": {
-                  "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#INPUT#STATUSES#CONFIGPATH_NOT_FILE",
-                  "value": "CONFIG_PATH_NOT_FILE"
-                },
-                "CONFIG_MODULE_NOT_RESOLVED": {
-                  "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#INPUT#STATUSES#CONFIG_MODULE_NOT_RESOLVED",
-                  "value": "CONFIG_MODULE_NOT_RESOLVED"
-                },
-                "CONFIG_PRE_INVALID": {
-                  "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#INPUT#STATUSES#CONFIG_PRE_INVALID",
-                  "value": "CONFIG_PRE_INVALID"
-                },
-                "CONFIG_NOT_OBJECT": {
-                  "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#INPUT#STATUSES#CONFIG_NOT_OBJECT",
-                  "value": "CONFIG_NOT_OBJECT"
-                }
+              "configPathSupposedToBeDotJs": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEDOTJS",
+                "value": "`configPath` is supposed to be strictly JavaScript (`.js` only)."
+              },
+              "configPathSupposedToBeAbsolute": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEABSOLUTE",
+                "value": "`configPath` is supposed to be absolute."
+              },
+              "noConfigFileFound": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#MESSAGES#NOCONFIGFILEFOUND",
+                "value": "No config file found for Comment Variables."
+              },
+              "configPathSupposedToBeFile": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEFILE",
+                "value": "`configPath` is supposed to be a file."
+              },
+              "configModuleCouldntResolve": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#MESSAGES#CONFIGMODULECOULDNTRESOLVE",
+                "value": "Config module could not get resolved. (Most probably due to fatal syntax.)"
+              },
+              "configCouldntPreZod": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#MESSAGES#CONFIGCOULDNTPREZOD",
+                "value": "The config could not pass pre-validation from zod."
+              },
+              "configMustBeObject": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#MESSAGES#CONFIGMUSTBEOBJECT",
+                "value": "Invalid config format. The config must only be default-exported as an object."
+              }
+            },
+            "statuses": {
+              "configPathSupposedToBeString": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#STATUSES#CONFIGPATHSUPPOSEDTOBESTRING",
+                "value": "CONFIG_PATH_NOT_STRING"
+              },
+              "configPathSupposedToBeDotJs": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#STATUSES#CONFIGPATHSUPPOSEDTOBEDOTJS",
+                "value": "CONFIG_PATH_NOT_DOT_JS"
+              },
+              "configPathSupposedToBeAbsolute": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#STATUSES#CONFIGPATHSUPPOSEDTOBEABSOLUTE",
+                "value": "CONFIG_PATH_NOT_ABSOLUTE"
+              },
+              "noConfigFileFound": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#STATUSES#NOCONFIGFILEFOUND",
+                "value": "CONFIG_FILE_NOT_FOUND"
+              },
+              "configPathSupposedToBeFile": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#STATUSES#CONFIGPATHSUPPOSEDTOBEFILE",
+                "value": "CONFIG_PATH_NOT_FILE"
+              },
+              "configModuleCouldntResolve": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#STATUSES#CONFIGMODULECOULDNTRESOLVE",
+                "value": "CONFIG_MODULE_NOT_RESOLVED"
+              },
+              "configCouldntPreZod": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#STATUSES#CONFIGCOULDNTPREZOD",
+                "value": "CONFIG_PRE_INVALID"
+              },
+              "configMustBeObject": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#STATUSES#CONFIGMUSTBEOBJECT",
+                "value": "CONFIG_NOT_OBJECT"
+              }
+            }
+          },
+          "config": {
+            "messages": {
+              "librariesCouldntZod": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#MESSAGES#LIBRARIESCOULDNTZOD",
+                "value": "The config's `libraries` key's value could not pass validation from zod."
+              },
+              "librariesShouldBeRecord": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#MESSAGES#LIBRARIESSHOULDBERECORD",
+                "value": "The config `libraries` key's value, if provided, should only be a record (representing library keys paired with their selected variations)."
+              },
+              "librariesMustNotBeEmpty": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTNOTBEEMPTY",
+                "value": "The config `libraries` key's record must not be empty."
+              },
+              "librariesMustSubKey": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTSUBKEY",
+                "value": "The config `libraries` key's record has one or more keys that do not conform with the Comment Variables subkey (`COMMENTVARIABLES_SUBKEY`) format. This cannot happen when using a `libraryKey` obtained from a conform external library's resolved public Comment Variables data."
+              },
+              "librariesRecordMustBeRecords": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#MESSAGES#LIBRARIESRECORDMUSTBERECORDS",
+                "value": "The config `libraries` key's record's values must only be records as well (representing Comment Variables keys from external libraries paired with their actual values)."
+              },
+              "librariesRecordsMustNotBeEmpty": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#MESSAGES#LIBRARIESRECORDSMUSTNOTBEEMPTY",
+                "value": "The config `libraries` key's record's records must not be empty."
+              },
+              "librariesMustKey": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTKEY",
+                "value": "The config `libraries` key's record's records' keys include one or more keys that do not conform with the Comment Variables key (`COMMENTVARIABLES#KEY`) format. This cannot happen when using a library variation `libraryVariations.<normalizedVariant>` obtained from a conform external library's resolved public Comment Variables data."
+              },
+              "librariesValuesMustBeStrings": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESMUSTBESTRINGS",
+                "value": "The config `libraries` key's record's records' values must only be strings (representing the actual values of the external libraries' Comment Variables keys these strings are paired with)."
+              },
+              "librariesValuesCannotBeEmptyStrings": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESCANNOTBEEMPTYSTRINGS",
+                "value": "The config `libraries` key's record's records' values cannot be empty strings."
+              },
+              "librariesValuesCannotBeEmptyTrimmed": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED",
+                "value": "The config `libraries` key's record's records' values cannot be empty trimmed."
+              }
+            },
+            "statuses": {
+              "librariesCouldntZod": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESCOULDNTZOD",
+                "value": "LIBRARIES_INVALID"
+              },
+              "librariesShouldBeRecord": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESSHOULDBERECORD",
+                "value": "LIBRARIES_NOT_RECORD"
+              },
+              "librariesMustNotBeEmpty": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTNOTBEEMPTY",
+                "value": "LIBRARIES_EMPTY"
+              },
+              "librariesMustSubKey": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTSUBKEY",
+                "value": "LIBRARIES_NOT_SUBKEY_CONFORM"
+              },
+              "librariesRecordMustBeRecords": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESRECORDMUSTBERECORDS",
+                "value": "LIBRARIES_RECORD_NOT_RECORDS"
+              },
+              "librariesRecordsMustNotBeEmpty": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESRECORDSMUSTNOTBEEMPTY",
+                "value": "LIBRARIES_RECORDS_EMPTY"
+              },
+              "librariesMustKey": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTKEY",
+                "value": "LIBRARIES_NOT_KEY_CONFORM"
+              },
+              "librariesValuesMustBeStrings": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESMUSTBESTRINGS",
+                "value": "LIBRARIES_RECORD_RECORDS_VALUES_NOT_STRINGS"
+              },
+              "librariesValuesCannotBeEmptyStrings": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYSTRINGS",
+                "value": "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_STRINGS"
+              },
+              "librariesValuesCannotBeEmptyTrimmed": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED",
+                "value": "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED"
               }
             }
           }
@@ -577,7 +701,50 @@ export const resolvedConfigData = /** @type {const} */ ({
               }
             }
           },
-          "config": {}
+          "config": {
+            "statuses": {
+              "librariesCouldntZod": {
+                "key": "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESCOULDNTZOD",
+                "value": "LIBRARIES_INVALID"
+              },
+              "librariesShouldBeRecord": {
+                "key": "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESSHOULDBERECORD",
+                "value": "LIBRARIES_NOT_RECORD"
+              },
+              "librariesMustNotBeEmpty": {
+                "key": "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTNOTBEEMPTY",
+                "value": "LIBRARIES_EMPTY"
+              },
+              "librariesMustSubKey": {
+                "key": "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTSUBKEY",
+                "value": "LIBRARIES_NOT_SUBKEY_CONFORM"
+              },
+              "librariesRecordMustBeRecords": {
+                "key": "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESRECORDMUSTBERECORDS",
+                "value": "LIBRARIES_RECORD_NOT_RECORDS"
+              },
+              "librariesRecordsMustNotBeEmpty": {
+                "key": "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESRECORDSMUSTNOTBEEMPTY",
+                "value": "LIBRARIES_RECORDS_EMPTY"
+              },
+              "librariesMustKey": {
+                "key": "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTKEY",
+                "value": "LIBRARIES_NOT_KEY_CONFORM"
+              },
+              "librariesValuesMustBeStrings": {
+                "key": "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESMUSTBESTRINGS",
+                "value": "LIBRARIES_RECORD_RECORDS_VALUES_NOT_STRINGS"
+              },
+              "librariesValuesCannotBeEmptyStrings": {
+                "key": "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYSTRINGS",
+                "value": "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_STRINGS"
+              },
+              "librariesValuesCannotBeEmptyTrimmed": {
+                "key": "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED",
+                "value": "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED"
+              }
+            }
+          }
         }
       }
     }
@@ -713,6 +880,50 @@ export const resolvedConfigData = /** @type {const} */ ({
               "configMustBeObject": {
                 "key": "FR#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGMUSTBEOBJECT",
                 "value": "CONFIG_NOT_OBJECT"
+              }
+            }
+          },
+          "config": {
+            "statuses": {
+              "librariesCouldntZod": {
+                "key": "FR#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESCOULDNTZOD",
+                "value": "LIBRARIES_INVALID"
+              },
+              "librariesShouldBeRecord": {
+                "key": "FR#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESSHOULDBERECORD",
+                "value": "LIBRARIES_NOT_RECORD"
+              },
+              "librariesMustNotBeEmpty": {
+                "key": "FR#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTNOTBEEMPTY",
+                "value": "LIBRARIES_EMPTY"
+              },
+              "librariesMustSubKey": {
+                "key": "FR#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTSUBKEY",
+                "value": "LIBRARIES_NOT_SUBKEY_CONFORM"
+              },
+              "librariesRecordMustBeRecords": {
+                "key": "FR#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESRECORDMUSTBERECORDS",
+                "value": "LIBRARIES_RECORD_NOT_RECORDS"
+              },
+              "librariesRecordsMustNotBeEmpty": {
+                "key": "FR#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESRECORDSMUSTNOTBEEMPTY",
+                "value": "LIBRARIES_RECORDS_EMPTY"
+              },
+              "librariesMustKey": {
+                "key": "FR#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTKEY",
+                "value": "LIBRARIES_NOT_KEY_CONFORM"
+              },
+              "librariesValuesMustBeStrings": {
+                "key": "FR#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESMUSTBESTRINGS",
+                "value": "LIBRARIES_RECORD_RECORDS_VALUES_NOT_STRINGS"
+              },
+              "librariesValuesCannotBeEmptyStrings": {
+                "key": "FR#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYSTRINGS",
+                "value": "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_STRINGS"
+              },
+              "librariesValuesCannotBeEmptyTrimmed": {
+                "key": "FR#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED",
+                "value": "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED"
               }
             }
           }

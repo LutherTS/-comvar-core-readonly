@@ -660,14 +660,25 @@ export const resolvedConfigData = /** @type {const} */ ({
       }
     },
     "sharedVariables": {
-      "public": {
-        "words": {},
-        "phrases": {
-          "commentVariables": {
-            "key": "EN#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES",
-            "value": "Comment Variables"
+      "words": {},
+      "phrases": {
+        "commentVariables": {
+          "key": "EN#SHAREDVARIABLES#PHRASES#COMMENTVARIABLES",
+          "value": "Comment Variables"
+        }
+      },
+      "wordsAndPhrases": {
+        "public": {
+          "words": {},
+          "phrases": {
+            "commentVariables": {
+              "key": "EN#SHAREDVARIABLES#WORDSANDPHRASES#PUBLIC#PHRASES#COMMENTVARIABLES",
+              "value": "Comment Variables"
+            }
           }
-        },
+        }
+      },
+      "public": {
         "errors": {
           "input": {
             "statuses": {
@@ -861,14 +872,25 @@ export const resolvedConfigData = /** @type {const} */ ({
       "arguments": {}
     },
     "sharedVariables": {
-      "public": {
-        "words": {},
-        "phrases": {
-          "commentVariables": {
-            "key": "FR#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES",
-            "value": "Comment Variables"
+      "words": {},
+      "phrases": {
+        "commentVariables": {
+          "key": "FR#SHAREDVARIABLES#PHRASES#COMMENTVARIABLES",
+          "value": "Comment Variables"
+        }
+      },
+      "wordsAndPhrases": {
+        "public": {
+          "words": {},
+          "phrases": {
+            "commentVariables": {
+              "key": "FR#SHAREDVARIABLES#WORDSANDPHRASES#PUBLIC#PHRASES#COMMENTVARIABLES",
+              "value": "Comment Variables"
+            }
           }
-        },
+        }
+      },
+      "public": {
         "errors": {
           "input": {
             "statuses": {

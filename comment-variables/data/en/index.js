@@ -44,7 +44,7 @@ export const enData = /** @type {const} */ ({
           public: {
             // strings
             _COMMENT:
-              "The absolute prefix for every single $COMMENT#EN#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES placeholder." /* variations: $COMMENT#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT / core: $COMMENT#EN#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT */,
+              "The absolute prefix for every single $COMMENT#EN#SHAREDVARIABLES#PHRASES#COMMENTVARIABLES placeholder." /* variations: $COMMENT#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT / core: $COMMENT#EN#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT */,
           },
         },
       },
@@ -138,7 +138,7 @@ export const enData = /** @type {const} */ ({
             subKeySeparator:
               "The singular character that separates segments (or subkeys) in Comment Variables keys and placeholders." /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR / core: $COMMENT#EN#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR */,
             defaultConfigFileName:
-              "The default file name considered at the project's root directory for the $COMMENT#EN#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES config." /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME / core: $COMMENT#EN#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME */,
+              "The default file name considered at the project's root directory for the $COMMENT#EN#SHAREDVARIABLES#PHRASES#COMMENTVARIABLES config." /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME / core: $COMMENT#EN#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME */,
             packageJsonFileName:
               "Useful to watch in order to refresh the Comment Variables config for `libraries` every time the project's `package.json` is updated (but not when it's created or deleted)." /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#PACKAGEJSONFILENAME / core: $COMMENT#EN#TSDOC#SRC#LIB#CONSTS#PUBLIC#PACKAGEJSONFILENAME */,
           },
@@ -171,7 +171,7 @@ export const enData = /** @type {const} */ ({
           utils: {
             public: {
               configPath:
-                "The absolute path of the config regardless of the manner through which it is provided. That being said, $COMMENT#EN#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES now requires a default `$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#DEFAULTCONFIGFILENAME` at the project's root directory for both its `@comvar/cli` and its extensions for VS Code." /* variations: $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#CONFIGPATH / core: $COMMENT#EN#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#CONFIGPATH */,
+                "The absolute path of the config regardless of the manner through which it is provided. That being said, $COMMENT#EN#SHAREDVARIABLES#PHRASES#COMMENTVARIABLES now requires a default `$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#DEFAULTCONFIGFILENAME` at the project's root directory for both its `@comvar/cli` and its extensions for VS Code." /* variations: $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#CONFIGPATH / core: $COMMENT#EN#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#CONFIGPATH */,
             },
           },
         },
@@ -246,7 +246,7 @@ export const enData = /** @type {const} */ ({
             configPathSupposedToBeAbsolute:
               "`$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#CONFIGPATH` is supposed to be absolute." /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEABSOLUTE / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEABSOLUTE */,
             noConfigFileFound:
-              "No config file found for $COMMENT#EN#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES." /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#MESSAGES#NOCONFIGFILEFOUND / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#MESSAGES#NOCONFIGFILEFOUND */,
+              "No config file found for $COMMENT#EN#SHAREDVARIABLES#PHRASES#COMMENTVARIABLES." /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#MESSAGES#NOCONFIGFILEFOUND / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#MESSAGES#NOCONFIGFILEFOUND */,
             configPathSupposedToBeFile:
               "`$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#CONFIGPATH` is supposed to be a file." /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEFILE / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#MESSAGES#CONFIGPATHSUPPOSEDTOBEFILE */,
             configModuleCouldntResolve:
@@ -370,9 +370,6 @@ export const enData = /** @type {const} */ ({
         "configPath" /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#CONFIGPATH / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#CONFIGPATH */,
     },
 
-    // commentVariables:
-    //   "EN#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES" /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#COMMENTVARIABLES / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#COMMENTVARIABLES */,
-
     // tsDoc.src.consts
     dotJs:
       "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MISCELLANEOUS#DOTJS" /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#DOTJS / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#DOTJS */,
@@ -407,13 +404,23 @@ export const enData = /** @type {const} */ ({
   },
 
   sharedVariables: {
-    public: {
-      words: {},
-      phrases: {
-        commentVariables:
-          "Comment Variables" /* variations: $COMMENT#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES / core: $COMMENT#EN#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES */,
-      },
+    words: {},
+    phrases: {
+      commentVariables:
+        "Comment Variables" /* variations: $COMMENT#SHAREDVARIABLES#PHRASES#COMMENTVARIABLES / core: $COMMENT#EN#SHAREDVARIABLES#PHRASES#COMMENTVARIABLES */,
+    },
 
+    wordsAndPhrases: {
+      public: {
+        words: {},
+        phrases: {
+          commentVariables:
+            "EN#SHAREDVARIABLES#PHRASES#COMMENTVARIABLES" /* variations: $COMMENT#SHAREDVARIABLES#WORDSANDPHRASES#PUBLIC#PHRASES#COMMENTVARIABLES / core: $COMMENT#EN#SHAREDVARIABLES#WORDSANDPHRASES#PUBLIC#PHRASES#COMMENTVARIABLES */, // Exports a phrase as a shared variable, without it being conceptually attached to a runtime variable. Here, this exports "Comment Variables" as a shared variable without the existence of a "Comment Variables" runtime variable.
+        },
+      },
+    },
+
+    public: {
       errors: {
         input: {
           statuses: {
@@ -473,7 +480,7 @@ export const enData = /** @type {const} */ ({
 /* manual composedVariablesExclusives */
 
 export const enComposedVariablesExclusives = /** @type {const} */ ([
-  "EN#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES",
+  "EN#SHAREDVARIABLES#PHRASES#COMMENTVARIABLES",
   "EN#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGPATHSUPPOSEDTOBESTRING",
   "EN#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGPATHSUPPOSEDTOBEDOTJS",
   "EN#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGPATHSUPPOSEDTOBEABSOLUTE",

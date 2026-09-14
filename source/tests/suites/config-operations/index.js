@@ -5,10 +5,12 @@ import { describe, it } from "node:test";
 import assert from "node:assert";
 
 import {
-  RESOLVE_CONFIG_READONLY,
-  LIBRARIES,
-  SAMEREFERENCE,
-} from "../../constants/index.js";
+  // function identifiers
+  RESOLVE_CONFIG_READONLY_IDENTIFIER,
+  // property identifiers
+  LIBRARIES_IDENTIFIER,
+  SAME_REFERENCE_IDENTIFIER,
+} from "../../../comment-variables/items.js";
 
 /**
  * @typedef {import("../../../types/index.ts").ResolveConfigReadonly} ResolveConfigReadonly
@@ -48,7 +50,7 @@ const configSuccessSameWithout = path.join(
 export const configOperationsSuite = (
   /** @type {ResolveConfigReadonly} */ resolveConfigReadonly,
 ) => {
-  describe(`${RESOLVE_CONFIG_READONLY} - config operations`, () => {
+  describe(`${RESOLVE_CONFIG_READONLY_IDENTIFIER} - config operations`, () => {
     it(`should succeed here (with EN data)`, async () => {
       const resolveConfigReadonlyResults =
         await resolveConfigReadonly(configSuccessEnPath);
@@ -78,7 +80,7 @@ export const configOperationsSuite = (
       assert.strictEqual(resolveConfigReadonlyResults.sameReference, false);
     });
 
-    it(`should succeed here if the config has other keys than \`${LIBRARIES}\` without \`${LIBRARIES}\``, async () => {
+    it(`should succeed here if the config has other keys than \`${LIBRARIES_IDENTIFIER}\` without \`${LIBRARIES_IDENTIFIER}\``, async () => {
       const resolveConfigReadonlyResults = await resolveConfigReadonly(
         configOtherThanLibrariesPath,
       );
@@ -89,7 +91,7 @@ export const configOperationsSuite = (
       assert.strictEqual(resolveConfigReadonlyResults.sameReference, false);
     });
 
-    it(`should succeed here with \`${SAMEREFERENCE}\` being true along with \`${LIBRARIES}\`'s presence`, async () => {
+    it(`should succeed here with \`${SAME_REFERENCE_IDENTIFIER}\` being true along with \`${LIBRARIES_IDENTIFIER}\`'s presence`, async () => {
       const resolveConfigReadonlyResults = await resolveConfigReadonly(
         configSuccessSameWith,
       );
@@ -100,7 +102,7 @@ export const configOperationsSuite = (
       assert.strictEqual(resolveConfigReadonlyResults.sameReference, true);
     });
 
-    it(`should succeed here with \`${SAMEREFERENCE}\` being true along with \`${LIBRARIES}\`'s absence`, async () => {
+    it(`should succeed here with \`${SAME_REFERENCE_IDENTIFIER}\` being true along with \`${LIBRARIES_IDENTIFIER}\`'s absence`, async () => {
       const resolveConfigReadonlyResults = await resolveConfigReadonly(
         configSuccessSameWithout,
       );

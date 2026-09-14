@@ -81,6 +81,14 @@ export declare const resolvedConfigData: {
                                 readonly key: "EN#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR";
                                 readonly value: "The singular character that separates segments (or subkeys) in Comment Variables keys and placeholders.";
                             };
+                            readonly DEFAULT_CONFIG_FILE_NAME: {
+                                readonly key: "EN#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#DEFAULT_CONFIG_FILE_NAME";
+                                readonly value: "The default file name considered at the project's root directory for the Comment Variables config.";
+                            };
+                            readonly PACKAGE_JSON_FILE_NAME: {
+                                readonly key: "EN#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#PACKAGE_JSON_FILE_NAME";
+                                readonly value: "Useful to watch in order to refresh the Comment Variables config for `libraries` every time the project's `package.json` is updated (but not when it's created or deleted).";
+                            };
                         };
                     };
                 };
@@ -238,20 +246,7 @@ export declare const resolvedConfigData: {
                 };
                 readonly lib: {
                     readonly consts: {
-                        readonly public: {
-                            readonly subKeySeparator: {
-                                readonly key: "EN#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR";
-                                readonly value: "The singular character that separates segments (or subkeys) in Comment Variables keys and placeholders.";
-                            };
-                            readonly defaultConfigFileName: {
-                                readonly key: "EN#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME";
-                                readonly value: "The default file name considered at the project's root directory for the Comment Variables config.";
-                            };
-                            readonly packageJsonFileName: {
-                                readonly key: "EN#TSDOC#SRC#LIB#CONSTS#PUBLIC#PACKAGEJSONFILENAME";
-                                readonly value: "Useful to watch in order to refresh the Comment Variables config for `libraries` every time the project's `package.json` is updated (but not when it's created or deleted).";
-                            };
-                        };
+                        readonly public: {};
                         readonly regexes: {
                             readonly public: {
                                 readonly configDataKey: {
@@ -556,6 +551,14 @@ export declare const resolvedConfigData: {
                         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#SUBKEYSEPARATOR";
                         readonly value: "#";
                     };
+                    readonly defaultConfigFileName: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#DEFAULTCONFIGFILENAME";
+                        readonly value: "comments.config.js";
+                    };
+                    readonly packageJsonFileName: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#PACKAGEJSONFILENAME";
+                        readonly value: "package.json";
+                    };
                 };
                 readonly identifiers: {
                     readonly strings: {};
@@ -779,6 +782,14 @@ export declare const resolvedConfigData: {
                         readonly key: "EN#SHAREDVARIABLES#PUBLIC#STRINGS#SUBKEYSEPARATOR";
                         readonly value: "#";
                     };
+                    readonly defaultConfigFileName: {
+                        readonly key: "EN#SHAREDVARIABLES#PUBLIC#STRINGS#DEFAULTCONFIGFILENAME";
+                        readonly value: "comments.config.js";
+                    };
+                    readonly packageJsonFileName: {
+                        readonly key: "EN#SHAREDVARIABLES#PUBLIC#STRINGS#PACKAGEJSONFILENAME";
+                        readonly value: "package.json";
+                    };
                 };
             };
             readonly notRuntimeVariables: {
@@ -800,25 +811,20 @@ export declare const resolvedConfigData: {
                                 readonly key: "FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR";
                                 readonly value: "Le caractère singulier qui sépare les segments (ou sous-clés) de clés et substituts Comment Variables.";
                             };
+                            readonly DEFAULT_CONFIG_FILE_NAME: {
+                                readonly key: "FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#DEFAULT_CONFIG_FILE_NAME";
+                                readonly value: "Le nom de fichier considéré par défaut au dossier racine du projet pour la config de Comment Variables.";
+                            };
+                            readonly PACKAGE_JSON_FILE_NAME: {
+                                readonly key: "FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#PACKAGE_JSON_FILE_NAME";
+                                readonly value: "Particulièrement utile à surveiller afin de rafraîchir la config Comment Variables pour ses `libraries` à chaque fois que le `package.json` du projet est mis à jour (ignorant créations et suppressions).";
+                            };
                         };
                     };
                 };
                 readonly lib: {
                     readonly consts: {
-                        readonly public: {
-                            readonly subKeySeparator: {
-                                readonly key: "FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR";
-                                readonly value: "Le caractère singulier qui sépare les segments (ou sous-clés) de clés et substituts Comment Variables.";
-                            };
-                            readonly defaultConfigFileName: {
-                                readonly key: "FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME";
-                                readonly value: "Le nom de fichier considéré par défaut au dossier racine du projet pour la config de Comment Variables.";
-                            };
-                            readonly packageJsonFileName: {
-                                readonly key: "FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#PACKAGEJSONFILENAME";
-                                readonly value: "Particulièrement utile à surveiller afin de rafraîchir la config Comment Variables pour ses `libraries` à chaque fois que le `package.json` du projet est mis à jour (ignorant créations et suppressions).";
-                            };
-                        };
+                        readonly public: {};
                         readonly regexes: {
                             readonly public: {
                                 readonly configDataKey: {
@@ -993,6 +999,14 @@ export declare const resolvedConfigData: {
                     readonly subkeySeparator: {
                         readonly key: "FR#SHAREDVARIABLES#PUBLIC#STRINGS#SUBKEYSEPARATOR";
                         readonly value: "#";
+                    };
+                    readonly defaultConfigFileName: {
+                        readonly key: "FR#SHAREDVARIABLES#PUBLIC#STRINGS#DEFAULTCONFIGFILENAME";
+                        readonly value: "comments.config.js";
+                    };
+                    readonly packageJsonFileName: {
+                        readonly key: "FR#SHAREDVARIABLES#PUBLIC#STRINGS#PACKAGEJSONFILENAME";
+                        readonly value: "package.json";
                     };
                 };
             };

@@ -360,23 +360,6 @@ export const resolvedConfigData = /** @type {const} */ ({
         }
       }
     },
-    "forComposedVariables": {
-      "variables": {
-        "resolveConfigReadonly": {
-          "key": "EN#FORCOMPOSEDVARIABLES#VARIABLES#RESOLVECONFIGREADONLY",
-          "value": "resolveConfigReadonly"
-        },
-        "defaultConfigFileName": {
-          "key": "EN#FORCOMPOSEDVARIABLES#VARIABLES#DEFAULTCONFIGFILENAME",
-          "value": "defaultConfigFileName"
-        },
-        "packageJsonFileName": {
-          "key": "EN#FORCOMPOSEDVARIABLES#VARIABLES#PACKAGEJSONFILENAME",
-          "value": "packageJsonFileName"
-        }
-      },
-      "arguments": {}
-    },
     "composedVariablesExclusives": {
       "words": {},
       "phrases": {},
@@ -562,68 +545,73 @@ export const resolvedConfigData = /** @type {const} */ ({
           }
         },
         "identifiers": {
-          "strings": {}
+          "strings": {
+            "_COMMENT": {
+              "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#STRINGS#_COMMENT",
+              "value": "$COMMENT"
+            },
+            "subkeySeparator": {
+              "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#STRINGS#SUBKEYSEPARATOR",
+              "value": "SUBKEY_SEPARATOR"
+            },
+            "defaultConfigFileName": {
+              "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#STRINGS#DEFAULTCONFIGFILENAME",
+              "value": "DEFAULT_CONFIG_FILE_NAME"
+            },
+            "packageJsonFileName": {
+              "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#STRINGS#PACKAGEJSONFILENAME",
+              "value": "PACKAGE_JSON_FILE_NAME"
+            }
+          },
+          "regexes": {
+            "configDataKeyRegex": {
+              "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#REGEXES#CONFIGDATAKEYREGEX",
+              "value": "configDataKeyRegex"
+            },
+            "configDataSubkeyRegex": {
+              "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#REGEXES#CONFIGDATASUBKEYREGEX",
+              "value": "configDataSubkeyRegex"
+            },
+            "flattenedConfigDataKeyLocalRegex": {
+              "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAKEYLOCALREGEX",
+              "value": "flattenedConfigDataKeyLocalRegex"
+            },
+            "flattenedConfigDataKeyGlobalRegex": {
+              "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAKEYGLOBALREGEX",
+              "value": "flattenedConfigDataKeyGlobalRegex"
+            },
+            "flattenedConfigDataPlaceholderLocalRegex": {
+              "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAPLACEHOLDERLOCALREGEX",
+              "value": "flattenedConfigDataPlaceholderLocalRegex"
+            },
+            "flattenedConfigDataPlaceholderGlobalRegex": {
+              "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAPLACEHOLDERGLOBALREGEX",
+              "value": "flattenedConfigDataPlaceholderGlobalRegex"
+            }
+          },
+          "functions": {
+            "resolveConfigReadonly": {
+              "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#FUNCTIONS#RESOLVECONFIGREADONLY",
+              "value": "resolveConfigReadonly"
+            }
+          },
+          "arguments": {
+            "configPath": {
+              "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#ARGUMENTS#CONFIGPATH",
+              "value": "configPath"
+            }
+          },
+          "properties": {
+            "libraries": {
+              "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#PROPERTIES#LIBRARIES",
+              "value": "libraries"
+            },
+            "sameReference": {
+              "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#PROPERTIES#SAMEREFERENCE",
+              "value": "sameReference"
+            }
+          }
         }
-      },
-      "variables": {
-        "_COMMENT": {
-          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#_COMMENT",
-          "value": "$COMMENT"
-        },
-        "subkeySeparator": {
-          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#SUBKEYSEPARATOR",
-          "value": "subkeySeparator"
-        },
-        "defaultConfigFileName": {
-          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#DEFAULTCONFIGFILENAME",
-          "value": "comments.config.js"
-        },
-        "packageJsonFileName": {
-          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#PACKAGEJSONFILENAME",
-          "value": "package.json"
-        },
-        "libraries": {
-          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#LIBRARIES",
-          "value": "libraries"
-        },
-        "sameReference": {
-          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#SAMEREFERENCE",
-          "value": "sameReference"
-        },
-        "configDataKeyRegex": {
-          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#CONFIGDATAKEYREGEX",
-          "value": "configDataKeyRegex"
-        },
-        "configDataSubkeyRegex": {
-          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#CONFIGDATASUBKEYREGEX",
-          "value": "configDataSubkeyRegex"
-        },
-        "flattenedConfigDataKeyLocalRegex": {
-          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#FLATTENEDCONFIGDATAKEYLOCALREGEX",
-          "value": "flattenedConfigDataKeyLocalRegex"
-        },
-        "flattenedConfigDataKeyGlobalRegex": {
-          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#FLATTENEDCONFIGDATAKEYGLOBALREGEX",
-          "value": "flattenedConfigDataKeyGlobalRegex"
-        },
-        "flattenedConfigDataPlaceholderLocalRegex": {
-          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#FLATTENEDCONFIGDATAPLACEHOLDERLOCALREGEX",
-          "value": "flattenedConfigDataPlaceholderLocalRegex"
-        },
-        "flattenedConfigDataPlaceholderGlobalRegex": {
-          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#FLATTENEDCONFIGDATAPLACEHOLDERGLOBALREGEX",
-          "value": "flattenedConfigDataPlaceholderGlobalRegex"
-        }
-      },
-      "arguments": {
-        "configPath": {
-          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#CONFIGPATH",
-          "value": "configPath"
-        }
-      },
-      "dotJs": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DOTJS",
-        "value": ".js"
       },
       "couldntPreZod": {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#COULDNTPREZOD",

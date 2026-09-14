@@ -2,13 +2,14 @@ import { describe, it } from "node:test";
 import assert from "node:assert";
 
 import {
-  CONFIG_DATA_KEY_REGEX,
-  CONFIG_DATA_SUBKEY_REGEX,
-  FLATTENED_CONFIG_DATA_KEY_LOCAL_REGEX,
-  FLATTENED_CONFIG_DATA_KEY_GLOBAL_REGEX,
-  FLATTENED_CONFIG_DATA_PLACEHOLDER_LOCAL_REGEX,
-  FLATTENED_CONFIG_DATA_PLACEHOLDER_GLOBAL_REGEX,
-} from "../../constants/index.js";
+  // regex identifiers
+  CONFIG_DATA_KEY_REGEX_IDENTIFIER,
+  CONFIG_DATA_SUBKEY_REGEX_IDENTIFIER,
+  FLATTENED_CONFIG_DATA_KEY_LOCAL_REGEX_IDENTIFIER,
+  FLATTENED_CONFIG_DATA_KEY_GLOBAL_REGEX_IDENTIFIER,
+  FLATTENED_CONFIG_DATA_PLACEHOLDER_LOCAL_REGEX_IDENTIFIER,
+  FLATTENED_CONFIG_DATA_PLACEHOLDER_GLOBAL_REGEX_IDENTIFIER,
+} from "../../../comment-variables/items.js";
 
 /**
  * @typedef {import("../../../types/index.ts").ConfigDataKeyRegex} ConfigDataKeyRegex
@@ -29,7 +30,7 @@ export const regexSuites = (
   /** @type {FlattenedConfigDataPlaceholderLocalRegex} */ flattenedConfigDataPlaceholderLocalRegex,
   /** @type {FlattenedConfigDataPlaceholderGlobalRegex} */ flattenedConfigDataPlaceholderGlobalRegex,
 ) => {
-  describe(CONFIG_DATA_KEY_REGEX, () => {
+  describe(CONFIG_DATA_KEY_REGEX_IDENTIFIER, () => {
     // initial tests
     it(`should be a regex`, () => {
       assert.strictEqual(configDataKeyRegex instanceof RegExp, true);
@@ -42,7 +43,7 @@ export const regexSuites = (
     });
   });
 
-  describe(CONFIG_DATA_SUBKEY_REGEX, () => {
+  describe(CONFIG_DATA_SUBKEY_REGEX_IDENTIFIER, () => {
     // initial tests
     it(`should be a regex`, () => {
       assert.strictEqual(configDataSubkeyRegex instanceof RegExp, true);
@@ -55,7 +56,7 @@ export const regexSuites = (
     });
   });
 
-  describe(FLATTENED_CONFIG_DATA_KEY_LOCAL_REGEX, () => {
+  describe(FLATTENED_CONFIG_DATA_KEY_LOCAL_REGEX_IDENTIFIER, () => {
     // initial tests
     it(`should be a regex`, () => {
       assert.strictEqual(
@@ -71,7 +72,7 @@ export const regexSuites = (
     });
   });
 
-  describe(FLATTENED_CONFIG_DATA_KEY_GLOBAL_REGEX, () => {
+  describe(FLATTENED_CONFIG_DATA_KEY_GLOBAL_REGEX_IDENTIFIER, () => {
     // initial tests
     it(`should be a regex`, () => {
       assert.strictEqual(
@@ -87,7 +88,7 @@ export const regexSuites = (
     });
   });
 
-  describe(FLATTENED_CONFIG_DATA_PLACEHOLDER_LOCAL_REGEX, () => {
+  describe(FLATTENED_CONFIG_DATA_PLACEHOLDER_LOCAL_REGEX_IDENTIFIER, () => {
     // initial tests
     it(`should be a regex`, () => {
       assert.strictEqual(
@@ -106,7 +107,7 @@ export const regexSuites = (
     });
   });
 
-  describe(FLATTENED_CONFIG_DATA_PLACEHOLDER_GLOBAL_REGEX, () => {
+  describe(FLATTENED_CONFIG_DATA_PLACEHOLDER_GLOBAL_REGEX_IDENTIFIER, () => {
     // initial tests
     it(`should be a regex`, () => {
       assert.strictEqual(

@@ -169,4 +169,12 @@ export declare const strings: {
         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#SUBKEYSEPARATOR";
         readonly value: "#";
     };
+    readonly defaultConfigFileName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#DEFAULTCONFIGFILENAME";
+        readonly value: "comments.config.js";
+    };
+    readonly packageJsonFileName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#PACKAGEJSONFILENAME";
+        readonly value: "package.json";
+    };
 };

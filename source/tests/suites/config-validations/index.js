@@ -16,9 +16,11 @@ import {
   LIBRARIES_VALUES_CANNOT_BE_EMPTY_TRIMMED_MESSAGE,
   // dynamic
   MISPLACED_LIBRARY_VARIATION,
+  // function identifiers
+  RESOLVE_CONFIG_READONLY_IDENTIFIER,
+  // property identifiers
+  LIBRARIES_IDENTIFIER,
 } from "../../../comment-variables/items.js";
-
-import { RESOLVE_CONFIG_READONLY, LIBRARIES } from "../../constants/index.js";
 
 import {
   assertFailureWithMessage,
@@ -77,8 +79,8 @@ const librariesMisplacedPath = path.join(
 export const configValidationsSuite = (
   /** @type {ResolveConfigReadonly} */ resolveConfigReadonly,
 ) => {
-  describe(`${RESOLVE_CONFIG_READONLY} - config validations`, () => {
-    it(`should fail if the config's \`${LIBRARIES}\` key's value, when provided, is not a record`, async () => {
+  describe(`${RESOLVE_CONFIG_READONLY_IDENTIFIER} - config validations`, () => {
+    it(`should fail if the config's \`${LIBRARIES_IDENTIFIER}\` key's value, when provided, is not a record`, async () => {
       const resolveConfigReadonlyResults = await resolveConfigReadonly(
         librariesKeyNotRecordPath,
       );
@@ -87,7 +89,7 @@ export const configValidationsSuite = (
         LIBRARIES_SHOULD_BE_RECORD_MESSAGE,
       );
     });
-    it(`should fail if the config's \`${LIBRARIES}\` key's value is an empty record`, async () => {
+    it(`should fail if the config's \`${LIBRARIES_IDENTIFIER}\` key's value is an empty record`, async () => {
       const resolveConfigReadonlyResults = await resolveConfigReadonly(
         librariesKeyEmptyPath,
       );
@@ -96,7 +98,7 @@ export const configValidationsSuite = (
         LIBRARIES_MUST_NOT_BE_EMPTY_MESSAGE,
       );
     });
-    it(`should fail if the config's \`${LIBRARIES}\` key's record has keys not subkey-conform`, async () => {
+    it(`should fail if the config's \`${LIBRARIES_IDENTIFIER}\` key's record has keys not subkey-conform`, async () => {
       const resolveConfigReadonlyResults = await resolveConfigReadonly(
         librariesKeyNotSubkeyPath,
       );
@@ -105,7 +107,7 @@ export const configValidationsSuite = (
         LIBRARIES_MUST_SUB_KEY_MESSAGE,
       );
     });
-    it(`should fail if the config's \`${LIBRARIES}\` key's record's values are not records`, async () => {
+    it(`should fail if the config's \`${LIBRARIES_IDENTIFIER}\` key's record's values are not records`, async () => {
       const resolveConfigReadonlyResults = await resolveConfigReadonly(
         librariesKeyNotRecordsPath,
       );
@@ -114,7 +116,7 @@ export const configValidationsSuite = (
         LIBRARIES_RECORD_MUST_BE_RECORDS_MESSAGE,
       );
     });
-    it(`should fail if any of the config's \`${LIBRARIES}\` key's record's records is empty`, async () => {
+    it(`should fail if any of the config's \`${LIBRARIES_IDENTIFIER}\` key's record's records is empty`, async () => {
       const resolveConfigReadonlyResults = await resolveConfigReadonly(
         librariesKeyRecordsEmptyPath,
       );
@@ -123,7 +125,7 @@ export const configValidationsSuite = (
         LIBRARIES_RECORDS_MUST_NOT_BE_EMPTY_MESSAGE,
       );
     });
-    it(`should fail if the config's \`${LIBRARIES}\` key's record's records have keys not key-conform`, async () => {
+    it(`should fail if the config's \`${LIBRARIES_IDENTIFIER}\` key's record's records have keys not key-conform`, async () => {
       const resolveConfigReadonlyResults = await resolveConfigReadonly(
         librariesKeyNotKeyPath,
       );
@@ -132,7 +134,7 @@ export const configValidationsSuite = (
         LIBRARIES_MUST_KEY_MESSAGE,
       );
     });
-    it(`should fail if the config's \`${LIBRARIES}\` key's record's records' values are not strings`, async () => {
+    it(`should fail if the config's \`${LIBRARIES_IDENTIFIER}\` key's record's records' values are not strings`, async () => {
       const resolveConfigReadonlyResults = await resolveConfigReadonly(
         librariesKeyNotStringsPath,
       );
@@ -142,14 +144,14 @@ export const configValidationsSuite = (
       );
     });
 
-    it(`should actually pass if the config's \`${LIBRARIES}\` key's record's records' values are empty strings`, async () => {
+    it(`should actually pass if the config's \`${LIBRARIES_IDENTIFIER}\` key's record's records' values are empty strings`, async () => {
       const resolveConfigReadonlyResults = await resolveConfigReadonly(
         librariesKeyEmptyStringsPath,
       );
       assert.strictEqual(resolveConfigReadonlyResults.success, true);
     });
 
-    it(`should fail if the config's \`${LIBRARIES}\` key's record's records' values are empty trimmed`, async () => {
+    it(`should fail if the config's \`${LIBRARIES_IDENTIFIER}\` key's record's records' values are empty trimmed`, async () => {
       const resolveConfigReadonlyResults = await resolveConfigReadonly(
         librariesKeyEmptyTrimmedPath,
       );
@@ -158,7 +160,7 @@ export const configValidationsSuite = (
         LIBRARIES_VALUES_CANNOT_BE_EMPTY_TRIMMED_MESSAGE,
       );
     });
-    it(`should fail if the config's \`${LIBRARIES}\` key's record's records' keys do not start with their assign library key`, async () => {
+    it(`should fail if the config's \`${LIBRARIES_IDENTIFIER}\` key's record's records' keys do not start with their assign library key`, async () => {
       const resolveConfigReadonlyResults = await resolveConfigReadonly(
         librariesMisplacedPath,
       );

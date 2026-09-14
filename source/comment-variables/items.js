@@ -6,6 +6,11 @@ import {
   errorConfigStatusesDynamic,
   miscellaneous,
   strings,
+  stringIdentifiers,
+  regexIdentifiers,
+  functionIdentifiers,
+  argumentIdentifiers,
+  propertyIdentifiers,
 } from "./groups.js";
 
 /* error input messages */
@@ -137,27 +142,42 @@ export const DEFAULT_CONFIG_FILE_NAME = strings.defaultConfigFileName.value;
  */
 export const PACKAGE_JSON_FILE_NAME = strings.packageJsonFileName.value;
 
-// /* object identifiers */
+// string identifiers
 
-// export const TYPESCRIPT_AND_JSX_COMPATIBLE_IDENTIFIER =
-//   objectNames.typeScriptAndJSXCompatible.value;
-// export const NO_INLINE_CONFIG_IDENTIFIER = objectNames.noInlineConfig.value;
+export const $COMMENT_IDENTIFIER = stringIdentifiers._COMMENT.value;
+export const SUBKEY_SEPARATOR_IDENTIFIER =
+  stringIdentifiers.subkeySeparator.value;
+export const DEFAULT_CONFIG_FILE_NAME_IDENTIFIER =
+  stringIdentifiers.defaultConfigFileName.value;
+export const PACKAGE_JSON_FILE_NAME_IDENTIFIER =
+  stringIdentifiers.packageJsonFileName.value;
 
-// /* function identifiers */
+// regex identifiers
 
-// export const GET_SOURCECODE_FROM_CODE_IDENTIFIER =
-//   functionNames.getSourceCodeFromCode.value;
-// export const GET_SOURCECODE_FROM_PATH_IDENTIFIER =
-//   functionNames.getSourceCodeFromPath.value;
+export const CONFIG_DATA_KEY_REGEX_IDENTIFIER =
+  regexIdentifiers.configDataKeyRegex.value;
+export const CONFIG_DATA_SUBKEY_REGEX_IDENTIFIER =
+  regexIdentifiers.configDataSubkeyRegex.value;
+export const FLATTENED_CONFIG_DATA_KEY_LOCAL_REGEX_IDENTIFIER =
+  regexIdentifiers.flattenedConfigDataKeyLocalRegex.value;
+export const FLATTENED_CONFIG_DATA_KEY_GLOBAL_REGEX_IDENTIFIER =
+  regexIdentifiers.flattenedConfigDataKeyGlobalRegex.value;
+export const FLATTENED_CONFIG_DATA_PLACEHOLDER_LOCAL_REGEX_IDENTIFIER =
+  regexIdentifiers.flattenedConfigDataPlaceholderLocalRegex.value;
+export const FLATTENED_CONFIG_DATA_PLACEHOLDER_GLOBAL_REGEX_IDENTIFIER =
+  regexIdentifiers.flattenedConfigDataPlaceholderGlobalRegex.value;
 
-// /* argument identifiers */
+/* function identifiers */
 
-// export const CODE_IDENTIFIER = argumentNames.code.value;
-// export const ABSOLUTE_PATH_IDENTIFIER = argumentNames.absolutePath.value;
+export const RESOLVE_CONFIG_READONLY_IDENTIFIER =
+  functionIdentifiers.resolveConfigReadonly.value;
 
-// /* property identifiers */
+/* argument identifiers */
 
-// export const PARSER_IDENTIFIER = propertyNames.parser.value;
-// export const PARSER_OPTIONS_IDENTIFIER = propertyNames.parserOptions.value;
-// export const P_ECMA_FEATURES_IDENTIFIER = propertyNames.pEcmaFeatures.value;
-// export const P_E_JSX_IDENTIFIER = propertyNames.pEJsx.value;
+export const CONFIG_PATH_IDENTIFIER = argumentIdentifiers.configPath.value;
+
+/* property identifiers */
+
+export const LIBRARIES_IDENTIFIER = propertyIdentifiers.libraries.value;
+export const SAME_REFERENCE_IDENTIFIER =
+  propertyIdentifiers.sameReference.value;

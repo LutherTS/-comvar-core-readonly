@@ -7,9 +7,9 @@ import {
   // messages
   CONFIG_MODULE_COULDNT_RESOLVE_MESSAGE,
   CONFIG_MUST_BE_OBJECT_MESSAGE,
+  // function identifiers
+  RESOLVE_CONFIG_READONLY_IDENTIFIER,
 } from "../../../comment-variables/items.js";
-
-import { RESOLVE_CONFIG_READONLY } from "../../constants/index.js";
 
 import {
   assertErrorWithMessage,
@@ -38,7 +38,7 @@ const configNoDefaultPath = path.join(
 export const inputOperationsSuite = (
   /** @type {ResolveConfigReadonly} */ resolveConfigReadonly,
 ) => {
-  describe(`${RESOLVE_CONFIG_READONLY} - input operations`, () => {
+  describe(`${RESOLVE_CONFIG_READONLY_IDENTIFIER} - input operations`, () => {
     it(`should error if the config module is not resolved`, async () => {
       const resolveConfigReadonlyResults =
         await resolveConfigReadonly(configFatalPath);

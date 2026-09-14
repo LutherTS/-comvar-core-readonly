@@ -12,9 +12,11 @@ import {
   CONFIG_PATH_SUPPOSED_TO_BE_FILE_MESSAGE,
   // miscellaneous
   DOT_JS,
+  // function identifiers
+  RESOLVE_CONFIG_READONLY_IDENTIFIER,
+  // argument identifiers
+  CONFIG_PATH_IDENTIFIER,
 } from "../../../comment-variables/items.js";
-
-import { RESOLVE_CONFIG_READONLY, CONFIG_PATH } from "../../constants/index.js";
 
 import { assertErrorWithMessage } from "../../utilities/index.js";
 
@@ -32,8 +34,8 @@ const folderJsPath = path.join(currentDirectoryPath, "./configs/folder.js");
 export const inputValidationsSuite = (
   /** @type {ResolveConfigReadonly} */ resolveConfigReadonly,
 ) => {
-  describe(`${RESOLVE_CONFIG_READONLY} - input validations`, () => {
-    it(`should error if \`${CONFIG_PATH}\` param is not a string`, async () => {
+  describe(`${RESOLVE_CONFIG_READONLY_IDENTIFIER} - input validations`, () => {
+    it(`should error if \`${CONFIG_PATH_IDENTIFIER}\` param is not a string`, async () => {
       const resolveConfigReadonlyResults = await resolveConfigReadonly(2);
       assertErrorWithMessage(
         resolveConfigReadonlyResults,
@@ -41,7 +43,7 @@ export const inputValidationsSuite = (
       );
     });
 
-    it(`should error if \`${CONFIG_PATH}\` param does not end with \`${DOT_JS}\``, async () => {
+    it(`should error if \`${CONFIG_PATH_IDENTIFIER}\` param does not end with \`${DOT_JS}\``, async () => {
       const resolveConfigReadonlyResults =
         await resolveConfigReadonly("not-javascript.ts");
       assertErrorWithMessage(
@@ -50,7 +52,7 @@ export const inputValidationsSuite = (
       );
     });
 
-    it(`should error if \`${CONFIG_PATH}\` param is not absolute`, async () => {
+    it(`should error if \`${CONFIG_PATH_IDENTIFIER}\` param is not absolute`, async () => {
       const resolveConfigReadonlyResults =
         await resolveConfigReadonly("not-absolute.js");
       assertErrorWithMessage(
@@ -59,7 +61,7 @@ export const inputValidationsSuite = (
       );
     });
 
-    it(`should error if \`${CONFIG_PATH}\` is not found`, async () => {
+    it(`should error if \`${CONFIG_PATH_IDENTIFIER}\` is not found`, async () => {
       const resolveConfigReadonlyResults =
         await resolveConfigReadonly(notFoundPath);
       assertErrorWithMessage(
@@ -68,7 +70,7 @@ export const inputValidationsSuite = (
       );
     });
 
-    it(`should error if \`${CONFIG_PATH}\` is not a file`, async () => {
+    it(`should error if \`${CONFIG_PATH_IDENTIFIER}\` is not a file`, async () => {
       const resolveConfigReadonlyResults =
         await resolveConfigReadonly(folderJsPath);
       assertErrorWithMessage(

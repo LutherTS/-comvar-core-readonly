@@ -22,9 +22,10 @@ export const miscellaneous = runtimeVariables.miscellaneous;
 
 export const strings = runtimeVariables.strings;
 
-// /* identifiers */
+/* identifiers */
 
-// export const objectNames = runtimeVariables.identifiers.objects;
-// export const functionNames = runtimeVariables.identifiers.functions;
-// export const argumentNames = runtimeVariables.identifiers.arguments;
-// export const propertyNames = runtimeVariables.identifiers.properties;
+export const stringIdentifiers = runtimeVariables.identifiers.strings;
+export const regexIdentifiers = runtimeVariables.identifiers.regexes;
+export const functionIdentifiers = runtimeVariables.identifiers.functions;
+export const argumentIdentifiers = runtimeVariables.identifiers.arguments;
+export const propertyIdentifiers = runtimeVariables.identifiers.properties;

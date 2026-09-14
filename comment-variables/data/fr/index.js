@@ -9,6 +9,8 @@ export const frData = /** @type {const} */ ({
             // strings
             _COMMENT:
               "Le préfixe absolu de tout et chaque substitut $COMMENT#EN#SHAREDVARIABLES#PHRASES#COMMENTVARIABLES." /* variations: $COMMENT#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT / core: $COMMENT#FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT */,
+            SUBKEY_SEPARATOR:
+              "Le caractère singulier qui sépare les segments (ou sous-clés) de clés et substituts Comment Variables." /* variations: $COMMENT#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR / core: $COMMENT#FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR */,
           },
         },
       },
@@ -16,7 +18,7 @@ export const frData = /** @type {const} */ ({
         consts: {
           public: {
             subKeySeparator:
-              "Le caractère singulier qui sépare les segments (ou sous-clés) de clés et substituts Comment Variables." /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR / core: $COMMENT#FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR */,
+              "FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR" /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR / core: $COMMENT#FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR */,
             defaultConfigFileName:
               "Le nom de fichier considéré par défaut au dossier racine du projet pour la config de $COMMENT#EN#SHAREDVARIABLES#PHRASES#COMMENTVARIABLES." /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME / core: $COMMENT#FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME */,
             packageJsonFileName:
@@ -136,6 +138,8 @@ export const frData = /** @type {const} */ ({
       strings: {
         _COMMENT:
           "EN#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT" /* variations: $COMMENT#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT / core: $COMMENT#FR#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT */,
+        subkeySeparator:
+          "EN#SHAREDVARIABLES#PUBLIC#STRINGS#SUBKEYSEPARATOR" /* variations: $COMMENT#SHAREDVARIABLES#PUBLIC#STRINGS#SUBKEYSEPARATOR / core: $COMMENT#EN#SHAREDVARIABLES#PUBLIC#STRINGS#SUBKEYSEPARATOR */,
       },
     },
 

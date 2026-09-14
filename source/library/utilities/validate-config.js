@@ -9,18 +9,20 @@ import {
 } from "@lutherts/error-handling";
 
 import {
+  // messages
   LIBRARIES_COULDNT_ZOD_MESSAGE,
+  // statuses
   LIBRARIES_COULDNT_ZOD_STATUS,
   // dynamic
   MISPLACED_LIBRARY_VARIATION,
+  // strings
+  SUBKEY_SEPARATOR,
 } from "../../comment-variables/items.js";
 
 import {
   librariesStaticErrorMessagesSet,
   librariesStaticErrorMessages_errorStatuses,
 } from "../../constants/errors/config/index.js";
-
-import { subkeySeparator } from "../constants/index.js";
 
 import { ConfigLibrariesSchema } from "../constants/schemas.js";
 
@@ -48,7 +50,7 @@ const makeMisplacedLibraryVariationError = (
   );
 
   const message = /** @type {const} */ (
-    `ERROR. Library variation key ${trimmedLibraryVariationKey} does not start with its assigned library key (${trimmedLibraryKey}${subkeySeparator}), which suggests its library variation has been misplaced.`
+    `ERROR. Library variation key ${trimmedLibraryVariationKey} does not start with its assigned library key (${trimmedLibraryKey}${SUBKEY_SEPARATOR}), which suggests its library variation has been misplaced.`
   );
   const status = MISPLACED_LIBRARY_VARIATION;
 
@@ -106,7 +108,7 @@ export const validateConfig = (/** @type {Config} */ config) => {
         libraryVariation,
       )) {
         if (
-          !libraryVariationKey.startsWith(`${libraryKey}${subkeySeparator}`)
+          !libraryVariationKey.startsWith(`${libraryKey}${SUBKEY_SEPARATOR}`)
         ) {
           const error = makeMisplacedLibraryVariationError(
             libraryVariationKey,

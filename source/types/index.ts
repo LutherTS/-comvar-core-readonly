@@ -1,7 +1,7 @@
 import {
   resolveConfigReadonly,
   $COMMENT,
-  subkeySeparator,
+  SUBKEY_SEPARATOR,
   defaultConfigFileName,
   packageJsonFileName,
   configDataKeyRegex,
@@ -45,7 +45,7 @@ export type LibrariesStaticErrorStatus =
 
 export type $COMMENT__Type = typeof $COMMENT;
 
-export type SubkeySeparator = typeof subkeySeparator;
+export type SubkeySeparator = typeof SUBKEY_SEPARATOR;
 
 export type DefaultConfigFileName = typeof defaultConfigFileName;
 

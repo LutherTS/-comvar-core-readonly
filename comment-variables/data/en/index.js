@@ -45,6 +45,8 @@ export const enData = /** @type {const} */ ({
             // strings
             _COMMENT:
               "The absolute prefix for every single $COMMENT#EN#SHAREDVARIABLES#PHRASES#COMMENTVARIABLES placeholder." /* variations: $COMMENT#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT / core: $COMMENT#EN#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT */,
+            SUBKEY_SEPARATOR:
+              "The singular character that separates segments (or subkeys) in Comment Variables keys and placeholders." /* variations: $COMMENT#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR / core: $COMMENT#EN#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR */,
           },
         },
       },
@@ -136,7 +138,7 @@ export const enData = /** @type {const} */ ({
         consts: {
           public: {
             subKeySeparator:
-              "The singular character that separates segments (or subkeys) in Comment Variables keys and placeholders." /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR / core: $COMMENT#EN#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR */,
+              "EN#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR" /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR / core: $COMMENT#EN#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR */,
             defaultConfigFileName:
               "The default file name considered at the project's root directory for the $COMMENT#EN#SHAREDVARIABLES#PHRASES#COMMENTVARIABLES config." /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME / core: $COMMENT#EN#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME */,
             packageJsonFileName:
@@ -329,6 +331,8 @@ export const enData = /** @type {const} */ ({
       strings: {
         _COMMENT:
           "EN#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT" /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#_COMMENT / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#_COMMENT */,
+        subkeySeparator:
+          "EN#SHAREDVARIABLES#PUBLIC#STRINGS#SUBKEYSEPARATOR" /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#SUBKEYSEPARATOR / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#SUBKEYSEPARATOR */,
       },
       identifiers: {
         strings: {},
@@ -472,6 +476,8 @@ export const enData = /** @type {const} */ ({
       strings: {
         _COMMENT:
           "$COMMENT" /* variations: $COMMENT#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT / core: $COMMENT#EN#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT */,
+        subkeySeparator:
+          "#" /* variations: $COMMENT#SHAREDVARIABLES#PUBLIC#STRINGS#SUBKEYSEPARATOR / core: $COMMENT#EN#SHAREDVARIABLES#PUBLIC#STRINGS#SUBKEYSEPARATOR */,
       },
     },
 
@@ -504,4 +510,5 @@ export const enComposedVariablesExclusives = /** @type {const} */ ([
   "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED",
   "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#DYNAMIC#MISPLACED_LIBRARY_VARIATION",
   "EN#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT",
+  "EN#SHAREDVARIABLES#PUBLIC#STRINGS#SUBKEYSEPARATOR",
 ]);

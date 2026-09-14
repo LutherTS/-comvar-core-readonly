@@ -3,10 +3,8 @@ import { escapeRegex } from "@lutherts/error-handling";
 import {
   // strings
   $COMMENT,
-  // SUBKEY_SEPARATOR,
+  SUBKEY_SEPARATOR,
 } from "../../comment-variables/items.js";
-
-import { subkeySeparator } from "./index.js";
 
 /**
  * $COMMENT#TSDOC#SRC#LIB#CONSTS#REGEXES#PUBLIC#CONFIGDATAKEY
@@ -38,7 +36,7 @@ export const configDataSubkeyRegex = /^[\p{Lu}\p{Lo}\p{N}_]+$/u;
  * @public
  */
 export const flattenedConfigDataKeyLocalRegex = new RegExp(
-  `^([\\p{Lu}\\p{Lo}\\p{N}_]+)${escapeRegex(subkeySeparator)}([\\p{Lu}\\p{Lo}\\p{N}_]+(?:${escapeRegex(subkeySeparator)}[\\p{Lu}\\p{Lo}\\p{N}_]+)*)$`,
+  `^([\\p{Lu}\\p{Lo}\\p{N}_]+)${escapeRegex(SUBKEY_SEPARATOR)}([\\p{Lu}\\p{Lo}\\p{N}_]+(?:${escapeRegex(SUBKEY_SEPARATOR)}[\\p{Lu}\\p{Lo}\\p{N}_]+)*)$`,
   "u",
 ); // (Be very careful about this in usages such as EN#COMMENT/COMMENT, since the variations version does not include two subkeys. But so far no errors have been encountered as such, since variation versions are not exposed to regex until they are transformed into core versions.)
 
@@ -51,7 +49,7 @@ export const flattenedConfigDataKeyLocalRegex = new RegExp(
  * @public
  */
 export const flattenedConfigDataKeyGlobalRegex = new RegExp(
-  `([\\p{Lu}\\p{Lo}\\p{N}_]+)${escapeRegex(subkeySeparator)}([\\p{Lu}\\p{Lo}\\p{N}_]+(?:${escapeRegex(subkeySeparator)}[\\p{Lu}\\p{Lo}\\p{N}_]+)*)`,
+  `([\\p{Lu}\\p{Lo}\\p{N}_]+)${escapeRegex(SUBKEY_SEPARATOR)}([\\p{Lu}\\p{Lo}\\p{N}_]+(?:${escapeRegex(SUBKEY_SEPARATOR)}[\\p{Lu}\\p{Lo}\\p{N}_]+)*)`,
   "gu",
 );
 
@@ -64,7 +62,7 @@ export const flattenedConfigDataKeyGlobalRegex = new RegExp(
  * @public
  */
 export const flattenedConfigDataPlaceholderLocalRegex = new RegExp(
-  `^${escapeRegex($COMMENT)}${escapeRegex(subkeySeparator)}([\\p{Lu}\\p{Lo}\\p{N}_]+(?:${escapeRegex(subkeySeparator)}[\\p{Lu}\\p{Lo}\\p{N}_]+)*)$`,
+  `^${escapeRegex($COMMENT)}${escapeRegex(SUBKEY_SEPARATOR)}([\\p{Lu}\\p{Lo}\\p{N}_]+(?:${escapeRegex(SUBKEY_SEPARATOR)}[\\p{Lu}\\p{Lo}\\p{N}_]+)*)$`,
   "u",
 );
 
@@ -77,6 +75,6 @@ export const flattenedConfigDataPlaceholderLocalRegex = new RegExp(
  * @public
  */
 export const flattenedConfigDataPlaceholderGlobalRegex = new RegExp(
-  `${escapeRegex($COMMENT)}${escapeRegex(subkeySeparator)}([\\p{Lu}\\p{Lo}\\p{N}_]+(?:${escapeRegex(subkeySeparator)}[\\p{Lu}\\p{Lo}\\p{N}_]+)*)`,
+  `${escapeRegex($COMMENT)}${escapeRegex(SUBKEY_SEPARATOR)}([\\p{Lu}\\p{Lo}\\p{N}_]+(?:${escapeRegex(SUBKEY_SEPARATOR)}[\\p{Lu}\\p{Lo}\\p{N}_]+)*)`,
   "gu",
 );

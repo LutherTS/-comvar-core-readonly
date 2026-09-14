@@ -121,6 +121,11 @@ export const DOT_JS = miscellaneous.dotJs.value;
  * @public
  */
 export const $COMMENT = strings._COMMENT.value;
+/**
+ * $COMMENT#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR
+ * @public
+ */
+export const SUBKEY_SEPARATOR = strings.subkeySeparator.value;
 
 // /* object identifiers */
 

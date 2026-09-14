@@ -77,6 +77,10 @@ export const resolvedConfigData = /** @type {const} */ ({
               "_COMMENT": {
                 "key": "EN#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT",
                 "value": "The absolute prefix for every single Comment Variables placeholder."
+              },
+              "SUBKEY_SEPARATOR": {
+                "key": "EN#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR",
+                "value": "The singular character that separates segments (or subkeys) in Comment Variables keys and placeholders."
               }
             }
           }
@@ -548,6 +552,10 @@ export const resolvedConfigData = /** @type {const} */ ({
           "_COMMENT": {
             "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#_COMMENT",
             "value": "$COMMENT"
+          },
+          "subkeySeparator": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#SUBKEYSEPARATOR",
+            "value": "#"
           }
         },
         "identifiers": {
@@ -767,6 +775,10 @@ export const resolvedConfigData = /** @type {const} */ ({
           "_COMMENT": {
             "key": "EN#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT",
             "value": "$COMMENT"
+          },
+          "subkeySeparator": {
+            "key": "EN#SHAREDVARIABLES#PUBLIC#STRINGS#SUBKEYSEPARATOR",
+            "value": "#"
           }
         }
       },
@@ -784,6 +796,10 @@ export const resolvedConfigData = /** @type {const} */ ({
               "_COMMENT": {
                 "key": "FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT",
                 "value": "Le préfixe absolu de tout et chaque substitut Comment Variables."
+              },
+              "SUBKEY_SEPARATOR": {
+                "key": "FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR",
+                "value": "Le caractère singulier qui sépare les segments (ou sous-clés) de clés et substituts Comment Variables."
               }
             }
           }
@@ -974,6 +990,10 @@ export const resolvedConfigData = /** @type {const} */ ({
           "_COMMENT": {
             "key": "FR#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT",
             "value": "$COMMENT"
+          },
+          "subkeySeparator": {
+            "key": "FR#SHAREDVARIABLES#PUBLIC#STRINGS#SUBKEYSEPARATOR",
+            "value": "#"
           }
         }
       },

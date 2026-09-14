@@ -7,11 +7,12 @@ export { resolveConfigReadonly } from "./utilities/resolve-config-readonly.js";
 export {
   // strings
   $COMMENT,
+  SUBKEY_SEPARATOR,
 } from "../comment-variables/items.js";
 
 export {
   // $COMMENT,
-  subkeySeparator,
+  // subkeySeparator,
   defaultConfigFileName,
   packageJsonFileName,
 } from "./constants/index.js";

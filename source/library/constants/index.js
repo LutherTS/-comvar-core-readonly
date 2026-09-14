@@ -10,11 +10,11 @@ import { composedVariablesExclusives } from "../../comment-variables/index.js";
 //  */
 // export const $COMMENT = composedVariablesExclusives.variables._COMMENT.value;
 
-/**
- * $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR
- * @public
- */
-export const subkeySeparator = "#";
+// /**
+//  * $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR
+//  * @public
+//  */
+// export const subkeySeparator = "#";
 
 /**
  * $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME

@@ -529,6 +529,12 @@ export const resolvedConfigData = /** @type {const} */ ({
               }
             }
           }
+        },
+        "miscellaneous": {
+          "dotJs": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MISCELLANEOUS#DOTJS",
+            "value": ".js"
+          }
         }
       },
       "variables": {

@@ -4,9 +4,9 @@ import path from "path";
 import { describe, it } from "node:test";
 
 import {
-  configModuleCouldntResolve,
-  configMustBeObject,
-} from "../../../constants/errors/input/messages.js";
+  CONFIG_MODULE_COULDNT_RESOLVE_MESSAGE,
+  CONFIG_MUST_BE_OBJECT_MESSAGE,
+} from "../../../comment-variables/items.js";
 
 import { RESOLVE_CONFIG_READONLY } from "../../constants/index.js";
 
@@ -43,7 +43,7 @@ export const inputOperationsSuite = (
         await resolveConfigReadonly(configFatalPath);
       assertErrorWithMessage(
         resolveConfigReadonlyResults,
-        configModuleCouldntResolve,
+        CONFIG_MODULE_COULDNT_RESOLVE_MESSAGE,
       );
     });
 
@@ -52,7 +52,7 @@ export const inputOperationsSuite = (
         await resolveConfigReadonly(defaultNotObjectPath);
       assertFailureWithMessage(
         resolveConfigReadonlyResults,
-        configMustBeObject,
+        CONFIG_MUST_BE_OBJECT_MESSAGE,
       );
     });
     it(`should fail the same if the config module doesn't have a default export`, async () => {
@@ -60,7 +60,7 @@ export const inputOperationsSuite = (
         await resolveConfigReadonly(configNoDefaultPath);
       assertFailureWithMessage(
         resolveConfigReadonlyResults,
-        configMustBeObject,
+        CONFIG_MUST_BE_OBJECT_MESSAGE,
       );
     });
   });

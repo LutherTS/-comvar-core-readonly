@@ -142,3 +142,9 @@ export declare const errorConfigStatuses: {
         readonly value: "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED";
     };
 };
+export declare const miscellaneous: {
+    readonly dotJs: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MISCELLANEOUS#DOTJS";
+        readonly value: ".js";
+    };
+};

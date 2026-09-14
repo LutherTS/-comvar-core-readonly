@@ -8,17 +8,19 @@ import {
 
 import createImportFresh from "import-fresh";
 
-import { DOT_JS } from "../../constants/index.js";
+import {
+  // messages
+  CONFIG_PATH_SUPPOSED_TO_BE_STRING_MESSAGE,
+  CONFIG_PATH_SUPPOSED_TO_BE_DOT_JS_MESSAGE,
+  CONFIG_PATH_SUPPOSED_TO_BE_ABSOLUTE_MESSAGE,
+  NO_CONFIG_FILE_FOUND_MESSAGE,
+  CONFIG_PATH_SUPPOSED_TO_BE_FILE_MESSAGE,
+  CONFIG_MODULE_COULDNT_RESOLVE_MESSAGE,
+  // miscellaneous
+  DOT_JS,
+} from "../../comment-variables/items.js";
 
 import { inputStaticErrorMessages_errorStatuses } from "../../constants/errors/input/index.js";
-import {
-  configPathSupposedToBeString,
-  configPathSupposedToBeDotJs,
-  configPathSupposedToBeAbsolute,
-  noConfigFileFound,
-  configPathSupposedToBeFile,
-  configModuleCouldntResolve,
-} from "../../constants/errors/input/messages.js";
 
 /**
  * @typedef {import("../../types/index.ts").ConfigModule} ConfigModule
@@ -32,8 +34,10 @@ export const validateInput = async (/** @type {string} */ configPath) => {
   // Checks if the input argument is a string.
   if (typeof configPath !== "string") {
     return makeSuccessFalseTypeError(
-      `ERROR. ${configPathSupposedToBeString}`,
-      inputStaticErrorMessages_errorStatuses[configPathSupposedToBeString],
+      `ERROR. ${CONFIG_PATH_SUPPOSED_TO_BE_STRING_MESSAGE}`,
+      inputStaticErrorMessages_errorStatuses[
+        CONFIG_PATH_SUPPOSED_TO_BE_STRING_MESSAGE
+      ],
     );
   }
 
@@ -41,8 +45,10 @@ export const validateInput = async (/** @type {string} */ configPath) => {
   const configExtension = path.extname(configPath);
   if (configExtension !== DOT_JS) {
     return makeSuccessFalseTypeError(
-      `ERROR. ${configPathSupposedToBeDotJs}`,
-      inputStaticErrorMessages_errorStatuses[configPathSupposedToBeDotJs],
+      `ERROR. ${CONFIG_PATH_SUPPOSED_TO_BE_DOT_JS_MESSAGE}`,
+      inputStaticErrorMessages_errorStatuses[
+        CONFIG_PATH_SUPPOSED_TO_BE_DOT_JS_MESSAGE
+      ],
     );
   }
 
@@ -50,16 +56,18 @@ export const validateInput = async (/** @type {string} */ configPath) => {
   const isAbsolute = path.isAbsolute(configPath);
   if (!isAbsolute) {
     return makeSuccessFalseTypeError(
-      `ERROR. ${configPathSupposedToBeAbsolute}`,
-      inputStaticErrorMessages_errorStatuses[configPathSupposedToBeAbsolute],
+      `ERROR. ${CONFIG_PATH_SUPPOSED_TO_BE_ABSOLUTE_MESSAGE}`,
+      inputStaticErrorMessages_errorStatuses[
+        CONFIG_PATH_SUPPOSED_TO_BE_ABSOLUTE_MESSAGE
+      ],
     );
   }
 
   // Checks if the file exists.
   if (!fs.existsSync(configPath)) {
     return makeSuccessFalseTypeError(
-      `ERROR. ${noConfigFileFound}`,
-      inputStaticErrorMessages_errorStatuses[noConfigFileFound], // This effectively never happens when using @comvar/cli. The CLI tool intercepts the configPath and creates a template path if no config path is found.
+      `ERROR. ${NO_CONFIG_FILE_FOUND_MESSAGE}`,
+      inputStaticErrorMessages_errorStatuses[NO_CONFIG_FILE_FOUND_MESSAGE], // This effectively never happens when using @comvar/cli. The CLI tool intercepts the configPath and creates a template path if no config path is found.
     );
   }
 
@@ -67,8 +75,10 @@ export const validateInput = async (/** @type {string} */ configPath) => {
   const isFile = fs.statSync(configPath).isFile();
   if (!isFile) {
     return makeSuccessFalseTypeError(
-      `ERROR. ${configPathSupposedToBeFile}`,
-      inputStaticErrorMessages_errorStatuses[configPathSupposedToBeFile],
+      `ERROR. ${CONFIG_PATH_SUPPOSED_TO_BE_FILE_MESSAGE}`,
+      inputStaticErrorMessages_errorStatuses[
+        CONFIG_PATH_SUPPOSED_TO_BE_FILE_MESSAGE
+      ],
     );
   }
 
@@ -82,8 +92,10 @@ export const validateInput = async (/** @type {string} */ configPath) => {
     // oxlint-disable-next-line eslint/no-unused-vars
   } catch (_error) {
     return makeSuccessFalseTypeError(
-      `ERROR. ${configModuleCouldntResolve}`,
-      inputStaticErrorMessages_errorStatuses[configModuleCouldntResolve],
+      `ERROR. ${CONFIG_MODULE_COULDNT_RESOLVE_MESSAGE}`,
+      inputStaticErrorMessages_errorStatuses[
+        CONFIG_MODULE_COULDNT_RESOLVE_MESSAGE
+      ],
     );
   }
 

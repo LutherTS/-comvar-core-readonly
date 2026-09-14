@@ -391,6 +391,12 @@ export declare const composedVariablesExclusives: {
                 };
             };
         };
+        readonly miscellaneous: {
+            readonly dotJs: {
+                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MISCELLANEOUS#DOTJS";
+                readonly value: ".js";
+            };
+        };
     };
     readonly variables: {
         readonly _COMMENT: {

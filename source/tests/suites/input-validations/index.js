@@ -3,14 +3,16 @@ import path from "path";
 
 import { describe, it } from "node:test";
 
-import { DOT_JS } from "../../../constants/index.js";
 import {
-  configPathSupposedToBeString,
-  configPathSupposedToBeDotJs,
-  configPathSupposedToBeAbsolute,
-  noConfigFileFound,
-  configPathSupposedToBeFile,
-} from "../../../constants/errors/input/messages.js";
+  // messages
+  CONFIG_PATH_SUPPOSED_TO_BE_STRING_MESSAGE,
+  CONFIG_PATH_SUPPOSED_TO_BE_DOT_JS_MESSAGE,
+  CONFIG_PATH_SUPPOSED_TO_BE_ABSOLUTE_MESSAGE,
+  NO_CONFIG_FILE_FOUND_MESSAGE,
+  CONFIG_PATH_SUPPOSED_TO_BE_FILE_MESSAGE,
+  // miscellaneous
+  DOT_JS,
+} from "../../../comment-variables/items.js";
 
 import { RESOLVE_CONFIG_READONLY, CONFIG_PATH } from "../../constants/index.js";
 
@@ -35,7 +37,7 @@ export const inputValidationsSuite = (
       const resolveConfigReadonlyResults = await resolveConfigReadonly(2);
       assertErrorWithMessage(
         resolveConfigReadonlyResults,
-        configPathSupposedToBeString,
+        CONFIG_PATH_SUPPOSED_TO_BE_STRING_MESSAGE,
       );
     });
 
@@ -44,7 +46,7 @@ export const inputValidationsSuite = (
         await resolveConfigReadonly("not-javascript.ts");
       assertErrorWithMessage(
         resolveConfigReadonlyResults,
-        configPathSupposedToBeDotJs,
+        CONFIG_PATH_SUPPOSED_TO_BE_DOT_JS_MESSAGE,
       );
     });
 
@@ -53,14 +55,17 @@ export const inputValidationsSuite = (
         await resolveConfigReadonly("not-absolute.js");
       assertErrorWithMessage(
         resolveConfigReadonlyResults,
-        configPathSupposedToBeAbsolute,
+        CONFIG_PATH_SUPPOSED_TO_BE_ABSOLUTE_MESSAGE,
       );
     });
 
     it(`should error if \`${CONFIG_PATH}\` is not found`, async () => {
       const resolveConfigReadonlyResults =
         await resolveConfigReadonly(notFoundPath);
-      assertErrorWithMessage(resolveConfigReadonlyResults, noConfigFileFound);
+      assertErrorWithMessage(
+        resolveConfigReadonlyResults,
+        NO_CONFIG_FILE_FOUND_MESSAGE,
+      );
     });
 
     it(`should error if \`${CONFIG_PATH}\` is not a file`, async () => {
@@ -68,7 +73,7 @@ export const inputValidationsSuite = (
         await resolveConfigReadonly(folderJsPath);
       assertErrorWithMessage(
         resolveConfigReadonlyResults,
-        configPathSupposedToBeFile,
+        CONFIG_PATH_SUPPOSED_TO_BE_FILE_MESSAGE,
       );
     });
   });

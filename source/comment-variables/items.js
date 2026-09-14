@@ -3,6 +3,7 @@ import {
   errorInputStatuses,
   errorConfigMessages,
   errorConfigStatuses,
+  miscellaneous,
 } from "./groups.js";
 
 /* error input messages */
@@ -103,6 +104,8 @@ export const LIBRARIES_VALUES_CANNOT_BE_EMPTY_TRIMMED_STATUS =
   errorConfigStatuses.librariesValuesCannotBeEmptyTrimmed.value;
 
 // /* miscellaneous */
+
+export const DOT_JS = miscellaneous.dotJs.value;
 
 // export const JAVASCRIPT = miscellaneous.javascript.value;
 // export const TYPESCRIPT = miscellaneous.typescript.value;

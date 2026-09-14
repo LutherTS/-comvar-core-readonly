@@ -1,4 +1,4 @@
-import { composedVariablesExclusives } from "../../comment-variables/index.js";
+// import { composedVariablesExclusives } from "../../comment-variables/index.js";
 
 // (Eventually the whole file will be erased.)
 
@@ -16,16 +16,18 @@ import { composedVariablesExclusives } from "../../comment-variables/index.js";
 //  */
 // export const subkeySeparator = "#";
 
-/**
- * $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME
- * @public
- */
-export const defaultConfigFileName =
-  composedVariablesExclusives.variables.defaultConfigFileName.value;
+// /**
+//  * $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME
+//  * @public
+//  */
+// export const defaultConfigFileName =
+//   composedVariablesExclusives.variables.defaultConfigFileName.value;
 
-/**
- * $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#PACKAGEJSONFILENAME
- * @public
- */
-export const packageJsonFileName =
-  composedVariablesExclusives.variables.packageJsonFileName.value;
+// /**
+//  * $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#PACKAGEJSONFILENAME
+//  * @public
+//  */
+// export const packageJsonFileName =
+//   composedVariablesExclusives.variables.packageJsonFileName.value;
+
+export {};

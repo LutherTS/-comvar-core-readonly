@@ -2,8 +2,8 @@ import {
   resolveConfigReadonly,
   $COMMENT,
   SUBKEY_SEPARATOR,
-  defaultConfigFileName,
-  packageJsonFileName,
+  DEFAULT_CONFIG_FILE_NAME,
+  PACKAGE_JSON_FILE_NAME,
   configDataKeyRegex,
   configDataSubkeyRegex,
   flattenedConfigDataKeyLocalRegex,
@@ -47,9 +47,9 @@ export type $COMMENT__Type = typeof $COMMENT;
 
 export type SubkeySeparator = typeof SUBKEY_SEPARATOR;
 
-export type DefaultConfigFileName = typeof defaultConfigFileName;
+export type DefaultConfigFileName = typeof DEFAULT_CONFIG_FILE_NAME;
 
-export type PackageJsonFileName = typeof packageJsonFileName;
+export type PackageJsonFileName = typeof PACKAGE_JSON_FILE_NAME;
 
 export type ConfigDataKeyRegex = typeof configDataKeyRegex;
 

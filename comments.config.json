@@ -80,6 +80,14 @@
               "SUBKEY_SEPARATOR": {
                 "key": "EN#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR",
                 "value": "The singular character that separates segments (or subkeys) in Comment Variables keys and placeholders."
+              },
+              "DEFAULT_CONFIG_FILE_NAME": {
+                "key": "EN#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#DEFAULT_CONFIG_FILE_NAME",
+                "value": "The default file name considered at the project's root directory for the Comment Variables config."
+              },
+              "PACKAGE_JSON_FILE_NAME": {
+                "key": "EN#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#PACKAGE_JSON_FILE_NAME",
+                "value": "Useful to watch in order to refresh the Comment Variables config for `libraries` every time the project's `package.json` is updated (but not when it's created or deleted)."
               }
             }
           }
@@ -238,20 +246,7 @@
         },
         "lib": {
           "consts": {
-            "public": {
-              "subKeySeparator": {
-                "key": "EN#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR",
-                "value": "The singular character that separates segments (or subkeys) in Comment Variables keys and placeholders."
-              },
-              "defaultConfigFileName": {
-                "key": "EN#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME",
-                "value": "The default file name considered at the project's root directory for the Comment Variables config."
-              },
-              "packageJsonFileName": {
-                "key": "EN#TSDOC#SRC#LIB#CONSTS#PUBLIC#PACKAGEJSONFILENAME",
-                "value": "Useful to watch in order to refresh the Comment Variables config for `libraries` every time the project's `package.json` is updated (but not when it's created or deleted)."
-              }
-            },
+            "public": {},
             "regexes": {
               "public": {
                 "configDataKey": {
@@ -555,6 +550,14 @@
           "subkeySeparator": {
             "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#SUBKEYSEPARATOR",
             "value": "#"
+          },
+          "defaultConfigFileName": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#DEFAULTCONFIGFILENAME",
+            "value": "comments.config.js"
+          },
+          "packageJsonFileName": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#PACKAGEJSONFILENAME",
+            "value": "package.json"
           }
         },
         "identifiers": {
@@ -778,6 +781,14 @@
           "subkeySeparator": {
             "key": "EN#SHAREDVARIABLES#PUBLIC#STRINGS#SUBKEYSEPARATOR",
             "value": "#"
+          },
+          "defaultConfigFileName": {
+            "key": "EN#SHAREDVARIABLES#PUBLIC#STRINGS#DEFAULTCONFIGFILENAME",
+            "value": "comments.config.js"
+          },
+          "packageJsonFileName": {
+            "key": "EN#SHAREDVARIABLES#PUBLIC#STRINGS#PACKAGEJSONFILENAME",
+            "value": "package.json"
           }
         }
       },
@@ -799,26 +810,21 @@
               "SUBKEY_SEPARATOR": {
                 "key": "FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR",
                 "value": "Le caractère singulier qui sépare les segments (ou sous-clés) de clés et substituts Comment Variables."
+              },
+              "DEFAULT_CONFIG_FILE_NAME": {
+                "key": "FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#DEFAULT_CONFIG_FILE_NAME",
+                "value": "Le nom de fichier considéré par défaut au dossier racine du projet pour la config de Comment Variables."
+              },
+              "PACKAGE_JSON_FILE_NAME": {
+                "key": "FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#PACKAGE_JSON_FILE_NAME",
+                "value": "Particulièrement utile à surveiller afin de rafraîchir la config Comment Variables pour ses `libraries` à chaque fois que le `package.json` du projet est mis à jour (ignorant créations et suppressions)."
               }
             }
           }
         },
         "lib": {
           "consts": {
-            "public": {
-              "subKeySeparator": {
-                "key": "FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR",
-                "value": "Le caractère singulier qui sépare les segments (ou sous-clés) de clés et substituts Comment Variables."
-              },
-              "defaultConfigFileName": {
-                "key": "FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME",
-                "value": "Le nom de fichier considéré par défaut au dossier racine du projet pour la config de Comment Variables."
-              },
-              "packageJsonFileName": {
-                "key": "FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#PACKAGEJSONFILENAME",
-                "value": "Particulièrement utile à surveiller afin de rafraîchir la config Comment Variables pour ses `libraries` à chaque fois que le `package.json` du projet est mis à jour (ignorant créations et suppressions)."
-              }
-            },
+            "public": {},
             "regexes": {
               "public": {
                 "configDataKey": {
@@ -993,6 +999,14 @@
           "subkeySeparator": {
             "key": "FR#SHAREDVARIABLES#PUBLIC#STRINGS#SUBKEYSEPARATOR",
             "value": "#"
+          },
+          "defaultConfigFileName": {
+            "key": "FR#SHAREDVARIABLES#PUBLIC#STRINGS#DEFAULTCONFIGFILENAME",
+            "value": "comments.config.js"
+          },
+          "packageJsonFileName": {
+            "key": "FR#SHAREDVARIABLES#PUBLIC#STRINGS#PACKAGEJSONFILENAME",
+            "value": "package.json"
           }
         }
       },

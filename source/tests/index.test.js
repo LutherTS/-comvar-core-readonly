@@ -4,8 +4,8 @@ import {
   resolveConfigReadonly,
   $COMMENT,
   SUBKEY_SEPARATOR,
-  defaultConfigFileName,
-  packageJsonFileName,
+  DEFAULT_CONFIG_FILE_NAME,
+  PACKAGE_JSON_FILE_NAME,
   configDataKeyRegex,
   configDataSubkeyRegex,
   flattenedConfigDataKeyLocalRegex,
@@ -60,8 +60,8 @@ describe(RESOLVE_CONFIG_READONLY, () => {
 // constants tests
 $COMMENT__Suite($COMMENT);
 subkeySeparatorSuite(SUBKEY_SEPARATOR);
-defaultConfigFileNameSuite(defaultConfigFileName);
-packageJsonFileNameSuite(packageJsonFileName);
+defaultConfigFileNameSuite(DEFAULT_CONFIG_FILE_NAME);
+packageJsonFileNameSuite(PACKAGE_JSON_FILE_NAME);
 
 // regex tests
 regexSuites(

@@ -11,19 +11,16 @@ export const frData = /** @type {const} */ ({
               "Le préfixe absolu de tout et chaque substitut $COMMENT#EN#SHAREDVARIABLES#PHRASES#COMMENTVARIABLES." /* variations: $COMMENT#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT / core: $COMMENT#FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT */,
             SUBKEY_SEPARATOR:
               "Le caractère singulier qui sépare les segments (ou sous-clés) de clés et substituts Comment Variables." /* variations: $COMMENT#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR / core: $COMMENT#FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR */,
+            DEFAULT_CONFIG_FILE_NAME:
+              "Le nom de fichier considéré par défaut au dossier racine du projet pour la config de $COMMENT#EN#SHAREDVARIABLES#PHRASES#COMMENTVARIABLES." /* variations: $COMMENT#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#DEFAULT_CONFIG_FILE_NAME / core: $COMMENT#FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#DEFAULT_CONFIG_FILE_NAME */,
+            PACKAGE_JSON_FILE_NAME:
+              "Particulièrement utile à surveiller afin de rafraîchir la config Comment Variables pour ses `libraries` à chaque fois que le `package.json` du projet est mis à jour (ignorant créations et suppressions)." /* variations: $COMMENT#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#PACKAGE_JSON_FILE_NAME / core: $COMMENT#FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#PACKAGE_JSON_FILE_NAME */,
           },
         },
       },
       lib: {
         consts: {
-          public: {
-            subKeySeparator:
-              "FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR" /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR / core: $COMMENT#FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR */,
-            defaultConfigFileName:
-              "Le nom de fichier considéré par défaut au dossier racine du projet pour la config de $COMMENT#EN#SHAREDVARIABLES#PHRASES#COMMENTVARIABLES." /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME / core: $COMMENT#FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME */,
-            packageJsonFileName:
-              "Particulièrement utile à surveiller afin de rafraîchir la config Comment Variables pour ses `libraries` à chaque fois que le `package.json` du projet est mis à jour (ignorant créations et suppressions)." /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#PACKAGEJSONFILENAME / core: $COMMENT#FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#PACKAGEJSONFILENAME */,
-          },
+          public: {},
           regexes: {
             public: {
               configDataKey:
@@ -35,7 +32,7 @@ export const frData = /** @type {const} */ ({
               flattenedConfigDataKeyGlobal:
                 "Pareil que `$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#FLATTENEDCONFIGDATAKEYLOCALREGEX` mais global, tout en enlevant le `^` du début et le `$` de la fin." /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#REGEXES#PUBLIC#FLATTENEDCONFIGDATAKEYGLOBAL / core: $COMMENT#FR#TSDOC#SRC#LIB#CONSTS#REGEXES#PUBLIC#FLATTENEDCONFIGDATAKEYGLOBAL */,
               flattenedConfigDataPlaceholderLocal:
-                "Pareil que `$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#FLATTENEDCONFIGDATAKEYLOCALREGEX` mais prenant en compte le préfixe `$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#_COMMENT` et son caractère `#`, avec un groupe de capture unique pour la clé aplatie tout entière." /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#REGEXES#PUBLIC#FLATTENEDCONFIGDATAPLACEHOLDERLOCAL / core: $COMMENT#FR#TSDOC#SRC#LIB#CONSTS#REGEXES#PUBLIC#FLATTENEDCONFIGDATAPLACEHOLDERLOCAL */,
+                "Pareil que `$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#FLATTENEDCONFIGDATAKEYLOCALREGEX` mais prenant en compte le préfixe `$COMMENT#EN#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT` et son caractère `#`, avec un groupe de capture unique pour la clé aplatie tout entière." /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#REGEXES#PUBLIC#FLATTENEDCONFIGDATAPLACEHOLDERLOCAL / core: $COMMENT#FR#TSDOC#SRC#LIB#CONSTS#REGEXES#PUBLIC#FLATTENEDCONFIGDATAPLACEHOLDERLOCAL */,
               flattenedConfigDataPlaceholderGlobal:
                 "Pareil que `$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#FLATTENEDCONFIGDATAPLACEHOLDERLOCALREGEX` mais global, tout en enlevant le `^` du début et le `$` de la fin." /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#REGEXES#PUBLIC#FLATTENEDCONFIGDATAPLACEHOLDERGLOBAL / core: $COMMENT#FR#TSDOC#SRC#LIB#CONSTS#REGEXES#PUBLIC#FLATTENEDCONFIGDATAPLACEHOLDERGLOBAL */,
             },
@@ -140,6 +137,10 @@ export const frData = /** @type {const} */ ({
           "EN#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT" /* variations: $COMMENT#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT / core: $COMMENT#FR#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT */,
         subkeySeparator:
           "EN#SHAREDVARIABLES#PUBLIC#STRINGS#SUBKEYSEPARATOR" /* variations: $COMMENT#SHAREDVARIABLES#PUBLIC#STRINGS#SUBKEYSEPARATOR / core: $COMMENT#EN#SHAREDVARIABLES#PUBLIC#STRINGS#SUBKEYSEPARATOR */,
+        defaultConfigFileName:
+          "EN#SHAREDVARIABLES#PUBLIC#STRINGS#DEFAULTCONFIGFILENAME" /* variations: $COMMENT#SHAREDVARIABLES#PUBLIC#STRINGS#DEFAULTCONFIGFILENAME / core: $COMMENT#FR#SHAREDVARIABLES#PUBLIC#STRINGS#DEFAULTCONFIGFILENAME */,
+        packageJsonFileName:
+          "EN#SHAREDVARIABLES#PUBLIC#STRINGS#PACKAGEJSONFILENAME" /* variations: $COMMENT#SHAREDVARIABLES#PUBLIC#STRINGS#PACKAGEJSONFILENAME / core: $COMMENT#FR#SHAREDVARIABLES#PUBLIC#STRINGS#PACKAGEJSONFILENAME */,
       },
     },
 

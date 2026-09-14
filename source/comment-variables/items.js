@@ -126,6 +126,16 @@ export const $COMMENT = strings._COMMENT.value;
  * @public
  */
 export const SUBKEY_SEPARATOR = strings.subkeySeparator.value;
+/**
+ * $COMMENT#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#DEFAULT_CONFIG_FILE_NAME
+ * @public
+ */
+export const DEFAULT_CONFIG_FILE_NAME = strings.defaultConfigFileName.value;
+/**
+ * $COMMENT#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#PACKAGE_JSON_FILE_NAME
+ * @public
+ */
+export const PACKAGE_JSON_FILE_NAME = strings.packageJsonFileName.value;
 
 // /* object identifiers */
 

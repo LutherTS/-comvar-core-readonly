@@ -54,3 +54,17 @@ export declare const DEFAULT_CONFIG_FILE_NAME: "comments.config.js";
  * @public $COMMENT#_COMVAR_CORE_READONLY#PUBLIC#PACKAGE_JSON_FILE_NAME
  */
 export declare const PACKAGE_JSON_FILE_NAME: "package.json";
+export declare const $COMMENT_IDENTIFIER: "$COMMENT";
+export declare const SUBKEY_SEPARATOR_IDENTIFIER: "SUBKEY_SEPARATOR";
+export declare const DEFAULT_CONFIG_FILE_NAME_IDENTIFIER: "DEFAULT_CONFIG_FILE_NAME";
+export declare const PACKAGE_JSON_FILE_NAME_IDENTIFIER: "PACKAGE_JSON_FILE_NAME";
+export declare const CONFIG_DATA_KEY_REGEX_IDENTIFIER: "configDataKeyRegex";
+export declare const CONFIG_DATA_SUBKEY_REGEX_IDENTIFIER: "configDataSubkeyRegex";
+export declare const FLATTENED_CONFIG_DATA_KEY_LOCAL_REGEX_IDENTIFIER: "flattenedConfigDataKeyLocalRegex";
+export declare const FLATTENED_CONFIG_DATA_KEY_GLOBAL_REGEX_IDENTIFIER: "flattenedConfigDataKeyGlobalRegex";
+export declare const FLATTENED_CONFIG_DATA_PLACEHOLDER_LOCAL_REGEX_IDENTIFIER: "flattenedConfigDataPlaceholderLocalRegex";
+export declare const FLATTENED_CONFIG_DATA_PLACEHOLDER_GLOBAL_REGEX_IDENTIFIER: "flattenedConfigDataPlaceholderGlobalRegex";
+export declare const RESOLVE_CONFIG_READONLY_IDENTIFIER: "resolveConfigReadonly";
+export declare const CONFIG_PATH_IDENTIFIER: "configPath";
+export declare const LIBRARIES_IDENTIFIER: "libraries";
+export declare const SAME_REFERENCE_IDENTIFIER: "sameReference";

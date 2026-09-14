@@ -27,7 +27,10 @@ import {
   ],
 */
 
-import { RESOLVE_CONFIG_READONLY } from "./constants/index.js";
+import {
+  // function identifiers
+  RESOLVE_CONFIG_READONLY_IDENTIFIER,
+} from "../comment-variables/items.js";
 
 import { initialSuite } from "./suites/initial/index.js";
 import { inputValidationsSuite } from "./suites/input-validations/index.js";
@@ -40,7 +43,7 @@ import { defaultConfigFileNameSuite } from "./suites/default-config-file-name/in
 import { packageJsonFileNameSuite } from "./suites/package-json-file-name/index.js";
 import { regexSuites } from "./suites/regexes/index.js";
 
-describe(RESOLVE_CONFIG_READONLY, () => {
+describe(RESOLVE_CONFIG_READONLY_IDENTIFIER, () => {
   // initial tests
   initialSuite(resolveConfigReadonly);
 

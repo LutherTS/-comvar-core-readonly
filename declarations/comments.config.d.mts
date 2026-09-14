@@ -359,23 +359,6 @@ export declare const resolvedConfigData: {
                 };
             };
         };
-        readonly forComposedVariables: {
-            readonly variables: {
-                readonly resolveConfigReadonly: {
-                    readonly key: "EN#FORCOMPOSEDVARIABLES#VARIABLES#RESOLVECONFIGREADONLY";
-                    readonly value: "resolveConfigReadonly";
-                };
-                readonly defaultConfigFileName: {
-                    readonly key: "EN#FORCOMPOSEDVARIABLES#VARIABLES#DEFAULTCONFIGFILENAME";
-                    readonly value: "defaultConfigFileName";
-                };
-                readonly packageJsonFileName: {
-                    readonly key: "EN#FORCOMPOSEDVARIABLES#VARIABLES#PACKAGEJSONFILENAME";
-                    readonly value: "packageJsonFileName";
-                };
-            };
-            readonly arguments: {};
-        };
         readonly composedVariablesExclusives: {
             readonly words: {};
             readonly phrases: {};
@@ -561,68 +544,73 @@ export declare const resolvedConfigData: {
                     };
                 };
                 readonly identifiers: {
-                    readonly strings: {};
+                    readonly strings: {
+                        readonly _COMMENT: {
+                            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#STRINGS#_COMMENT";
+                            readonly value: "$COMMENT";
+                        };
+                        readonly subkeySeparator: {
+                            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#STRINGS#SUBKEYSEPARATOR";
+                            readonly value: "SUBKEY_SEPARATOR";
+                        };
+                        readonly defaultConfigFileName: {
+                            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#STRINGS#DEFAULTCONFIGFILENAME";
+                            readonly value: "DEFAULT_CONFIG_FILE_NAME";
+                        };
+                        readonly packageJsonFileName: {
+                            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#STRINGS#PACKAGEJSONFILENAME";
+                            readonly value: "PACKAGE_JSON_FILE_NAME";
+                        };
+                    };
+                    readonly regexes: {
+                        readonly configDataKeyRegex: {
+                            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#REGEXES#CONFIGDATAKEYREGEX";
+                            readonly value: "configDataKeyRegex";
+                        };
+                        readonly configDataSubkeyRegex: {
+                            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#REGEXES#CONFIGDATASUBKEYREGEX";
+                            readonly value: "configDataSubkeyRegex";
+                        };
+                        readonly flattenedConfigDataKeyLocalRegex: {
+                            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAKEYLOCALREGEX";
+                            readonly value: "flattenedConfigDataKeyLocalRegex";
+                        };
+                        readonly flattenedConfigDataKeyGlobalRegex: {
+                            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAKEYGLOBALREGEX";
+                            readonly value: "flattenedConfigDataKeyGlobalRegex";
+                        };
+                        readonly flattenedConfigDataPlaceholderLocalRegex: {
+                            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAPLACEHOLDERLOCALREGEX";
+                            readonly value: "flattenedConfigDataPlaceholderLocalRegex";
+                        };
+                        readonly flattenedConfigDataPlaceholderGlobalRegex: {
+                            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAPLACEHOLDERGLOBALREGEX";
+                            readonly value: "flattenedConfigDataPlaceholderGlobalRegex";
+                        };
+                    };
+                    readonly functions: {
+                        readonly resolveConfigReadonly: {
+                            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#FUNCTIONS#RESOLVECONFIGREADONLY";
+                            readonly value: "resolveConfigReadonly";
+                        };
+                    };
+                    readonly arguments: {
+                        readonly configPath: {
+                            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#ARGUMENTS#CONFIGPATH";
+                            readonly value: "configPath";
+                        };
+                    };
+                    readonly properties: {
+                        readonly libraries: {
+                            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#PROPERTIES#LIBRARIES";
+                            readonly value: "libraries";
+                        };
+                        readonly sameReference: {
+                            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#PROPERTIES#SAMEREFERENCE";
+                            readonly value: "sameReference";
+                        };
+                    };
                 };
-            };
-            readonly variables: {
-                readonly _COMMENT: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#_COMMENT";
-                    readonly value: "$COMMENT";
-                };
-                readonly subkeySeparator: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#SUBKEYSEPARATOR";
-                    readonly value: "subkeySeparator";
-                };
-                readonly defaultConfigFileName: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#DEFAULTCONFIGFILENAME";
-                    readonly value: "comments.config.js";
-                };
-                readonly packageJsonFileName: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#PACKAGEJSONFILENAME";
-                    readonly value: "package.json";
-                };
-                readonly libraries: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#LIBRARIES";
-                    readonly value: "libraries";
-                };
-                readonly sameReference: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#SAMEREFERENCE";
-                    readonly value: "sameReference";
-                };
-                readonly configDataKeyRegex: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#CONFIGDATAKEYREGEX";
-                    readonly value: "configDataKeyRegex";
-                };
-                readonly configDataSubkeyRegex: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#CONFIGDATASUBKEYREGEX";
-                    readonly value: "configDataSubkeyRegex";
-                };
-                readonly flattenedConfigDataKeyLocalRegex: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#FLATTENEDCONFIGDATAKEYLOCALREGEX";
-                    readonly value: "flattenedConfigDataKeyLocalRegex";
-                };
-                readonly flattenedConfigDataKeyGlobalRegex: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#FLATTENEDCONFIGDATAKEYGLOBALREGEX";
-                    readonly value: "flattenedConfigDataKeyGlobalRegex";
-                };
-                readonly flattenedConfigDataPlaceholderLocalRegex: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#FLATTENEDCONFIGDATAPLACEHOLDERLOCALREGEX";
-                    readonly value: "flattenedConfigDataPlaceholderLocalRegex";
-                };
-                readonly flattenedConfigDataPlaceholderGlobalRegex: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#FLATTENEDCONFIGDATAPLACEHOLDERGLOBALREGEX";
-                    readonly value: "flattenedConfigDataPlaceholderGlobalRegex";
-                };
-            };
-            readonly arguments: {
-                readonly configPath: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#CONFIGPATH";
-                    readonly value: "configPath";
-                };
-            };
-            readonly dotJs: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DOTJS";
-                readonly value: ".js";
             };
             readonly couldntPreZod: {
                 readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#COULDNTPREZOD";

@@ -779,6 +779,74 @@ export const resolvedConfigData = /** @type {const} */ ({
             "key": "EN#SHAREDVARIABLES#PUBLIC#STRINGS#PACKAGEJSONFILENAME",
             "value": "package.json"
           }
+        },
+        "identifiers": {
+          "strings": {
+            "_COMMENT": {
+              "key": "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#STRINGS#_COMMENT",
+              "value": "$COMMENT"
+            },
+            "subkeySeparator": {
+              "key": "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#STRINGS#SUBKEYSEPARATOR",
+              "value": "SUBKEY_SEPARATOR"
+            },
+            "defaultConfigFileName": {
+              "key": "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#STRINGS#DEFAULTCONFIGFILENAME",
+              "value": "DEFAULT_CONFIG_FILE_NAME"
+            },
+            "packageJsonFileName": {
+              "key": "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#STRINGS#PACKAGEJSONFILENAME",
+              "value": "PACKAGE_JSON_FILE_NAME"
+            }
+          },
+          "regexes": {
+            "configDataKeyRegex": {
+              "key": "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#CONFIGDATAKEYREGEX",
+              "value": "configDataKeyRegex"
+            },
+            "configDataSubkeyRegex": {
+              "key": "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#CONFIGDATASUBKEYREGEX",
+              "value": "configDataSubkeyRegex"
+            },
+            "flattenedConfigDataKeyLocalRegex": {
+              "key": "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAKEYLOCALREGEX",
+              "value": "flattenedConfigDataKeyLocalRegex"
+            },
+            "flattenedConfigDataKeyGlobalRegex": {
+              "key": "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAKEYGLOBALREGEX",
+              "value": "flattenedConfigDataKeyGlobalRegex"
+            },
+            "flattenedConfigDataPlaceholderLocalRegex": {
+              "key": "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAPLACEHOLDERLOCALREGEX",
+              "value": "flattenedConfigDataPlaceholderLocalRegex"
+            },
+            "flattenedConfigDataPlaceholderGlobalRegex": {
+              "key": "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAPLACEHOLDERGLOBALREGEX",
+              "value": "flattenedConfigDataPlaceholderGlobalRegex"
+            }
+          },
+          "functions": {
+            "resolveConfigReadonly": {
+              "key": "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#FUNCTIONS#RESOLVECONFIGREADONLY",
+              "value": "resolveConfigReadonly"
+            }
+          },
+          "arguments": {
+            "configPath": {
+              "key": "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#ARGUMENTS#CONFIGPATH",
+              "value": "configPath"
+            }
+          },
+          "properties": {
+            "libraries": {
+              "key": "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#PROPERTIES#LIBRARIES",
+              "value": "libraries"
+            },
+            "sameReference": {
+              "key": "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#PROPERTIES#SAMEREFERENCE",
+              "value": "sameReference"
+            }
+          }
         }
       },
       "notRuntimeVariables": {
@@ -996,6 +1064,74 @@ export const resolvedConfigData = /** @type {const} */ ({
           "packageJsonFileName": {
             "key": "FR#SHAREDVARIABLES#PUBLIC#STRINGS#PACKAGEJSONFILENAME",
             "value": "package.json"
+          }
+        },
+        "identifiers": {
+          "strings": {
+            "_COMMENT": {
+              "key": "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#STRINGS#_COMMENT",
+              "value": "$COMMENT"
+            },
+            "subkeySeparator": {
+              "key": "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#STRINGS#SUBKEYSEPARATOR",
+              "value": "SUBKEY_SEPARATOR"
+            },
+            "defaultConfigFileName": {
+              "key": "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#STRINGS#DEFAULTCONFIGFILENAME",
+              "value": "DEFAULT_CONFIG_FILE_NAME"
+            },
+            "packageJsonFileName": {
+              "key": "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#STRINGS#PACKAGEJSONFILENAME",
+              "value": "PACKAGE_JSON_FILE_NAME"
+            }
+          },
+          "regexes": {
+            "configDataKeyRegex": {
+              "key": "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#CONFIGDATAKEYREGEX",
+              "value": "configDataKeyRegex"
+            },
+            "configDataSubkeyRegex": {
+              "key": "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#CONFIGDATASUBKEYREGEX",
+              "value": "configDataSubkeyRegex"
+            },
+            "flattenedConfigDataKeyLocalRegex": {
+              "key": "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAKEYLOCALREGEX",
+              "value": "flattenedConfigDataKeyLocalRegex"
+            },
+            "flattenedConfigDataKeyGlobalRegex": {
+              "key": "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAKEYGLOBALREGEX",
+              "value": "flattenedConfigDataKeyGlobalRegex"
+            },
+            "flattenedConfigDataPlaceholderLocalRegex": {
+              "key": "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAPLACEHOLDERLOCALREGEX",
+              "value": "flattenedConfigDataPlaceholderLocalRegex"
+            },
+            "flattenedConfigDataPlaceholderGlobalRegex": {
+              "key": "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAPLACEHOLDERGLOBALREGEX",
+              "value": "flattenedConfigDataPlaceholderGlobalRegex"
+            }
+          },
+          "functions": {
+            "resolveConfigReadonly": {
+              "key": "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#FUNCTIONS#RESOLVECONFIGREADONLY",
+              "value": "resolveConfigReadonly"
+            }
+          },
+          "arguments": {
+            "configPath": {
+              "key": "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#ARGUMENTS#CONFIGPATH",
+              "value": "configPath"
+            }
+          },
+          "properties": {
+            "libraries": {
+              "key": "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#PROPERTIES#LIBRARIES",
+              "value": "libraries"
+            },
+            "sameReference": {
+              "key": "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#PROPERTIES#SAMEREFERENCE",
+              "value": "sameReference"
+            }
           }
         }
       },

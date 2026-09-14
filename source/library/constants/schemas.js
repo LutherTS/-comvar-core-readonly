@@ -1,16 +1,18 @@
 import * as z from "zod";
 
-import { configMustBeObject } from "../../constants/errors/input/messages.js";
 import {
-  librariesShouldBeRecord,
-  librariesMustNotBeEmpty,
-  librariesMustSubKey,
-  librariesRecordMustBeRecords,
-  librariesRecordsMustNotBeEmpty,
-  librariesMustKey,
-  librariesValuesMustBeStrings,
-  librariesValuesCannotBeEmptyTrimmed,
-} from "../../constants/errors/config/messages.js";
+  // input
+  CONFIG_MUST_BE_OBJECT_MESSAGE,
+  // config
+  LIBRARIES_SHOULD_BE_RECORD_MESSAGE,
+  LIBRARIES_MUST_NOT_BE_EMPTY_MESSAGE,
+  LIBRARIES_MUST_SUB_KEY_MESSAGE,
+  LIBRARIES_RECORD_MUST_BE_RECORDS_MESSAGE,
+  LIBRARIES_RECORDS_MUST_NOT_BE_EMPTY_MESSAGE,
+  LIBRARIES_MUST_KEY_MESSAGE,
+  LIBRARIES_VALUES_MUST_BE_STRINGS_MESSAGE,
+  LIBRARIES_VALUES_CANNOT_BE_EMPTY_TRIMMED_MESSAGE,
+} from "../../comment-variables/items.js";
 
 import {
   configDataSubkeyRegex,
@@ -22,7 +24,7 @@ import {
 // ConfigPreSchema
 
 export const ConfigPreSchema = z.record(z.string(), z.unknown(), {
-  error: configMustBeObject,
+  error: CONFIG_MUST_BE_OBJECT_MESSAGE,
 });
 
 /* config schemas */
@@ -39,17 +41,17 @@ export const ConfigLibrariesSchema = z
         z.string(),
         z
           .string({
-            error: librariesValuesMustBeStrings,
+            error: LIBRARIES_VALUES_MUST_BE_STRINGS_MESSAGE,
           })
           .refine(
             (value) => {
               if (value.length && !value.trim()) return false;
               return true;
             },
-            { error: librariesValuesCannotBeEmptyTrimmed },
+            { error: LIBRARIES_VALUES_CANNOT_BE_EMPTY_TRIMMED_MESSAGE },
           ),
         {
-          error: librariesRecordMustBeRecords,
+          error: LIBRARIES_RECORD_MUST_BE_RECORDS_MESSAGE,
         },
       )
       .check((context) => {
@@ -58,7 +60,7 @@ export const ConfigLibrariesSchema = z
         const secondLevelRecordKeys = Object.keys(secondLevelRecord);
         if (secondLevelRecordKeys.length === 0) {
           context.issues.push({
-            message: librariesRecordsMustNotBeEmpty,
+            message: LIBRARIES_RECORDS_MUST_NOT_BE_EMPTY_MESSAGE,
             input: context.value,
           });
         }
@@ -66,14 +68,14 @@ export const ConfigLibrariesSchema = z
         for (const key of secondLevelRecordKeys) {
           if (!flattenedConfigDataKeyLocalRegex.test(key)) {
             context.issues.push({
-              message: librariesMustKey,
+              message: LIBRARIES_MUST_KEY_MESSAGE,
               input: context.value,
             });
           }
         }
       }),
     {
-      error: librariesShouldBeRecord,
+      error: LIBRARIES_SHOULD_BE_RECORD_MESSAGE,
     },
   )
   .check((context) => {
@@ -82,7 +84,7 @@ export const ConfigLibrariesSchema = z
     const topLevelRecordKeys = Object.keys(topLevelRecord);
     if (topLevelRecordKeys.length === 0) {
       context.issues.push({
-        message: librariesMustNotBeEmpty,
+        message: LIBRARIES_MUST_NOT_BE_EMPTY_MESSAGE,
         input: context.value,
       });
     }
@@ -90,7 +92,7 @@ export const ConfigLibrariesSchema = z
     for (const key of topLevelRecordKeys) {
       if (!configDataSubkeyRegex.test(key)) {
         context.issues.push({
-          message: librariesMustSubKey,
+          message: LIBRARIES_MUST_SUB_KEY_MESSAGE,
           input: context.value,
         });
       }

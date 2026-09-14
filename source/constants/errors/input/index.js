@@ -1,39 +1,61 @@
 import {
-  configPathSupposedToBeString,
-  configPathSupposedToBeDotJs,
-  configPathSupposedToBeAbsolute,
-  noConfigFileFound,
-  configPathSupposedToBeFile,
-  configModuleCouldntResolve,
-  configCouldntPreZod,
-  configMustBeObject,
-} from "./messages.js";
-import {
-  CONFIGPATH_NOT_STRING,
-  CONFIGPATH_NOT_DOT_JS,
-  CONFIGPATH_NOT_ABSOLUTE,
-  CONFIG_FILE_NOT_FOUND,
-  CONFIGPATH_NOT_FILE,
-  CONFIG_MODULE_NOT_RESOLVED,
-  CONFIG_PRE_INVALID,
-  CONFIG_NOT_OBJECT,
-} from "./statuses.js";
+  // messages
+  CONFIG_PATH_SUPPOSED_TO_BE_STRING_MESSAGE,
+  CONFIG_PATH_SUPPOSED_TO_BE_DOT_JS_MESSAGE,
+  CONFIG_PATH_SUPPOSED_TO_BE_ABSOLUTE_MESSAGE,
+  NO_CONFIG_FILE_FOUND_MESSAGE,
+  CONFIG_PATH_SUPPOSED_TO_BE_FILE_MESSAGE,
+  CONFIG_MODULE_COULDNT_RESOLVE_MESSAGE,
+  CONFIG_COULDNT_PRE_ZOD_MESSAGE,
+  CONFIG_MUST_BE_OBJECT_MESSAGE,
+  // statuses
+  CONFIG_PATH_SUPPOSED_TO_BE_STRING_STATUS,
+  CONFIG_PATH_SUPPOSED_TO_BE_DOT_JS_STATUS,
+  CONFIG_PATH_SUPPOSED_TO_BE_ABSOLUTE_STATUS,
+  NO_CONFIG_FILE_FOUND_STATUS,
+  CONFIG_PATH_SUPPOSED_TO_BE_FILE_STATUS,
+  CONFIG_MODULE_COULDNT_RESOLVE_STATUS,
+  CONFIG_COULDNT_PRE_ZOD_STATUS,
+  CONFIG_MUST_BE_OBJECT_STATUS,
+} from "../../../comment-variables/items.js";
+
+/* error messages */
+
+export const configPreStaticErrorMessages = /** @type {const} */ ([
+  CONFIG_MUST_BE_OBJECT_MESSAGE,
+]);
+export const configPreStaticErrorMessagesSet = new Set(
+  configPreStaticErrorMessages,
+);
+
+/* error statuses */
+
+export const configPreStaticErrorStatuses = /** @type {const} */ ([
+  CONFIG_MUST_BE_OBJECT_STATUS,
+]);
+export const configPreStaticErrorStatusesSet = new Set(
+  configPreStaticErrorStatuses,
+);
 
 /* error messages to error statuses */
 
-export const configPreStaticErrorMessages_errorStatuses = Object.freeze({
-  [configMustBeObject]: CONFIG_NOT_OBJECT,
-});
+export const configPreStaticErrorMessages_errorStatuses = {
+  [CONFIG_MUST_BE_OBJECT_MESSAGE]: CONFIG_MUST_BE_OBJECT_STATUS,
+};
 
-export const inputStaticErrorMessages_errorStatuses = Object.freeze({
+export const inputStaticErrorMessages_errorStatuses = /** @type {const} */ ({
   ...configPreStaticErrorMessages_errorStatuses,
 
-  [configPathSupposedToBeString]: CONFIGPATH_NOT_STRING,
-  [configPathSupposedToBeDotJs]: CONFIGPATH_NOT_DOT_JS,
-  [configPathSupposedToBeAbsolute]: CONFIGPATH_NOT_ABSOLUTE,
-  [noConfigFileFound]: CONFIG_FILE_NOT_FOUND,
-  [configPathSupposedToBeFile]: CONFIGPATH_NOT_FILE,
-  [configModuleCouldntResolve]: CONFIG_MODULE_NOT_RESOLVED,
+  [CONFIG_PATH_SUPPOSED_TO_BE_STRING_MESSAGE]:
+    CONFIG_PATH_SUPPOSED_TO_BE_STRING_STATUS,
+  [CONFIG_PATH_SUPPOSED_TO_BE_DOT_JS_MESSAGE]:
+    CONFIG_PATH_SUPPOSED_TO_BE_DOT_JS_STATUS,
+  [CONFIG_PATH_SUPPOSED_TO_BE_ABSOLUTE_MESSAGE]:
+    CONFIG_PATH_SUPPOSED_TO_BE_ABSOLUTE_STATUS,
+  [NO_CONFIG_FILE_FOUND_MESSAGE]: NO_CONFIG_FILE_FOUND_STATUS,
+  [CONFIG_PATH_SUPPOSED_TO_BE_FILE_MESSAGE]:
+    CONFIG_PATH_SUPPOSED_TO_BE_FILE_STATUS,
+  [CONFIG_MODULE_COULDNT_RESOLVE_MESSAGE]: CONFIG_MODULE_COULDNT_RESOLVE_STATUS,
 
-  [configCouldntPreZod]: CONFIG_PRE_INVALID,
+  [CONFIG_COULDNT_PRE_ZOD_MESSAGE]: CONFIG_COULDNT_PRE_ZOD_STATUS,
 });

@@ -15,6 +15,8 @@ export const CONFIG_MODULE_NOT_RESOLVED = "CONFIG_MODULE_NOT_RESOLVED";
 
 /* statuses for static errors - config (pre) */
 
+export { CONFIG_COULDNT_PRE_ZOD_STATUS } from "../../../comment-variables/items.js";
+
 /** $COMMENT#TSDOC#SRC#CONSTS#ERRORS#INPUT#STATUSES#CONFIG_PRE_INVALID */
 export const CONFIG_PRE_INVALID = "CONFIG_PRE_INVALID";
 
@@ -25,9 +27,9 @@ export const CONFIG_NOT_OBJECT = "CONFIG_NOT_OBJECT";
 
 // static error statuses arrays and sets
 
-export const configPreStaticErrorStatuses = /** @type {const} */ ([
-  CONFIG_NOT_OBJECT,
-]);
-export const configPreStaticErrorStatusesSet = new Set(
-  configPreStaticErrorStatuses,
-);
+// export const configPreStaticErrorStatuses = /** @type {const} */ ([
+//   CONFIG_NOT_OBJECT,
+// ]);
+// export const configPreStaticErrorStatusesSet = new Set(
+//   configPreStaticErrorStatuses,
+// );

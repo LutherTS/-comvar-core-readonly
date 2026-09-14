@@ -24,6 +24,24 @@ export declare const commentVariablesData: {
             readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#RESOLVECONFIGREADONLY": "Initially verifies, validates and resolves the config path to retrieve the config and provide its `libraries` key data.";
             readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#CONFIGPATH": "The absolute path of the config regardless of the manner through which it is provided. That being said, Comment Variables now requires a default `comments.config.js` at the project's root directory for both its `@comvar/cli` and its extensions for VS Code.";
             readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#RESOLVECONFIGREADONLY": "The config and its `libraries` data, or lack thereof for the latter via `null`, inside a `{success: true}` object, at its `config` and `libraries` keys respectively, along with the flattened, non-null `libraryVariationKeys_libraryVariationValues` data for easier consumption. Also includes the `code` and the ESLint `SourceCode` of the config file, along with its lists of imported JSON files to be watched for changes. In case of an error, a `{success: false}` object is returned instead so that errors can be reused adequately on the CLI and in the extensions for VS Code.";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGPATHSUPPOSEDTOBESTRING": "CONFIG_PATH_NOT_STRING";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGPATHSUPPOSEDTOBEDOTJS": "CONFIG_PATH_NOT_DOT_JS";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGPATHSUPPOSEDTOBEABSOLUTE": "CONFIG_PATH_NOT_ABSOLUTE";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#NOCONFIGFILEFOUND": "CONFIG_FILE_NOT_FOUND";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGPATHSUPPOSEDTOBEFILE": "CONFIG_PATH_NOT_FILE";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGMODULECOULDNTRESOLVE": "CONFIG_MODULE_NOT_RESOLVED";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGCOULDNTPREZOD": "CONFIG_PRE_INVALID";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGMUSTBEOBJECT": "CONFIG_NOT_OBJECT";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESCOULDNTZOD": "LIBRARIES_INVALID";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESSHOULDBERECORD": "LIBRARIES_NOT_RECORD";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTNOTBEEMPTY": "LIBRARIES_EMPTY";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTSUBKEY": "LIBRARIES_NOT_SUBKEY_CONFORM";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESRECORDMUSTBERECORDS": "LIBRARIES_RECORD_NOT_RECORDS";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESRECORDSMUSTNOTBEEMPTY": "LIBRARIES_RECORDS_EMPTY";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTKEY": "LIBRARIES_NOT_KEY_CONFORM";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESMUSTBESTRINGS": "LIBRARIES_RECORD_RECORDS_VALUES_NOT_STRINGS";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYSTRINGS": "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_STRINGS";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED": "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED";
             readonly "_COMVAR_CORE_READONLY#PUBLIC#RESOLVEDPUBLICDATA": "";
             readonly "_COMVAR_CORE_READONLY#PUBLIC#RESOLVECONFIGREADONLY": "";
             readonly "_COMVAR_CORE_READONLY#PUBLIC#CONFIGDATAKEYREGEX": "";
@@ -51,6 +69,24 @@ export declare const commentVariablesData: {
             readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#RESOLVECONFIGREADONLY": "Vérifie, valide et résout de façon initiale le chemin de la config pour en obtenir la config et en fournir les données de sa clé `libraries`.";
             readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#CONFIGPATH": "Le chemin absolu de la config qu'importe la manière dont il est fourni. Cela dit, Comment Variables requiert désormais par défaut un fichier `comments.config.js` au dossier racine du projet en cours, tant pour sa `@comvar/cli` que pour ses extensions pour VS Code.";
             readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#RESOLVECONFIGREADONLY": "La config et ses données `libraries`, ou leur absence pour ces dernières via `null`, dans un objet `{success: true}` à ses clés `config` et `libraries` respectivement, avec aussi `libraryVariationKeys_libraryVariationValues` : une version aplatie et non-nulle de `libraries` pour en faciliter l'usage. Inclut aussi le `code` et le `SourceCode` ESLint du fichier de config, avec les listes de ses fichiers JSON importés pour en observer les changements. En cas d'erreur, un objet `{success: false}` est retourné à la place de sorte que les erreurs puissent être réutilisées de façons adéquates dans l'outil ligne de commande et dans les extensions pour VS Code.";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGPATHSUPPOSEDTOBESTRING": "CONFIG_PATH_NOT_STRING";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGPATHSUPPOSEDTOBEDOTJS": "CONFIG_PATH_NOT_DOT_JS";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGPATHSUPPOSEDTOBEABSOLUTE": "CONFIG_PATH_NOT_ABSOLUTE";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#NOCONFIGFILEFOUND": "CONFIG_FILE_NOT_FOUND";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGPATHSUPPOSEDTOBEFILE": "CONFIG_PATH_NOT_FILE";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGMODULECOULDNTRESOLVE": "CONFIG_MODULE_NOT_RESOLVED";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGCOULDNTPREZOD": "CONFIG_PRE_INVALID";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGMUSTBEOBJECT": "CONFIG_NOT_OBJECT";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESCOULDNTZOD": "LIBRARIES_INVALID";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESSHOULDBERECORD": "LIBRARIES_NOT_RECORD";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTNOTBEEMPTY": "LIBRARIES_EMPTY";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTSUBKEY": "LIBRARIES_NOT_SUBKEY_CONFORM";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESRECORDMUSTBERECORDS": "LIBRARIES_RECORD_NOT_RECORDS";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESRECORDSMUSTNOTBEEMPTY": "LIBRARIES_RECORDS_EMPTY";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTKEY": "LIBRARIES_NOT_KEY_CONFORM";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESMUSTBESTRINGS": "LIBRARIES_RECORD_RECORDS_VALUES_NOT_STRINGS";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYSTRINGS": "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_STRINGS";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED": "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED";
             readonly "_COMVAR_CORE_READONLY#PUBLIC#RESOLVEDPUBLICDATA": "";
             readonly "_COMVAR_CORE_READONLY#PUBLIC#RESOLVECONFIGREADONLY": "";
             readonly "_COMVAR_CORE_READONLY#PUBLIC#CONFIGDATAKEYREGEX": "";
@@ -166,28 +202,28 @@ export declare const resolveConfigReadonly: (configPath: string) => Promise<{
     readonly errors: readonly [{
         readonly type: "error";
         readonly message: "ERROR. `configPath` is supposed to be a file.";
-        readonly status: "CONFIGPATH_NOT_FILE";
+        readonly status: "CONFIG_PATH_NOT_FILE";
     }];
 } | {
     readonly success: false;
     readonly errors: readonly [{
         readonly type: "error";
         readonly message: "ERROR. `configPath` is supposed to be a string.";
-        readonly status: "CONFIGPATH_NOT_STRING";
+        readonly status: "CONFIG_PATH_NOT_STRING";
     }];
 } | {
     readonly success: false;
     readonly errors: readonly [{
         readonly type: "error";
         readonly message: "ERROR. `configPath` is supposed to be absolute.";
-        readonly status: "CONFIGPATH_NOT_ABSOLUTE";
+        readonly status: "CONFIG_PATH_NOT_ABSOLUTE";
     }];
 } | {
     readonly success: false;
     readonly errors: readonly [{
         readonly type: "error";
         readonly message: "ERROR. `configPath` is supposed to be strictly JavaScript (`.js` only).";
-        readonly status: "CONFIGPATH_NOT_DOT_JS";
+        readonly status: "CONFIG_PATH_NOT_DOT_JS";
     }];
 } | {
     readonly success: false;

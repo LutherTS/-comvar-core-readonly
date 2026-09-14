@@ -18,4 +18,3 @@ export declare const defaultConfigFileName: "comments.config.js";
  * @public $COMMENT#_COMVAR_CORE_READONLY#PUBLIC#PACKAGEJSONFILENAME
  */
 export declare const packageJsonFileName: "package.json";
-export declare const MODULE_TO_LOAD = "MODULE_TO_LOAD";

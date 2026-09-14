@@ -18,28 +18,28 @@ export declare const validateInput: (configPath: string) => Promise<{
     readonly errors: readonly [{
         readonly type: "error";
         readonly message: "ERROR. `configPath` is supposed to be a file.";
-        readonly status: "CONFIGPATH_NOT_FILE";
+        readonly status: "CONFIG_PATH_NOT_FILE";
     }];
 } | {
     readonly success: false;
     readonly errors: readonly [{
         readonly type: "error";
         readonly message: "ERROR. `configPath` is supposed to be a string.";
-        readonly status: "CONFIGPATH_NOT_STRING";
+        readonly status: "CONFIG_PATH_NOT_STRING";
     }];
 } | {
     readonly success: false;
     readonly errors: readonly [{
         readonly type: "error";
         readonly message: "ERROR. `configPath` is supposed to be absolute.";
-        readonly status: "CONFIGPATH_NOT_ABSOLUTE";
+        readonly status: "CONFIG_PATH_NOT_ABSOLUTE";
     }];
 } | {
     readonly success: false;
     readonly errors: readonly [{
         readonly type: "error";
         readonly message: "ERROR. `configPath` is supposed to be strictly JavaScript (`.js` only).";
-        readonly status: "CONFIGPATH_NOT_DOT_JS";
+        readonly status: "CONFIG_PATH_NOT_DOT_JS";
     }];
 } | {
     readonly success: true;

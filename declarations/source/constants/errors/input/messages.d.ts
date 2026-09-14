@@ -1,10 +1,12 @@
+export { CONFIG_PATH_SUPPOSED_TO_BE_STRING_MESSAGE, CONFIG_PATH_SUPPOSED_TO_BE_DOT_JS_MESSAGE, CONFIG_PATH_SUPPOSED_TO_BE_ABSOLUTE_MESSAGE, NO_CONFIG_FILE_FOUND_MESSAGE, CONFIG_PATH_SUPPOSED_TO_BE_FILE_MESSAGE, CONFIG_MODULE_COULDNT_RESOLVE_MESSAGE, } from "../../../comment-variables/items.js";
 export declare const configPathSupposedToBeString: "`configPath` is supposed to be a string.";
 export declare const configPathSupposedToBeDotJs: "`configPath` is supposed to be strictly JavaScript (`.js` only).";
 export declare const configPathSupposedToBeAbsolute: "`configPath` is supposed to be absolute.";
 export declare const noConfigFileFound: "No config file found for Comment Variables.";
 export declare const configPathSupposedToBeFile: "`configPath` is supposed to be a file.";
 export declare const configModuleCouldntResolve: "Config module could not get resolved. (Most probably due to fatal syntax.)";
+export { CONFIG_COULDNT_PRE_ZOD_MESSAGE } from "../../../comment-variables/items.js";
 export declare const configCouldntPreZod: "The config could not pass pre-validation from zod.";
+import { CONFIG_MUST_BE_OBJECT_MESSAGE } from "../../../comment-variables/items.js";
+export { CONFIG_MUST_BE_OBJECT_MESSAGE };
 export declare const configMustBeObject: "Invalid config format. The config must only be default-exported as an object.";
-export declare const configPreStaticErrorMessages: readonly ["Invalid config format. The config must only be default-exported as an object."];
-export declare const configPreStaticErrorMessagesSet: Set<"Invalid config format. The config must only be default-exported as an object.">;

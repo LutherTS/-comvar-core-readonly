@@ -9,12 +9,12 @@ export const resolvedConfigData = /** @type {const} */ ({
               "key": "EN#TSDOC#SRC#COMVAR#ITEMS#CONFIG_PATH_SUPPOSED_TO_BE_STRING_STATUS",
               "value": "\"`configPath` is supposed to be a string.\""
             },
-            "CONFIG_PATH_SUPPOSED_TO_BE_DOT_JS": {
-              "key": "EN#TSDOC#SRC#COMVAR#ITEMS#CONFIG_PATH_SUPPOSED_TO_BE_DOT_JS",
+            "CONFIG_PATH_SUPPOSED_TO_BE_DOT_JS_STATUS": {
+              "key": "EN#TSDOC#SRC#COMVAR#ITEMS#CONFIG_PATH_SUPPOSED_TO_BE_DOT_JS_STATUS",
               "value": "\"`configPath` is supposed to be strictly JavaScript (`.js` only).\""
             },
-            "CONFIG_PATH_SUPPOSED_TO_BE_DOT_ABSOLUTE_STATUS": {
-              "key": "EN#TSDOC#SRC#COMVAR#ITEMS#CONFIG_PATH_SUPPOSED_TO_BE_DOT_ABSOLUTE_STATUS",
+            "CONFIG_PATH_SUPPOSED_TO_BE_ABSOLUTE_STATUS": {
+              "key": "EN#TSDOC#SRC#COMVAR#ITEMS#CONFIG_PATH_SUPPOSED_TO_BE_ABSOLUTE_STATUS",
               "value": "\"`configPath` is supposed to be absolute.\""
             },
             "NO_CONFIG_FILE_FOUND_STATUS": {
@@ -53,8 +53,8 @@ export const resolvedConfigData = /** @type {const} */ ({
               "key": "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_MUST_SUB_KEY_STATUS",
               "value": "\"The config `libraries` key's record has one or more keys that do not conform with the Comment Variables subkey (`COMMENTVARIABLES_SUBKEY`) format. This cannot happen when using a `libraryKey` obtained from a conform external library's resolved public Comment Variables data.\""
             },
-            "LIBRARIES_MUST_BE_RECORDS_STATUS": {
-              "key": "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_MUST_BE_RECORDS_STATUS",
+            "LIBRARIES_RECORD_MUST_BE_RECORDS_STATUS": {
+              "key": "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_RECORD_MUST_BE_RECORDS_STATUS",
               "value": "\"The config `libraries` key's record's values must only be records as well (representing Comment Variables keys from external libraries paired with their actual values).\""
             },
             "LIBRARIES_RECORDS_MUST_NOT_BE_EMPTY_STATUS": {
@@ -68,10 +68,6 @@ export const resolvedConfigData = /** @type {const} */ ({
             "LIBRARIES_VALUES_MUST_BE_STRINGS_STATUS": {
               "key": "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_VALUES_MUST_BE_STRINGS_STATUS",
               "value": "\"The config `libraries` key's record's records' values must only be strings (representing the actual values of the external libraries' Comment Variables keys these strings are paired with).\""
-            },
-            "LIBRARIES_VALUES_CANNOT_BE_EMPTY_STRINGS_STATUS": {
-              "key": "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_VALUES_CANNOT_BE_EMPTY_STRINGS_STATUS",
-              "value": "\"The config `libraries` key's record's records' values cannot be empty strings.\""
             },
             "LIBRARIES_VALUES_CANNOT_BE_EMPTY_TRIMMED_STATUS": {
               "key": "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_VALUES_CANNOT_BE_EMPTY_TRIMMED_STATUS",
@@ -185,10 +181,6 @@ export const resolvedConfigData = /** @type {const} */ ({
                   "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESMUSTBESTRINGS",
                   "value": "The config `libraries` key's record's records' values must only be strings (representing the actual values of the external libraries' Comment Variables keys these strings are paired with)."
                 },
-                "librariesValuesCannotBeEmptyStrings": {
-                  "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESCANNOTBEEMPTYSTRINGS",
-                  "value": "The config `libraries` key's record's records' values cannot be empty strings."
-                },
                 "librariesValuesCannotBeEmptyTrimmed": {
                   "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED",
                   "value": "The config `libraries` key's record's records' values cannot be empty trimmed."
@@ -226,10 +218,6 @@ export const resolvedConfigData = /** @type {const} */ ({
                 "LIBRARIES_RECORD_RECORDS_VALUES_NOT_STRINGS": {
                   "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_RECORD_RECORDS_VALUES_NOT_STRINGS",
                   "value": "\"The config `libraries` key's record's records' values must only be strings (representing the actual values of the external libraries' Comment Variables keys these strings are paired with).\""
-                },
-                "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_STRINGS": {
-                  "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_STRINGS",
-                  "value": "\"The config `libraries` key's record's records' values cannot be empty strings.\""
                 },
                 "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED": {
                   "key": "EN#TSDOC#SRC#CONSTS#ERRORS#CONFIG#STATUSES#LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED",
@@ -497,10 +485,6 @@ export const resolvedConfigData = /** @type {const} */ ({
                 "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESMUSTBESTRINGS",
                 "value": "The config `libraries` key's record's records' values must only be strings (representing the actual values of the external libraries' Comment Variables keys these strings are paired with)."
               },
-              "librariesValuesCannotBeEmptyStrings": {
-                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESCANNOTBEEMPTYSTRINGS",
-                "value": "The config `libraries` key's record's records' values cannot be empty strings."
-              },
               "librariesValuesCannotBeEmptyTrimmed": {
                 "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#MESSAGES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED",
                 "value": "The config `libraries` key's record's records' values cannot be empty trimmed."
@@ -538,10 +522,6 @@ export const resolvedConfigData = /** @type {const} */ ({
               "librariesValuesMustBeStrings": {
                 "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESMUSTBESTRINGS",
                 "value": "LIBRARIES_RECORD_RECORDS_VALUES_NOT_STRINGS"
-              },
-              "librariesValuesCannotBeEmptyStrings": {
-                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYSTRINGS",
-                "value": "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_STRINGS"
               },
               "librariesValuesCannotBeEmptyTrimmed": {
                 "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED",

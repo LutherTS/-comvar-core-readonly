@@ -6,12 +6,15 @@ import {
   ERROR_NOT_STANDARDIZED_STATUS,
 } from "@lutherts/error-handling";
 
-import { configPreStaticErrorMessages_errorStatuses } from "../../constants/errors/input/index.js";
 import {
-  configCouldntPreZod,
+  CONFIG_COULDNT_PRE_ZOD_MESSAGE,
+  CONFIG_COULDNT_PRE_ZOD_STATUS,
+} from "../../comment-variables/items.js";
+
+import {
   configPreStaticErrorMessagesSet,
-} from "../../constants/errors/input/messages.js";
-import { CONFIG_PRE_INVALID } from "../../constants/errors/input/statuses.js";
+  configPreStaticErrorMessages_errorStatuses,
+} from "../../constants/errors/input/index.js";
 
 import { ConfigPreSchema } from "../constants/schemas.js";
 
@@ -32,8 +35,8 @@ export const preValidateConfig = (/** @type {ConfigModule} */ configModule) => {
     return /** @type {const} */ ({
       errors: [
         {
-          message: `ERROR. ${configCouldntPreZod}`,
-          status: CONFIG_PRE_INVALID,
+          message: `ERROR. ${CONFIG_COULDNT_PRE_ZOD_MESSAGE}`,
+          status: CONFIG_COULDNT_PRE_ZOD_STATUS,
           ...typeError,
         },
         ...configPreSchemaResults.error.issues.map((e) => {

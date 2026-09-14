@@ -141,6 +141,18 @@ export declare const errorConfigStatuses: {
         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED";
         readonly value: "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED";
     };
+    readonly dynamic: {
+        readonly MISPLACED_LIBRARY_VARIATION: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#DYNAMIC#MISPLACED_LIBRARY_VARIATION";
+            readonly value: "MISPLACED_LIBRARY_VARIATION";
+        };
+    };
+};
+export declare const errorConfigStatusesDynamic: {
+    readonly MISPLACED_LIBRARY_VARIATION: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#DYNAMIC#MISPLACED_LIBRARY_VARIATION";
+        readonly value: "MISPLACED_LIBRARY_VARIATION";
+    };
 };
 export declare const miscellaneous: {
     readonly dotJs: {

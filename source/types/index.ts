@@ -13,14 +13,14 @@ import {
 } from "../library/index.js";
 
 import { allStaticErrorMessages_errorStatuses } from "../constants/errors/index.js";
-// import { configPreStaticErrorMessages } from "../constants/errors/input/messages.js";
-// import { configPreStaticErrorStatuses } from "../constants/errors/input/statuses.js";
 import {
   configPreStaticErrorMessages,
   configPreStaticErrorStatuses,
 } from "../constants/errors/input/index.js";
-import { librariesStaticErrorMessages } from "../constants/errors/config/messages.js";
-import { librariesStaticErrorStatuses } from "../constants/errors/config/statuses.js";
+import {
+  librariesStaticErrorMessages,
+  librariesStaticErrorStatuses,
+} from "../constants/errors/config/index.js";
 
 export type ResolveConfigReadonly = typeof resolveConfigReadonly;
 

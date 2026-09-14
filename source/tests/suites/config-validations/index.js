@@ -4,17 +4,19 @@ import path from "path";
 import { describe, it } from "node:test";
 import assert from "node:assert";
 
-import { MISPLACED_LIBRARY_VARIATION } from "../../../constants/errors/index.js";
 import {
-  librariesShouldBeRecord,
-  librariesMustNotBeEmpty,
-  librariesMustSubKey,
-  librariesRecordMustBeRecords,
-  librariesRecordsMustNotBeEmpty,
-  librariesMustKey,
-  librariesValuesMustBeStrings,
-  librariesValuesCannotBeEmptyTrimmed,
-} from "../../../constants/errors/config/messages.js";
+  // messages
+  LIBRARIES_SHOULD_BE_RECORD_MESSAGE,
+  LIBRARIES_MUST_NOT_BE_EMPTY_MESSAGE,
+  LIBRARIES_MUST_SUB_KEY_MESSAGE,
+  LIBRARIES_RECORD_MUST_BE_RECORDS_MESSAGE,
+  LIBRARIES_RECORDS_MUST_NOT_BE_EMPTY_MESSAGE,
+  LIBRARIES_MUST_KEY_MESSAGE,
+  LIBRARIES_VALUES_MUST_BE_STRINGS_MESSAGE,
+  LIBRARIES_VALUES_CANNOT_BE_EMPTY_TRIMMED_MESSAGE,
+  // dynamic
+  MISPLACED_LIBRARY_VARIATION,
+} from "../../../comment-variables/items.js";
 
 import { RESOLVE_CONFIG_READONLY, LIBRARIES } from "../../constants/index.js";
 
@@ -82,7 +84,7 @@ export const configValidationsSuite = (
       );
       assertFailureWithMessage(
         resolveConfigReadonlyResults,
-        librariesShouldBeRecord,
+        LIBRARIES_SHOULD_BE_RECORD_MESSAGE,
       );
     });
     it(`should fail if the config's \`${LIBRARIES}\` key's value is an empty record`, async () => {
@@ -91,7 +93,7 @@ export const configValidationsSuite = (
       );
       assertFailureWithMessage(
         resolveConfigReadonlyResults,
-        librariesMustNotBeEmpty,
+        LIBRARIES_MUST_NOT_BE_EMPTY_MESSAGE,
       );
     });
     it(`should fail if the config's \`${LIBRARIES}\` key's record has keys not subkey-conform`, async () => {
@@ -100,7 +102,7 @@ export const configValidationsSuite = (
       );
       assertFailureWithMessage(
         resolveConfigReadonlyResults,
-        librariesMustSubKey,
+        LIBRARIES_MUST_SUB_KEY_MESSAGE,
       );
     });
     it(`should fail if the config's \`${LIBRARIES}\` key's record's values are not records`, async () => {
@@ -109,7 +111,7 @@ export const configValidationsSuite = (
       );
       assertFailureWithMessage(
         resolveConfigReadonlyResults,
-        librariesRecordMustBeRecords,
+        LIBRARIES_RECORD_MUST_BE_RECORDS_MESSAGE,
       );
     });
     it(`should fail if any of the config's \`${LIBRARIES}\` key's record's records is empty`, async () => {
@@ -118,14 +120,17 @@ export const configValidationsSuite = (
       );
       assertFailureWithMessage(
         resolveConfigReadonlyResults,
-        librariesRecordsMustNotBeEmpty,
+        LIBRARIES_RECORDS_MUST_NOT_BE_EMPTY_MESSAGE,
       );
     });
     it(`should fail if the config's \`${LIBRARIES}\` key's record's records have keys not key-conform`, async () => {
       const resolveConfigReadonlyResults = await resolveConfigReadonly(
         librariesKeyNotKeyPath,
       );
-      assertFailureWithMessage(resolveConfigReadonlyResults, librariesMustKey);
+      assertFailureWithMessage(
+        resolveConfigReadonlyResults,
+        LIBRARIES_MUST_KEY_MESSAGE,
+      );
     });
     it(`should fail if the config's \`${LIBRARIES}\` key's record's records' values are not strings`, async () => {
       const resolveConfigReadonlyResults = await resolveConfigReadonly(
@@ -133,7 +138,7 @@ export const configValidationsSuite = (
       );
       assertFailureWithMessage(
         resolveConfigReadonlyResults,
-        librariesValuesMustBeStrings,
+        LIBRARIES_VALUES_MUST_BE_STRINGS_MESSAGE,
       );
     });
 
@@ -150,7 +155,7 @@ export const configValidationsSuite = (
       );
       assertFailureWithMessage(
         resolveConfigReadonlyResults,
-        librariesValuesCannotBeEmptyTrimmed,
+        LIBRARIES_VALUES_CANNOT_BE_EMPTY_TRIMMED_MESSAGE,
       );
     });
     it(`should fail if the config's \`${LIBRARIES}\` key's record's records' keys do not start with their assign library key`, async () => {

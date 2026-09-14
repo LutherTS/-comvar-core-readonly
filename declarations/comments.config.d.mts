@@ -526,6 +526,12 @@ export declare const resolvedConfigData: {
                                 readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED";
                                 readonly value: "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED";
                             };
+                            readonly dynamic: {
+                                readonly MISPLACED_LIBRARY_VARIATION: {
+                                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#DYNAMIC#MISPLACED_LIBRARY_VARIATION";
+                                    readonly value: "MISPLACED_LIBRARY_VARIATION";
+                                };
+                            };
                         };
                     };
                 };
@@ -720,13 +726,15 @@ export declare const resolvedConfigData: {
                                 readonly key: "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESMUSTBESTRINGS";
                                 readonly value: "LIBRARIES_RECORD_RECORDS_VALUES_NOT_STRINGS";
                             };
-                            readonly librariesValuesCannotBeEmptyStrings: {
-                                readonly key: "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYSTRINGS";
-                                readonly value: "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_STRINGS";
-                            };
                             readonly librariesValuesCannotBeEmptyTrimmed: {
                                 readonly key: "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED";
                                 readonly value: "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED";
+                            };
+                            readonly dynamic: {
+                                readonly MISPLACED_LIBRARY_VARIATION: {
+                                    readonly key: "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#DYNAMIC#MISPLACED_LIBRARY_VARIATION";
+                                    readonly value: "MISPLACED_LIBRARY_VARIATION";
+                                };
                             };
                         };
                     };
@@ -902,13 +910,15 @@ export declare const resolvedConfigData: {
                                 readonly key: "FR#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESMUSTBESTRINGS";
                                 readonly value: "LIBRARIES_RECORD_RECORDS_VALUES_NOT_STRINGS";
                             };
-                            readonly librariesValuesCannotBeEmptyStrings: {
-                                readonly key: "FR#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYSTRINGS";
-                                readonly value: "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_STRINGS";
-                            };
                             readonly librariesValuesCannotBeEmptyTrimmed: {
                                 readonly key: "FR#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED";
                                 readonly value: "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED";
+                            };
+                            readonly dynamic: {
+                                readonly MISPLACED_LIBRARY_VARIATION: {
+                                    readonly key: "FR#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#DYNAMIC#MISPLACED_LIBRARY_VARIATION";
+                                    readonly value: "MISPLACED_LIBRARY_VARIATION";
+                                };
                             };
                         };
                     };

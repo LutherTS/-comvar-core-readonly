@@ -1,8 +1,7 @@
 import { resolveConfigReadonly, $COMMENT, subkeySeparator, defaultConfigFileName, packageJsonFileName, configDataKeyRegex, configDataSubkeyRegex, flattenedConfigDataKeyLocalRegex, flattenedConfigDataKeyGlobalRegex, flattenedConfigDataPlaceholderLocalRegex, flattenedConfigDataPlaceholderGlobalRegex } from "../library/index.js";
 import { allStaticErrorMessages_errorStatuses } from "../constants/errors/index.js";
 import { configPreStaticErrorMessages, configPreStaticErrorStatuses } from "../constants/errors/input/index.js";
-import { librariesStaticErrorMessages } from "../constants/errors/config/messages.js";
-import { librariesStaticErrorStatuses } from "../constants/errors/config/statuses.js";
+import { librariesStaticErrorMessages, librariesStaticErrorStatuses } from "../constants/errors/config/index.js";
 export type ResolveConfigReadonly = typeof resolveConfigReadonly;
 export type ResolveConfigReadonlyReturnType = ReturnType<typeof resolveConfigReadonly>;
 export type AllStaticErrorMessages_ErrorStatuses__Key = keyof typeof allStaticErrorMessages_errorStatuses;

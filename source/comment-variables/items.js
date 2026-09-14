@@ -3,6 +3,7 @@ import {
   errorInputStatuses,
   errorConfigMessages,
   errorConfigStatuses,
+  errorConfigStatusesDynamic,
   miscellaneous,
 } from "./groups.js";
 
@@ -102,6 +103,11 @@ export const LIBRARIES_VALUES_MUST_BE_STRINGS_STATUS =
 /** $COMMENT#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_VALUES_CANNOT_BE_EMPTY_TRIMMED_STATUS */
 export const LIBRARIES_VALUES_CANNOT_BE_EMPTY_TRIMMED_STATUS =
   errorConfigStatuses.librariesValuesCannotBeEmptyTrimmed.value;
+
+/* error config statuses dynamic */
+
+export const MISPLACED_LIBRARY_VARIATION =
+  errorConfigStatusesDynamic.MISPLACED_LIBRARY_VARIATION.value;
 
 // /* miscellaneous */
 

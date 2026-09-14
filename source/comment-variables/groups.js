@@ -11,6 +11,8 @@ export const errorInputMessages = runtimeVariables.errors.input.messages;
 export const errorInputStatuses = runtimeVariables.errors.input.statuses;
 export const errorConfigMessages = runtimeVariables.errors.config.messages;
 export const errorConfigStatuses = runtimeVariables.errors.config.statuses;
+export const errorConfigStatusesDynamic =
+  runtimeVariables.errors.config.statuses.dynamic;
 
 // /* miscellaneous */
 

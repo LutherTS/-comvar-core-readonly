@@ -4,6 +4,7 @@ import path from "path";
 import { describe, it } from "node:test";
 
 import {
+  // messages
   CONFIG_MODULE_COULDNT_RESOLVE_MESSAGE,
   CONFIG_MUST_BE_OBJECT_MESSAGE,
 } from "../../../comment-variables/items.js";

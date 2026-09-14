@@ -526,6 +526,12 @@ export const resolvedConfigData = /** @type {const} */ ({
               "librariesValuesCannotBeEmptyTrimmed": {
                 "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED",
                 "value": "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED"
+              },
+              "dynamic": {
+                "MISPLACED_LIBRARY_VARIATION": {
+                  "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#DYNAMIC#MISPLACED_LIBRARY_VARIATION",
+                  "value": "MISPLACED_LIBRARY_VARIATION"
+                }
               }
             }
           }
@@ -721,13 +727,15 @@ export const resolvedConfigData = /** @type {const} */ ({
                 "key": "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESMUSTBESTRINGS",
                 "value": "LIBRARIES_RECORD_RECORDS_VALUES_NOT_STRINGS"
               },
-              "librariesValuesCannotBeEmptyStrings": {
-                "key": "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYSTRINGS",
-                "value": "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_STRINGS"
-              },
               "librariesValuesCannotBeEmptyTrimmed": {
                 "key": "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED",
                 "value": "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED"
+              },
+              "dynamic": {
+                "MISPLACED_LIBRARY_VARIATION": {
+                  "key": "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#DYNAMIC#MISPLACED_LIBRARY_VARIATION",
+                  "value": "MISPLACED_LIBRARY_VARIATION"
+                }
               }
             }
           }
@@ -903,13 +911,15 @@ export const resolvedConfigData = /** @type {const} */ ({
                 "key": "FR#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESMUSTBESTRINGS",
                 "value": "LIBRARIES_RECORD_RECORDS_VALUES_NOT_STRINGS"
               },
-              "librariesValuesCannotBeEmptyStrings": {
-                "key": "FR#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYSTRINGS",
-                "value": "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_STRINGS"
-              },
               "librariesValuesCannotBeEmptyTrimmed": {
                 "key": "FR#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED",
                 "value": "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED"
+              },
+              "dynamic": {
+                "MISPLACED_LIBRARY_VARIATION": {
+                  "key": "FR#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#DYNAMIC#MISPLACED_LIBRARY_VARIATION",
+                  "value": "MISPLACED_LIBRARY_VARIATION"
+                }
               }
             }
           }

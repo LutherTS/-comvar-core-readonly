@@ -8,17 +8,21 @@ import {
   ERROR_NOT_STANDARDIZED_STATUS,
 } from "@lutherts/error-handling";
 
-import { MISPLACED_LIBRARY_VARIATION } from "../../constants/errors/index.js";
-import { librariesStaticErrorMessages_errorStatuses } from "../../constants/errors/config/index.js";
 import {
-  librariesCouldntZod,
-  librariesStaticErrorMessagesSet,
-} from "../../constants/errors/config/messages.js";
-import { LIBRARIES_INVALID } from "../../constants/errors/config/statuses.js";
+  LIBRARIES_COULDNT_ZOD_MESSAGE,
+  LIBRARIES_COULDNT_ZOD_STATUS,
+  // dynamic
+  MISPLACED_LIBRARY_VARIATION,
+} from "../../comment-variables/items.js";
 
-import { ConfigLibrariesSchema } from "../constants/schemas.js";
+import {
+  librariesStaticErrorMessagesSet,
+  librariesStaticErrorMessages_errorStatuses,
+} from "../../constants/errors/config/index.js";
 
 import { subkeySeparator } from "../constants/index.js";
+
+import { ConfigLibrariesSchema } from "../constants/schemas.js";
 
 /**
  * @typedef {import("../../types/index.ts").Config} Config
@@ -61,8 +65,8 @@ export const validateConfig = (/** @type {Config} */ config) => {
     return /** @type {const} */ ({
       errors: [
         {
-          message: `ERROR. ${librariesCouldntZod}`,
-          status: LIBRARIES_INVALID,
+          message: `ERROR. ${LIBRARIES_COULDNT_ZOD_MESSAGE}`,
+          status: LIBRARIES_COULDNT_ZOD_STATUS,
           ...typeError,
         },
         ...librariesSchemaResults.error.issues.map((e) => {

@@ -66,7 +66,10 @@ const libraries = {
 
 /* sharedVariables */
 
-const sharedVariables = undefined; // can be omitted
+const sharedVariables = {
+  [errorHandlingCommentVariablesData.libraryKey]:
+    errorHandlingCommentVariablesData.libraryVariations,
+}; // can be omitted
 
 /* templateFunctions */
 

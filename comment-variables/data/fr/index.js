@@ -20,7 +20,6 @@ export const frData = /** @type {const} */ ({
       },
       lib: {
         consts: {
-          public: {},
           regexes: {
             public: {
               configDataKey:

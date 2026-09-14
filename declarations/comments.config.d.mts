@@ -779,6 +779,74 @@ export declare const resolvedConfigData: {
                         readonly value: "package.json";
                     };
                 };
+                readonly identifiers: {
+                    readonly strings: {
+                        readonly _COMMENT: {
+                            readonly key: "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#STRINGS#_COMMENT";
+                            readonly value: "$COMMENT";
+                        };
+                        readonly subkeySeparator: {
+                            readonly key: "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#STRINGS#SUBKEYSEPARATOR";
+                            readonly value: "SUBKEY_SEPARATOR";
+                        };
+                        readonly defaultConfigFileName: {
+                            readonly key: "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#STRINGS#DEFAULTCONFIGFILENAME";
+                            readonly value: "DEFAULT_CONFIG_FILE_NAME";
+                        };
+                        readonly packageJsonFileName: {
+                            readonly key: "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#STRINGS#PACKAGEJSONFILENAME";
+                            readonly value: "PACKAGE_JSON_FILE_NAME";
+                        };
+                    };
+                    readonly regexes: {
+                        readonly configDataKeyRegex: {
+                            readonly key: "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#CONFIGDATAKEYREGEX";
+                            readonly value: "configDataKeyRegex";
+                        };
+                        readonly configDataSubkeyRegex: {
+                            readonly key: "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#CONFIGDATASUBKEYREGEX";
+                            readonly value: "configDataSubkeyRegex";
+                        };
+                        readonly flattenedConfigDataKeyLocalRegex: {
+                            readonly key: "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAKEYLOCALREGEX";
+                            readonly value: "flattenedConfigDataKeyLocalRegex";
+                        };
+                        readonly flattenedConfigDataKeyGlobalRegex: {
+                            readonly key: "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAKEYGLOBALREGEX";
+                            readonly value: "flattenedConfigDataKeyGlobalRegex";
+                        };
+                        readonly flattenedConfigDataPlaceholderLocalRegex: {
+                            readonly key: "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAPLACEHOLDERLOCALREGEX";
+                            readonly value: "flattenedConfigDataPlaceholderLocalRegex";
+                        };
+                        readonly flattenedConfigDataPlaceholderGlobalRegex: {
+                            readonly key: "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAPLACEHOLDERGLOBALREGEX";
+                            readonly value: "flattenedConfigDataPlaceholderGlobalRegex";
+                        };
+                    };
+                    readonly functions: {
+                        readonly resolveConfigReadonly: {
+                            readonly key: "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#FUNCTIONS#RESOLVECONFIGREADONLY";
+                            readonly value: "resolveConfigReadonly";
+                        };
+                    };
+                    readonly arguments: {
+                        readonly configPath: {
+                            readonly key: "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#ARGUMENTS#CONFIGPATH";
+                            readonly value: "configPath";
+                        };
+                    };
+                    readonly properties: {
+                        readonly libraries: {
+                            readonly key: "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#PROPERTIES#LIBRARIES";
+                            readonly value: "libraries";
+                        };
+                        readonly sameReference: {
+                            readonly key: "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#PROPERTIES#SAMEREFERENCE";
+                            readonly value: "sameReference";
+                        };
+                    };
+                };
             };
             readonly notRuntimeVariables: {
                 readonly public: {};
@@ -995,6 +1063,74 @@ export declare const resolvedConfigData: {
                     readonly packageJsonFileName: {
                         readonly key: "FR#SHAREDVARIABLES#PUBLIC#STRINGS#PACKAGEJSONFILENAME";
                         readonly value: "package.json";
+                    };
+                };
+                readonly identifiers: {
+                    readonly strings: {
+                        readonly _COMMENT: {
+                            readonly key: "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#STRINGS#_COMMENT";
+                            readonly value: "$COMMENT";
+                        };
+                        readonly subkeySeparator: {
+                            readonly key: "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#STRINGS#SUBKEYSEPARATOR";
+                            readonly value: "SUBKEY_SEPARATOR";
+                        };
+                        readonly defaultConfigFileName: {
+                            readonly key: "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#STRINGS#DEFAULTCONFIGFILENAME";
+                            readonly value: "DEFAULT_CONFIG_FILE_NAME";
+                        };
+                        readonly packageJsonFileName: {
+                            readonly key: "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#STRINGS#PACKAGEJSONFILENAME";
+                            readonly value: "PACKAGE_JSON_FILE_NAME";
+                        };
+                    };
+                    readonly regexes: {
+                        readonly configDataKeyRegex: {
+                            readonly key: "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#CONFIGDATAKEYREGEX";
+                            readonly value: "configDataKeyRegex";
+                        };
+                        readonly configDataSubkeyRegex: {
+                            readonly key: "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#CONFIGDATASUBKEYREGEX";
+                            readonly value: "configDataSubkeyRegex";
+                        };
+                        readonly flattenedConfigDataKeyLocalRegex: {
+                            readonly key: "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAKEYLOCALREGEX";
+                            readonly value: "flattenedConfigDataKeyLocalRegex";
+                        };
+                        readonly flattenedConfigDataKeyGlobalRegex: {
+                            readonly key: "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAKEYGLOBALREGEX";
+                            readonly value: "flattenedConfigDataKeyGlobalRegex";
+                        };
+                        readonly flattenedConfigDataPlaceholderLocalRegex: {
+                            readonly key: "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAPLACEHOLDERLOCALREGEX";
+                            readonly value: "flattenedConfigDataPlaceholderLocalRegex";
+                        };
+                        readonly flattenedConfigDataPlaceholderGlobalRegex: {
+                            readonly key: "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#REGEXES#FLATTENEDCONFIGDATAPLACEHOLDERGLOBALREGEX";
+                            readonly value: "flattenedConfigDataPlaceholderGlobalRegex";
+                        };
+                    };
+                    readonly functions: {
+                        readonly resolveConfigReadonly: {
+                            readonly key: "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#FUNCTIONS#RESOLVECONFIGREADONLY";
+                            readonly value: "resolveConfigReadonly";
+                        };
+                    };
+                    readonly arguments: {
+                        readonly configPath: {
+                            readonly key: "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#ARGUMENTS#CONFIGPATH";
+                            readonly value: "configPath";
+                        };
+                    };
+                    readonly properties: {
+                        readonly libraries: {
+                            readonly key: "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#PROPERTIES#LIBRARIES";
+                            readonly value: "libraries";
+                        };
+                        readonly sameReference: {
+                            readonly key: "FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#PROPERTIES#SAMEREFERENCE";
+                            readonly value: "sameReference";
+                        };
                     };
                 };
             };

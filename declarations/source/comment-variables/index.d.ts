@@ -403,6 +403,15 @@ export declare const composedVariablesExclusives: {
                 readonly value: ".js";
             };
         };
+        readonly strings: {
+            readonly _COMMENT: {
+                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#_COMMENT";
+                readonly value: "$COMMENT";
+            };
+        };
+        readonly identifiers: {
+            readonly strings: {};
+        };
     };
     readonly variables: {
         readonly _COMMENT: {
@@ -459,10 +468,6 @@ export declare const composedVariablesExclusives: {
             readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#CONFIGPATH";
             readonly value: "configPath";
         };
-    };
-    readonly commentVariables: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#COMMENTVARIABLES";
-        readonly value: "Comment Variables";
     };
     readonly dotJs: {
         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DOTJS";

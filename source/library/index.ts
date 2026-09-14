@@ -5,7 +5,12 @@ export { resolveConfigReadonly } from "./utilities/resolve-config-readonly.js";
 /* secondary exports */
 
 export {
+  // strings
   $COMMENT,
+} from "../comment-variables/items.js";
+
+export {
+  // $COMMENT,
   subkeySeparator,
   defaultConfigFileName,
   packageJsonFileName,

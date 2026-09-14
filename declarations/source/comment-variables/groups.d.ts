@@ -160,3 +160,9 @@ export declare const miscellaneous: {
         readonly value: ".js";
     };
 };
+export declare const strings: {
+    readonly _COMMENT: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#_COMMENT";
+        readonly value: "$COMMENT";
+    };
+};

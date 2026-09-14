@@ -72,6 +72,12 @@ export declare const resolvedConfigData: {
                             readonly key: "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_VALUES_CANNOT_BE_EMPTY_TRIMMED_STATUS";
                             readonly value: "\"The config `libraries` key's record's records' values cannot be empty trimmed.\"";
                         };
+                        readonly public: {
+                            readonly _COMMENT: {
+                                readonly key: "EN#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT";
+                                readonly value: "The absolute prefix for every single Comment Variables placeholder.";
+                            };
+                        };
                     };
                 };
                 readonly consts: {
@@ -541,6 +547,15 @@ export declare const resolvedConfigData: {
                         readonly value: ".js";
                     };
                 };
+                readonly strings: {
+                    readonly _COMMENT: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#_COMMENT";
+                        readonly value: "$COMMENT";
+                    };
+                };
+                readonly identifiers: {
+                    readonly strings: {};
+                };
             };
             readonly variables: {
                 readonly _COMMENT: {
@@ -598,10 +613,6 @@ export declare const resolvedConfigData: {
                     readonly value: "configPath";
                 };
             };
-            readonly commentVariables: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#COMMENTVARIABLES";
-                readonly value: "Comment Variables";
-            };
             readonly dotJs: {
                 readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DOTJS";
                 readonly value: ".js";
@@ -652,9 +663,14 @@ export declare const resolvedConfigData: {
             };
         };
         readonly sharedVariables: {
-            readonly words: {};
-            readonly phrases: {};
             readonly public: {
+                readonly words: {};
+                readonly phrases: {
+                    readonly commentVariables: {
+                        readonly key: "EN#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES";
+                        readonly value: "Comment Variables";
+                    };
+                };
                 readonly errors: {
                     readonly input: {
                         readonly statuses: {
@@ -739,12 +755,28 @@ export declare const resolvedConfigData: {
                         };
                     };
                 };
+                readonly strings: {
+                    readonly _COMMENT: {
+                        readonly key: "EN#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT";
+                        readonly value: "$COMMENT";
+                    };
+                };
             };
         };
     };
     readonly fr: {
         readonly tsDoc: {
             readonly src: {
+                readonly comvar: {
+                    readonly items: {
+                        readonly public: {
+                            readonly _COMMENT: {
+                                readonly key: "FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT";
+                                readonly value: "Le préfixe absolu de tout et chaque substitut Comment Variables.";
+                            };
+                        };
+                    };
+                };
                 readonly lib: {
                     readonly consts: {
                         readonly public: {
@@ -836,9 +868,14 @@ export declare const resolvedConfigData: {
             readonly arguments: {};
         };
         readonly sharedVariables: {
-            readonly words: {};
-            readonly phrases: {};
             readonly public: {
+                readonly words: {};
+                readonly phrases: {
+                    readonly commentVariables: {
+                        readonly key: "FR#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES";
+                        readonly value: "Comment Variables";
+                    };
+                };
                 readonly errors: {
                     readonly input: {
                         readonly statuses: {
@@ -921,6 +958,12 @@ export declare const resolvedConfigData: {
                                 };
                             };
                         };
+                    };
+                };
+                readonly strings: {
+                    readonly _COMMENT: {
+                        readonly key: "FR#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT";
+                        readonly value: "$COMMENT";
                     };
                 };
             };

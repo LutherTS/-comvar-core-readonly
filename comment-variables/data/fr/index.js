@@ -3,15 +3,22 @@
 export const frData = /** @type {const} */ ({
   tsDoc: {
     src: {
+      comvar: {
+        items: {
+          public: {
+            // strings
+            _COMMENT:
+              "Le préfixe absolu de tout et chaque substitut $COMMENT#EN#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES." /* variations: $COMMENT#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT / core: $COMMENT#FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT */,
+          },
+        },
+      },
       lib: {
         consts: {
           public: {
-            _COMMENT:
-              "Le préfixe absolu de tout et chaque substitut $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#COMMENTVARIABLES." /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#_COMMENT / core: $COMMENT#FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#_COMMENT */,
             subKeySeparator:
               "Le caractère singulier qui sépare les segments (ou sous-clés) de clés et substituts Comment Variables." /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR / core: $COMMENT#FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR */,
             defaultConfigFileName:
-              "Le nom de fichier considéré par défaut au dossier racine du projet pour la config de $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#COMMENTVARIABLES." /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME / core: $COMMENT#FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME */,
+              "Le nom de fichier considéré par défaut au dossier racine du projet pour la config de $COMMENT#EN#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES." /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME / core: $COMMENT#FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME */,
             packageJsonFileName:
               "Particulièrement utile à surveiller afin de rafraîchir la config Comment Variables pour ses `libraries` à chaque fois que le `package.json` du projet est mis à jour (ignorant créations et suppressions)." /* variations: $COMMENT#TSDOC#SRC#LIB#CONSTS#PUBLIC#PACKAGEJSONFILENAME / core: $COMMENT#FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#PACKAGEJSONFILENAME */,
           },
@@ -44,7 +51,7 @@ export const frData = /** @type {const} */ ({
           utils: {
             public: {
               configPath:
-                "Le chemin absolu de la config qu'importe la manière dont il est fourni. Cela dit, $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#COMMENTVARIABLES requiert désormais par défaut un fichier `$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#DEFAULTCONFIGFILENAME` au dossier racine du projet en cours, tant pour sa `@comvar/cli` que pour ses extensions pour VS Code." /* variations: $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#CONFIGPATH / core: $COMMENT#FR#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#CONFIGPATH */,
+                "Le chemin absolu de la config qu'importe la manière dont il est fourni. Cela dit, $COMMENT#EN#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES requiert désormais par défaut un fichier `$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#DEFAULTCONFIGFILENAME` au dossier racine du projet en cours, tant pour sa `@comvar/cli` que pour ses extensions pour VS Code." /* variations: $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#CONFIGPATH / core: $COMMENT#FR#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#CONFIGPATH */,
             },
           },
         },
@@ -69,10 +76,13 @@ export const frData = /** @type {const} */ ({
   },
 
   sharedVariables: {
-    words: {},
-    phrases: {},
-
     public: {
+      words: {},
+      phrases: {
+        commentVariables:
+          "EN#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES" /* variations: $COMMENT#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES / core: $COMMENT#FR#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES */,
+      },
+
       errors: {
         input: {
           statuses: {
@@ -120,6 +130,10 @@ export const frData = /** @type {const} */ ({
             },
           },
         },
+      },
+      strings: {
+        _COMMENT:
+          "EN#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT" /* variations: $COMMENT#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT / core: $COMMENT#FR#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT */,
       },
     },
   },

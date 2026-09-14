@@ -72,6 +72,12 @@ export const resolvedConfigData = /** @type {const} */ ({
             "LIBRARIES_VALUES_CANNOT_BE_EMPTY_TRIMMED_STATUS": {
               "key": "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_VALUES_CANNOT_BE_EMPTY_TRIMMED_STATUS",
               "value": "\"The config `libraries` key's record's records' values cannot be empty trimmed.\""
+            },
+            "public": {
+              "_COMMENT": {
+                "key": "EN#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT",
+                "value": "The absolute prefix for every single Comment Variables placeholder."
+              }
             }
           }
         },
@@ -230,10 +236,6 @@ export const resolvedConfigData = /** @type {const} */ ({
         "lib": {
           "consts": {
             "public": {
-              "_COMMENT": {
-                "key": "EN#TSDOC#SRC#LIB#CONSTS#PUBLIC#_COMMENT",
-                "value": "The absolute prefix for every single Comment Variables placeholder."
-              },
               "subKeySeparator": {
                 "key": "EN#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR",
                 "value": "The singular character that separates segments (or subkeys) in Comment Variables keys and placeholders."
@@ -541,6 +543,15 @@ export const resolvedConfigData = /** @type {const} */ ({
             "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MISCELLANEOUS#DOTJS",
             "value": ".js"
           }
+        },
+        "strings": {
+          "_COMMENT": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#_COMMENT",
+            "value": "$COMMENT"
+          }
+        },
+        "identifiers": {
+          "strings": {}
         }
       },
       "variables": {
@@ -599,10 +610,6 @@ export const resolvedConfigData = /** @type {const} */ ({
           "value": "configPath"
         }
       },
-      "commentVariables": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#COMMENTVARIABLES",
-        "value": "Comment Variables"
-      },
       "dotJs": {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DOTJS",
         "value": ".js"
@@ -653,9 +660,14 @@ export const resolvedConfigData = /** @type {const} */ ({
       }
     },
     "sharedVariables": {
-      "words": {},
-      "phrases": {},
       "public": {
+        "words": {},
+        "phrases": {
+          "commentVariables": {
+            "key": "EN#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES",
+            "value": "Comment Variables"
+          }
+        },
         "errors": {
           "input": {
             "statuses": {
@@ -739,6 +751,12 @@ export const resolvedConfigData = /** @type {const} */ ({
               }
             }
           }
+        },
+        "strings": {
+          "_COMMENT": {
+            "key": "EN#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT",
+            "value": "$COMMENT"
+          }
         }
       }
     }
@@ -746,13 +764,19 @@ export const resolvedConfigData = /** @type {const} */ ({
   "fr": {
     "tsDoc": {
       "src": {
+        "comvar": {
+          "items": {
+            "public": {
+              "_COMMENT": {
+                "key": "FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT",
+                "value": "Le préfixe absolu de tout et chaque substitut Comment Variables."
+              }
+            }
+          }
+        },
         "lib": {
           "consts": {
             "public": {
-              "_COMMENT": {
-                "key": "FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#_COMMENT",
-                "value": "Le préfixe absolu de tout et chaque substitut Comment Variables."
-              },
               "subKeySeparator": {
                 "key": "FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR",
                 "value": "Le caractère singulier qui sépare les segments (ou sous-clés) de clés et substituts Comment Variables."
@@ -837,9 +861,14 @@ export const resolvedConfigData = /** @type {const} */ ({
       "arguments": {}
     },
     "sharedVariables": {
-      "words": {},
-      "phrases": {},
       "public": {
+        "words": {},
+        "phrases": {
+          "commentVariables": {
+            "key": "FR#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES",
+            "value": "Comment Variables"
+          }
+        },
         "errors": {
           "input": {
             "statuses": {
@@ -922,6 +951,12 @@ export const resolvedConfigData = /** @type {const} */ ({
                 }
               }
             }
+          }
+        },
+        "strings": {
+          "_COMMENT": {
+            "key": "FR#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT",
+            "value": "$COMMENT"
           }
         }
       }

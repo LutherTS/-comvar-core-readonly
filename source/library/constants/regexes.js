@@ -1,6 +1,12 @@
 import { escapeRegex } from "@lutherts/error-handling";
 
-import { $COMMENT, subkeySeparator } from "./index.js";
+import {
+  // strings
+  $COMMENT,
+  // SUBKEY_SEPARATOR,
+} from "../../comment-variables/items.js";
+
+import { subkeySeparator } from "./index.js";
 
 /**
  * $COMMENT#TSDOC#SRC#LIB#CONSTS#REGEXES#PUBLIC#CONFIGDATAKEY

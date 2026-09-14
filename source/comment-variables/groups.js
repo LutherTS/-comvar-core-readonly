@@ -14,9 +14,13 @@ export const errorConfigStatuses = runtimeVariables.errors.config.statuses;
 export const errorConfigStatusesDynamic =
   runtimeVariables.errors.config.statuses.dynamic;
 
-// /* miscellaneous */
+/* miscellaneous */
 
 export const miscellaneous = runtimeVariables.miscellaneous;
+
+/* strings */
+
+export const strings = runtimeVariables.strings;
 
 // /* identifiers */
 

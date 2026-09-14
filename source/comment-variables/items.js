@@ -5,6 +5,7 @@ import {
   errorConfigStatuses,
   errorConfigStatusesDynamic,
   miscellaneous,
+  strings,
 } from "./groups.js";
 
 /* error input messages */
@@ -109,12 +110,17 @@ export const LIBRARIES_VALUES_CANNOT_BE_EMPTY_TRIMMED_STATUS =
 export const MISPLACED_LIBRARY_VARIATION =
   errorConfigStatusesDynamic.MISPLACED_LIBRARY_VARIATION.value;
 
-// /* miscellaneous */
+/* miscellaneous */
 
 export const DOT_JS = miscellaneous.dotJs.value;
 
-// export const JAVASCRIPT = miscellaneous.javascript.value;
-// export const TYPESCRIPT = miscellaneous.typescript.value;
+/* strings */
+
+/**
+ * $COMMENT#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT
+ * @public
+ */
+export const $COMMENT = strings._COMMENT.value;
 
 // /* object identifiers */
 

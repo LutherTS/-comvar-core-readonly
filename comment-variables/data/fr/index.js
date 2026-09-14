@@ -66,14 +66,6 @@ export const frData = /** @type {const} */ ({
       },
     },
   },
-  forComposedVariables: {
-    variables: {},
-    arguments: {},
-  },
-  composedVariablesExclusives: {
-    variables: {},
-    arguments: {},
-  },
 
   sharedVariables: {
     words: {},
@@ -145,6 +137,10 @@ export const frData = /** @type {const} */ ({
         _COMMENT:
           "EN#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT" /* variations: $COMMENT#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT / core: $COMMENT#FR#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT */,
       },
+    },
+
+    notRuntimeVariables: {
+      public: {},
     },
   },
 });

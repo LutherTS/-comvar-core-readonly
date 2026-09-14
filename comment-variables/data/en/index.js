@@ -474,6 +474,10 @@ export const enData = /** @type {const} */ ({
           "$COMMENT" /* variations: $COMMENT#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT / core: $COMMENT#EN#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT */,
       },
     },
+
+    notRuntimeVariables: {
+      public: {},
+    },
   },
 });
 

@@ -769,6 +769,9 @@ export const resolvedConfigData = /** @type {const} */ ({
             "value": "$COMMENT"
           }
         }
+      },
+      "notRuntimeVariables": {
+        "public": {}
       }
     }
   },
@@ -862,14 +865,6 @@ export const resolvedConfigData = /** @type {const} */ ({
           }
         }
       }
-    },
-    "forComposedVariables": {
-      "variables": {},
-      "arguments": {}
-    },
-    "composedVariablesExclusives": {
-      "variables": {},
-      "arguments": {}
     },
     "sharedVariables": {
       "words": {},
@@ -981,6 +976,9 @@ export const resolvedConfigData = /** @type {const} */ ({
             "value": "$COMMENT"
           }
         }
+      },
+      "notRuntimeVariables": {
+        "public": {}
       }
     }
   }

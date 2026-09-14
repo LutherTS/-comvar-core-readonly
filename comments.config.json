@@ -768,6 +768,9 @@
             "value": "$COMMENT"
           }
         }
+      },
+      "notRuntimeVariables": {
+        "public": {}
       }
     }
   },
@@ -861,14 +864,6 @@
           }
         }
       }
-    },
-    "forComposedVariables": {
-      "variables": {},
-      "arguments": {}
-    },
-    "composedVariablesExclusives": {
-      "variables": {},
-      "arguments": {}
     },
     "sharedVariables": {
       "words": {},
@@ -980,6 +975,9 @@
             "value": "$COMMENT"
           }
         }
+      },
+      "notRuntimeVariables": {
+        "public": {}
       }
     }
   }

@@ -165,4 +165,8 @@ export declare const strings: {
         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#_COMMENT";
         readonly value: "$COMMENT";
     };
+    readonly subkeySeparator: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#SUBKEYSEPARATOR";
+        readonly value: "#";
+    };
 };

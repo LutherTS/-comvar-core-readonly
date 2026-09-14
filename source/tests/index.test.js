@@ -3,7 +3,7 @@ import { describe } from "node:test";
 import {
   resolveConfigReadonly,
   $COMMENT,
-  subkeySeparator,
+  SUBKEY_SEPARATOR,
   defaultConfigFileName,
   packageJsonFileName,
   configDataKeyRegex,
@@ -59,7 +59,7 @@ describe(RESOLVE_CONFIG_READONLY, () => {
 
 // constants tests
 $COMMENT__Suite($COMMENT);
-subkeySeparatorSuite(subkeySeparator);
+subkeySeparatorSuite(SUBKEY_SEPARATOR);
 defaultConfigFileNameSuite(defaultConfigFileName);
 packageJsonFileNameSuite(packageJsonFileName);
 

@@ -77,6 +77,10 @@ export declare const resolvedConfigData: {
                                 readonly key: "EN#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT";
                                 readonly value: "The absolute prefix for every single Comment Variables placeholder.";
                             };
+                            readonly SUBKEY_SEPARATOR: {
+                                readonly key: "EN#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR";
+                                readonly value: "The singular character that separates segments (or subkeys) in Comment Variables keys and placeholders.";
+                            };
                         };
                     };
                 };
@@ -235,10 +239,6 @@ export declare const resolvedConfigData: {
                 readonly lib: {
                     readonly consts: {
                         readonly public: {
-                            readonly _COMMENT: {
-                                readonly key: "EN#TSDOC#SRC#LIB#CONSTS#PUBLIC#_COMMENT";
-                                readonly value: "The absolute prefix for every single Comment Variables placeholder.";
-                            };
                             readonly subKeySeparator: {
                                 readonly key: "EN#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR";
                                 readonly value: "The singular character that separates segments (or subkeys) in Comment Variables keys and placeholders.";
@@ -552,6 +552,10 @@ export declare const resolvedConfigData: {
                         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#_COMMENT";
                         readonly value: "$COMMENT";
                     };
+                    readonly subkeySeparator: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#STRINGS#SUBKEYSEPARATOR";
+                        readonly value: "#";
+                    };
                 };
                 readonly identifiers: {
                     readonly strings: {};
@@ -663,14 +667,25 @@ export declare const resolvedConfigData: {
             };
         };
         readonly sharedVariables: {
-            readonly public: {
-                readonly words: {};
-                readonly phrases: {
-                    readonly commentVariables: {
-                        readonly key: "EN#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES";
-                        readonly value: "Comment Variables";
+            readonly words: {};
+            readonly phrases: {
+                readonly commentVariables: {
+                    readonly key: "EN#SHAREDVARIABLES#PHRASES#COMMENTVARIABLES";
+                    readonly value: "Comment Variables";
+                };
+            };
+            readonly wordsAndPhrases: {
+                readonly public: {
+                    readonly words: {};
+                    readonly phrases: {
+                        readonly commentVariables: {
+                            readonly key: "EN#SHAREDVARIABLES#WORDSANDPHRASES#PUBLIC#PHRASES#COMMENTVARIABLES";
+                            readonly value: "Comment Variables";
+                        };
                     };
                 };
+            };
+            readonly public: {
                 readonly errors: {
                     readonly input: {
                         readonly statuses: {
@@ -760,7 +775,14 @@ export declare const resolvedConfigData: {
                         readonly key: "EN#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT";
                         readonly value: "$COMMENT";
                     };
+                    readonly subkeySeparator: {
+                        readonly key: "EN#SHAREDVARIABLES#PUBLIC#STRINGS#SUBKEYSEPARATOR";
+                        readonly value: "#";
+                    };
                 };
+            };
+            readonly notRuntimeVariables: {
+                readonly public: {};
             };
         };
     };
@@ -774,16 +796,16 @@ export declare const resolvedConfigData: {
                                 readonly key: "FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT";
                                 readonly value: "Le préfixe absolu de tout et chaque substitut Comment Variables.";
                             };
+                            readonly SUBKEY_SEPARATOR: {
+                                readonly key: "FR#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR";
+                                readonly value: "Le caractère singulier qui sépare les segments (ou sous-clés) de clés et substituts Comment Variables.";
+                            };
                         };
                     };
                 };
                 readonly lib: {
                     readonly consts: {
                         readonly public: {
-                            readonly _COMMENT: {
-                                readonly key: "FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#_COMMENT";
-                                readonly value: "Le préfixe absolu de tout et chaque substitut Comment Variables.";
-                            };
                             readonly subKeySeparator: {
                                 readonly key: "FR#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR";
                                 readonly value: "Le caractère singulier qui sépare les segments (ou sous-clés) de clés et substituts Comment Variables.";
@@ -859,23 +881,26 @@ export declare const resolvedConfigData: {
                 };
             };
         };
-        readonly forComposedVariables: {
-            readonly variables: {};
-            readonly arguments: {};
-        };
-        readonly composedVariablesExclusives: {
-            readonly variables: {};
-            readonly arguments: {};
-        };
         readonly sharedVariables: {
-            readonly public: {
-                readonly words: {};
-                readonly phrases: {
-                    readonly commentVariables: {
-                        readonly key: "FR#SHAREDVARIABLES#PUBLIC#PHRASES#COMMENTVARIABLES";
-                        readonly value: "Comment Variables";
+            readonly words: {};
+            readonly phrases: {
+                readonly commentVariables: {
+                    readonly key: "FR#SHAREDVARIABLES#PHRASES#COMMENTVARIABLES";
+                    readonly value: "Comment Variables";
+                };
+            };
+            readonly wordsAndPhrases: {
+                readonly public: {
+                    readonly words: {};
+                    readonly phrases: {
+                        readonly commentVariables: {
+                            readonly key: "FR#SHAREDVARIABLES#WORDSANDPHRASES#PUBLIC#PHRASES#COMMENTVARIABLES";
+                            readonly value: "Comment Variables";
+                        };
                     };
                 };
+            };
+            readonly public: {
                 readonly errors: {
                     readonly input: {
                         readonly statuses: {
@@ -965,7 +990,14 @@ export declare const resolvedConfigData: {
                         readonly key: "FR#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT";
                         readonly value: "$COMMENT";
                     };
+                    readonly subkeySeparator: {
+                        readonly key: "FR#SHAREDVARIABLES#PUBLIC#STRINGS#SUBKEYSEPARATOR";
+                        readonly value: "#";
+                    };
                 };
+            };
+            readonly notRuntimeVariables: {
+                readonly public: {};
             };
         };
     };

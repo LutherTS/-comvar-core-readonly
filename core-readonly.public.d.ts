@@ -11,8 +11,8 @@ export declare const commentVariablesData: {
     readonly libraryKey: "_COMVAR_CORE_READONLY";
     readonly libraryVariations: {
         readonly EN: {
-            readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#CONSTS#PUBLIC#_COMMENT": "The absolute prefix for every single Comment Variables placeholder.";
-            readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR": "The singular character that separates segments (or subkeys) in Comment Variables keys and placeholders.";
+            readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT": "The absolute prefix for every single Comment Variables placeholder.";
+            readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR": "The singular character that separates segments (or subkeys) in Comment Variables keys and placeholders.";
             readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME": "The default file name considered at the project's root directory for the Comment Variables config.";
             readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#CONSTS#PUBLIC#PACKAGEJSONFILENAME": "Useful to watch in order to refresh the Comment Variables config for `libraries` every time the project's `package.json` is updated (but not when it's created or deleted).";
             readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#CONSTS#REGEXES#PUBLIC#CONFIGDATAKEY": "Ensures config `data` keys should only include lowercase letters (`Ll`), uppercase letters (`Lu`), other letters (`Lo`), dash punctuation (`Pd`), connector punctuation (`Pc`), numbers (`N`), and whitespaces (`s`).";
@@ -42,6 +42,10 @@ export declare const commentVariablesData: {
             readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESMUSTBESTRINGS": "LIBRARIES_RECORD_RECORDS_VALUES_NOT_STRINGS";
             readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED": "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED";
             readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#DYNAMIC#MISPLACED_LIBRARY_VARIATION": "MISPLACED_LIBRARY_VARIATION";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT": "$COMMENT";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#STRINGS#SUBKEYSEPARATOR": "#";
+            readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR": "The singular character that separates segments (or subkeys) in Comment Variables keys and placeholders.";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#WORDSANDPHRASES#PUBLIC#PHRASES#COMMENTVARIABLES": "Comment Variables";
             readonly "_COMVAR_CORE_READONLY#PUBLIC#RESOLVEDPUBLICDATA": "";
             readonly "_COMVAR_CORE_READONLY#PUBLIC#RESOLVECONFIGREADONLY": "";
             readonly "_COMVAR_CORE_READONLY#PUBLIC#CONFIGDATAKEYREGEX": "";
@@ -50,14 +54,14 @@ export declare const commentVariablesData: {
             readonly "_COMVAR_CORE_READONLY#PUBLIC#FLATTENEDCONFIGDATAKEYGLOBALREGEX": "";
             readonly "_COMVAR_CORE_READONLY#PUBLIC#FLATTENEDCONFIGDATAPLACEHOLDERLOCALREGEX": "";
             readonly "_COMVAR_CORE_READONLY#PUBLIC#FLATTENEDCONFIGDATAPLACEHOLDERGLOBALREGEX": "";
-            readonly "_COMVAR_CORE_READONLY#PUBLIC#_COMMENT": "";
-            readonly "_COMVAR_CORE_READONLY#PUBLIC#SUBKEYSEPARATOR": "";
             readonly "_COMVAR_CORE_READONLY#PUBLIC#DEFAULTCONFIGFILENAME": "";
             readonly "_COMVAR_CORE_READONLY#PUBLIC#PACKAGEJSONFILENAME": "";
+            readonly "_COMVAR_CORE_READONLY#PUBLIC#_COMMENT": "";
+            readonly "_COMVAR_CORE_READONLY#PUBLIC#SUBKEY_SEPARATOR": "";
         };
         readonly FR: {
-            readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#CONSTS#PUBLIC#_COMMENT": "Le préfixe absolu de tout et chaque substitut Comment Variables.";
-            readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR": "Le caractère singulier qui sépare les segments (ou sous-clés) de clés et substituts Comment Variables.";
+            readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#_COMMENT": "Le préfixe absolu de tout et chaque substitut Comment Variables.";
+            readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR": "Le caractère singulier qui sépare les segments (ou sous-clés) de clés et substituts Comment Variables.";
             readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#CONSTS#PUBLIC#DEFAULTCONFIGFILENAME": "Le nom de fichier considéré par défaut au dossier racine du projet pour la config de Comment Variables.";
             readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#CONSTS#PUBLIC#PACKAGEJSONFILENAME": "Particulièrement utile à surveiller afin de rafraîchir la config Comment Variables pour ses `libraries` à chaque fois que le `package.json` du projet est mis à jour (ignorant créations et suppressions).";
             readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#CONSTS#REGEXES#PUBLIC#CONFIGDATAKEY": "S'assure que les clés `data` de la config ne doivent inclure que des lettres minuscules (`Ll`), lettres majuscules (`Lu`), d'autres lettres (`Lo`), de la ponctuation tiret (`Pd`), ponctuation connecteur (`Pc`), des chiffres (`N`) et des caractères d'espacement (`s`).";
@@ -69,6 +73,8 @@ export declare const commentVariablesData: {
             readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#RESOLVECONFIGREADONLY": "Vérifie, valide et résout de façon initiale le chemin de la config pour en obtenir la config et en fournir les données de sa clé `libraries`.";
             readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#CONFIGPATH": "Le chemin absolu de la config qu'importe la manière dont il est fourni. Cela dit, Comment Variables requiert désormais par défaut un fichier `comments.config.js` au dossier racine du projet en cours, tant pour sa `@comvar/cli` que pour ses extensions pour VS Code.";
             readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#RESOLVECONFIGREADONLY": "La config et ses données `libraries`, ou leur absence pour ces dernières via `null`, dans un objet `{success: true}` à ses clés `config` et `libraries` respectivement, avec aussi `libraryVariationKeys_libraryVariationValues` : une version aplatie et non-nulle de `libraries` pour en faciliter l'usage. Inclut aussi le `code` et le `SourceCode` ESLint du fichier de config, avec les listes de ses fichiers JSON importés pour en observer les changements. En cas d'erreur, un objet `{success: false}` est retourné à la place de sorte que les erreurs puissent être réutilisées de façons adéquates dans l'outil ligne de commande et dans les extensions pour VS Code.";
+            readonly "_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR": "Le caractère singulier qui sépare les segments (ou sous-clés) de clés et substituts Comment Variables.";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#WORDSANDPHRASES#PUBLIC#PHRASES#COMMENTVARIABLES": "Comment Variables";
             readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGPATHSUPPOSEDTOBESTRING": "CONFIG_PATH_NOT_STRING";
             readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGPATHSUPPOSEDTOBEDOTJS": "CONFIG_PATH_NOT_DOT_JS";
             readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#INPUT#STATUSES#CONFIGPATHSUPPOSEDTOBEABSOLUTE": "CONFIG_PATH_NOT_ABSOLUTE";
@@ -87,6 +93,8 @@ export declare const commentVariablesData: {
             readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESMUSTBESTRINGS": "LIBRARIES_RECORD_RECORDS_VALUES_NOT_STRINGS";
             readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESVALUESCANNOTBEEMPTYTRIMMED": "LIBRARIES_RECORD_RECORDS_VALUES_EMPTY_TRIMMED";
             readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#DYNAMIC#MISPLACED_LIBRARY_VARIATION": "MISPLACED_LIBRARY_VARIATION";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#STRINGS#_COMMENT": "$COMMENT";
+            readonly "_COMVAR_CORE_READONLY#SHAREDVARIABLES#PUBLIC#STRINGS#SUBKEYSEPARATOR": "#";
             readonly "_COMVAR_CORE_READONLY#PUBLIC#RESOLVEDPUBLICDATA": "";
             readonly "_COMVAR_CORE_READONLY#PUBLIC#RESOLVECONFIGREADONLY": "";
             readonly "_COMVAR_CORE_READONLY#PUBLIC#CONFIGDATAKEYREGEX": "";
@@ -95,10 +103,10 @@ export declare const commentVariablesData: {
             readonly "_COMVAR_CORE_READONLY#PUBLIC#FLATTENEDCONFIGDATAKEYGLOBALREGEX": "";
             readonly "_COMVAR_CORE_READONLY#PUBLIC#FLATTENEDCONFIGDATAPLACEHOLDERLOCALREGEX": "";
             readonly "_COMVAR_CORE_READONLY#PUBLIC#FLATTENEDCONFIGDATAPLACEHOLDERGLOBALREGEX": "";
-            readonly "_COMVAR_CORE_READONLY#PUBLIC#_COMMENT": "";
-            readonly "_COMVAR_CORE_READONLY#PUBLIC#SUBKEYSEPARATOR": "";
             readonly "_COMVAR_CORE_READONLY#PUBLIC#DEFAULTCONFIGFILENAME": "";
             readonly "_COMVAR_CORE_READONLY#PUBLIC#PACKAGEJSONFILENAME": "";
+            readonly "_COMVAR_CORE_READONLY#PUBLIC#_COMMENT": "";
+            readonly "_COMVAR_CORE_READONLY#PUBLIC#SUBKEY_SEPARATOR": "";
         };
     };
 };
@@ -275,9 +283,9 @@ export declare const resolveConfigReadonly: (configPath: string) => Promise<{
 }>;
 
 /**
- * $COMMENT#_COMVAR_CORE_READONLY#TSDOC#SRC#LIB#CONSTS#PUBLIC#SUBKEYSEPARATOR
- * @public $COMMENT#_COMVAR_CORE_READONLY#PUBLIC#SUBKEYSEPARATOR
+ * $COMMENT#_COMVAR_CORE_READONLY#TSDOC#SRC#COMVAR#ITEMS#PUBLIC#SUBKEY_SEPARATOR
+ * @public $COMMENT#_COMVAR_CORE_READONLY#PUBLIC#SUBKEY_SEPARATOR
  */
-export declare const subkeySeparator = "#";
+export declare const SUBKEY_SEPARATOR: "#";
 
 export { }

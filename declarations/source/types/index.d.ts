@@ -1,7 +1,7 @@
-import { resolveConfigReadonly, $COMMENT, SUBKEY_SEPARATOR, DEFAULT_CONFIG_FILE_NAME, PACKAGE_JSON_FILE_NAME, configDataKeyRegex, configDataSubkeyRegex, flattenedConfigDataKeyLocalRegex, flattenedConfigDataKeyGlobalRegex, flattenedConfigDataPlaceholderLocalRegex, flattenedConfigDataPlaceholderGlobalRegex } from "../library/index.js";
-import { allStaticErrorMessages_errorStatuses } from "../constants/errors/index.js";
-import { configPreStaticErrorMessages, configPreStaticErrorStatuses } from "../constants/errors/input/index.js";
-import { librariesStaticErrorMessages, librariesStaticErrorStatuses } from "../constants/errors/config/index.js";
+import type { resolveConfigReadonly, $COMMENT, SUBKEY_SEPARATOR, DEFAULT_CONFIG_FILE_NAME, PACKAGE_JSON_FILE_NAME, configDataKeyRegex, configDataSubkeyRegex, flattenedConfigDataKeyLocalRegex, flattenedConfigDataKeyGlobalRegex, flattenedConfigDataPlaceholderLocalRegex, flattenedConfigDataPlaceholderGlobalRegex } from "../library/index.js";
+import type { allStaticErrorMessages_errorStatuses } from "../constants/errors/index.js";
+import type { configPreStaticErrorMessages, configPreStaticErrorStatuses } from "../constants/errors/input/index.js";
+import type { librariesStaticErrorMessages, librariesStaticErrorStatuses } from "../constants/errors/config/index.js";
 export type ResolveConfigReadonly = typeof resolveConfigReadonly;
 export type ResolveConfigReadonlyReturnType = ReturnType<typeof resolveConfigReadonly>;
 export type AllStaticErrorMessages_ErrorStatuses__Key = keyof typeof allStaticErrorMessages_errorStatuses;

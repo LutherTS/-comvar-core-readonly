@@ -279,7 +279,7 @@ export const enData = /** @type {const} */ ({
       },
     },
 
-    // tsDoc.src.consts.errors.messages
+    // errors.input.messages, errors.config.messages
     couldntPreZod:
       "could not pass pre-validation from zod" /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#COULDNTPREZOD / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#COULDNTPREZOD */,
     couldntZod:

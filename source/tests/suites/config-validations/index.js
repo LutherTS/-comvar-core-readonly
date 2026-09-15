@@ -5,7 +5,7 @@ import { describe, it } from "node:test";
 import assert from "node:assert";
 
 import {
-  // messages
+  // error config messages
   LIBRARIES_SHOULD_BE_RECORD_MESSAGE,
   LIBRARIES_MUST_NOT_BE_EMPTY_MESSAGE,
   LIBRARIES_MUST_SUB_KEY_MESSAGE,
@@ -14,7 +14,7 @@ import {
   LIBRARIES_MUST_KEY_MESSAGE,
   LIBRARIES_VALUES_MUST_BE_STRINGS_MESSAGE,
   LIBRARIES_VALUES_CANNOT_BE_EMPTY_TRIMMED_MESSAGE,
-  // dynamic
+  // error config statuses dynamic
   MISPLACED_LIBRARY_VARIATION,
   // function identifiers
   RESOLVE_CONFIG_READONLY_IDENTIFIER,

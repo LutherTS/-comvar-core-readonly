@@ -4,7 +4,7 @@ import path from "path";
 import { describe, it } from "node:test";
 
 import {
-  // messages
+  // error input messages
   CONFIG_MODULE_COULDNT_RESOLVE_MESSAGE,
   CONFIG_MUST_BE_OBJECT_MESSAGE,
   // function identifiers

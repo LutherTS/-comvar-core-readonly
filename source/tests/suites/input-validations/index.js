@@ -4,7 +4,7 @@ import path from "path";
 import { describe, it } from "node:test";
 
 import {
-  // messages
+  // error input messages
   CONFIG_PATH_SUPPOSED_TO_BE_STRING_MESSAGE,
   CONFIG_PATH_SUPPOSED_TO_BE_DOT_JS_MESSAGE,
   CONFIG_PATH_SUPPOSED_TO_BE_ABSOLUTE_MESSAGE,

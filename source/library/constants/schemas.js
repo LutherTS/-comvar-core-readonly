@@ -1,9 +1,9 @@
 import * as z from "zod";
 
 import {
-  // input
+  // error input messages
   CONFIG_MUST_BE_OBJECT_MESSAGE,
-  // config
+  // error config messages
   LIBRARIES_SHOULD_BE_RECORD_MESSAGE,
   LIBRARIES_MUST_NOT_BE_EMPTY_MESSAGE,
   LIBRARIES_MUST_SUB_KEY_MESSAGE,

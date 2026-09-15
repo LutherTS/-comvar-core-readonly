@@ -12,12 +12,6 @@ export {
   PACKAGE_JSON_FILE_NAME,
 } from "../comment-variables/items.js";
 
-// export {
-//   // $COMMENT,
-//   // subkeySeparator,
-//   // defaultConfigFileName,
-//   // packageJsonFileName,
-// } from "./constants/index.js";
 export {
   configDataKeyRegex,
   configDataSubkeyRegex,

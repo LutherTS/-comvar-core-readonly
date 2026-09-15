@@ -7,9 +7,9 @@ import {
 } from "@lutherts/error-handling";
 
 import {
-  // messages
+  // error input messages
   CONFIG_COULDNT_PRE_ZOD_MESSAGE,
-  // statuses
+  // error input statuses
   CONFIG_COULDNT_PRE_ZOD_STATUS,
 } from "../../comment-variables/items.js";
 

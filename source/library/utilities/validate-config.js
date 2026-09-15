@@ -9,11 +9,11 @@ import {
 } from "@lutherts/error-handling";
 
 import {
-  // messages
+  // error config messages
   LIBRARIES_COULDNT_ZOD_MESSAGE,
-  // statuses
+  // error config statuses
   LIBRARIES_COULDNT_ZOD_STATUS,
-  // dynamic
+  // error config statuses dynamic
   MISPLACED_LIBRARY_VARIATION,
   // strings
   SUBKEY_SEPARATOR,

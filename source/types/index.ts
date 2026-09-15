@@ -1,4 +1,4 @@
-import {
+import type {
   resolveConfigReadonly,
   $COMMENT,
   SUBKEY_SEPARATOR,
@@ -12,12 +12,12 @@ import {
   flattenedConfigDataPlaceholderGlobalRegex,
 } from "../library/index.js";
 
-import { allStaticErrorMessages_errorStatuses } from "../constants/errors/index.js";
-import {
+import type { allStaticErrorMessages_errorStatuses } from "../constants/errors/index.js";
+import type {
   configPreStaticErrorMessages,
   configPreStaticErrorStatuses,
 } from "../constants/errors/input/index.js";
-import {
+import type {
   librariesStaticErrorMessages,
   librariesStaticErrorStatuses,
 } from "../constants/errors/config/index.js";

@@ -67,8 +67,8 @@ export const LIBRARIES_SHOULD_BE_RECORD_MESSAGE =
   errorConfigMessages.librariesShouldBeRecord.value;
 export const LIBRARIES_MUST_NOT_BE_EMPTY_MESSAGE =
   errorConfigMessages.librariesMustNotBeEmpty.value;
-export const LIBRARIES_MUST_SUB_KEY_MESSAGE =
-  errorConfigMessages.librariesMustSubKey.value;
+export const LIBRARIES_MUST_SUBKEY_MESSAGE =
+  errorConfigMessages.librariesMustSubkey.value;
 export const LIBRARIES_RECORD_MUST_BE_RECORDS_MESSAGE =
   errorConfigMessages.librariesRecordMustBeRecords.value;
 export const LIBRARIES_RECORDS_MUST_NOT_BE_EMPTY_MESSAGE =
@@ -91,9 +91,9 @@ export const LIBRARIES_SHOULD_BE_RECORD_STATUS =
 /** $COMMENT#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_MUST_NOT_BE_EMPTY_STATUS */
 export const LIBRARIES_MUST_NOT_BE_EMPTY_STATUS =
   errorConfigStatuses.librariesMustNotBeEmpty.value;
-/** $COMMENT#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_MUST_SUB_KEY_STATUS */
-export const LIBRARIES_MUST_SUB_KEY_STATUS =
-  errorConfigStatuses.librariesMustSubKey.value;
+/** $COMMENT#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_MUST_SUBKEY_STATUS */
+export const LIBRARIES_MUST_SUBKEY_STATUS =
+  errorConfigStatuses.librariesMustSubkey.value;
 /** $COMMENT#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_RECORD_MUST_BE_RECORDS_STATUS */
 export const LIBRARIES_RECORD_MUST_BE_RECORDS_STATUS =
   errorConfigStatuses.librariesRecordMustBeRecords.value;

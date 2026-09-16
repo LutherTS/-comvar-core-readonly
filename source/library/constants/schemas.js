@@ -6,7 +6,7 @@ import {
   // error config messages
   LIBRARIES_SHOULD_BE_RECORD_MESSAGE,
   LIBRARIES_MUST_NOT_BE_EMPTY_MESSAGE,
-  LIBRARIES_MUST_SUB_KEY_MESSAGE,
+  LIBRARIES_MUST_SUBKEY_MESSAGE,
   LIBRARIES_RECORD_MUST_BE_RECORDS_MESSAGE,
   LIBRARIES_RECORDS_MUST_NOT_BE_EMPTY_MESSAGE,
   LIBRARIES_MUST_KEY_MESSAGE,
@@ -92,7 +92,7 @@ export const ConfigLibrariesSchema = z
     for (const key of topLevelRecordKeys) {
       if (!configDataSubkeyRegex.test(key)) {
         context.issues.push({
-          message: LIBRARIES_MUST_SUB_KEY_MESSAGE,
+          message: LIBRARIES_MUST_SUBKEY_MESSAGE,
           input: context.value,
         });
       }

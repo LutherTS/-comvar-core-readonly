@@ -49,8 +49,8 @@ export const resolvedConfigData = /** @type {const} */ ({
               "key": "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_MUST_NOT_BE_EMPTY_STATUS",
               "value": "\"The config `libraries` key's record must not be empty.\""
             },
-            "LIBRARIES_MUST_SUB_KEY_STATUS": {
-              "key": "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_MUST_SUB_KEY_STATUS",
+            "LIBRARIES_MUST_SUBKEY_STATUS": {
+              "key": "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_MUST_SUBKEY_STATUS",
               "value": "\"The config `libraries` key's record has one or more keys that do not conform with the Comment Variables subkey (`COMMENTVARIABLES_SUBKEY`) format. This cannot happen when using a `libraryKey` obtained from a conform external library's resolved public Comment Variables data.\""
             },
             "LIBRARIES_RECORD_MUST_BE_RECORDS_STATUS": {
@@ -296,7 +296,7 @@ export const resolvedConfigData = /** @type {const} */ ({
                 "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTNOTBEEMPTY",
                 "value": "The config `libraries` key's record must not be empty."
               },
-              "librariesMustSubKey": {
+              "librariesMustSubkey": {
                 "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTSUBKEY",
                 "value": "The config `libraries` key's record has one or more keys that do not conform with the Comment Variables subkey (`COMMENTVARIABLES_SUBKEY`) format. This cannot happen when using a `libraryKey` obtained from a conform external library's resolved public Comment Variables data."
               },
@@ -334,7 +334,7 @@ export const resolvedConfigData = /** @type {const} */ ({
                 "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTNOTBEEMPTY",
                 "value": "LIBRARIES_EMPTY"
               },
-              "librariesMustSubKey": {
+              "librariesMustSubkey": {
                 "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTSUBKEY",
                 "value": "LIBRARIES_NOT_SUBKEY_CONFORM"
               },
@@ -584,7 +584,7 @@ export const resolvedConfigData = /** @type {const} */ ({
                 "key": "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTNOTBEEMPTY",
                 "value": "LIBRARIES_EMPTY"
               },
-              "librariesMustSubKey": {
+              "librariesMustSubkey": {
                 "key": "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTSUBKEY",
                 "value": "LIBRARIES_NOT_SUBKEY_CONFORM"
               },

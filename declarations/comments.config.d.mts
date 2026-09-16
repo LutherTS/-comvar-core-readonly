@@ -48,8 +48,8 @@ export declare const resolvedConfigData: {
                             readonly key: "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_MUST_NOT_BE_EMPTY_STATUS";
                             readonly value: "\"The config `libraries` key's record must not be empty.\"";
                         };
-                        readonly LIBRARIES_MUST_SUB_KEY_STATUS: {
-                            readonly key: "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_MUST_SUB_KEY_STATUS";
+                        readonly LIBRARIES_MUST_SUBKEY_STATUS: {
+                            readonly key: "EN#TSDOC#SRC#COMVAR#ITEMS#LIBRARIES_MUST_SUBKEY_STATUS";
                             readonly value: "\"The config `libraries` key's record has one or more keys that do not conform with the Comment Variables subkey (`COMMENTVARIABLES_SUBKEY`) format. This cannot happen when using a `libraryKey` obtained from a conform external library's resolved public Comment Variables data.\"";
                         };
                         readonly LIBRARIES_RECORD_MUST_BE_RECORDS_STATUS: {
@@ -295,7 +295,7 @@ export declare const resolvedConfigData: {
                                 readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTNOTBEEMPTY";
                                 readonly value: "The config `libraries` key's record must not be empty.";
                             };
-                            readonly librariesMustSubKey: {
+                            readonly librariesMustSubkey: {
                                 readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTSUBKEY";
                                 readonly value: "The config `libraries` key's record has one or more keys that do not conform with the Comment Variables subkey (`COMMENTVARIABLES_SUBKEY`) format. This cannot happen when using a `libraryKey` obtained from a conform external library's resolved public Comment Variables data.";
                             };
@@ -333,7 +333,7 @@ export declare const resolvedConfigData: {
                                 readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTNOTBEEMPTY";
                                 readonly value: "LIBRARIES_EMPTY";
                             };
-                            readonly librariesMustSubKey: {
+                            readonly librariesMustSubkey: {
                                 readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTSUBKEY";
                                 readonly value: "LIBRARIES_NOT_SUBKEY_CONFORM";
                             };
@@ -583,7 +583,7 @@ export declare const resolvedConfigData: {
                                 readonly key: "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTNOTBEEMPTY";
                                 readonly value: "LIBRARIES_EMPTY";
                             };
-                            readonly librariesMustSubKey: {
+                            readonly librariesMustSubkey: {
                                 readonly key: "EN#SHAREDVARIABLES#PUBLIC#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTSUBKEY";
                                 readonly value: "LIBRARIES_NOT_SUBKEY_CONFORM";
                             };

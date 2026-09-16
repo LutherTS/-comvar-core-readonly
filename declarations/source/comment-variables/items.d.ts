@@ -17,7 +17,7 @@ export declare const CONFIG_MUST_BE_OBJECT_STATUS: "CONFIG_NOT_OBJECT";
 export declare const LIBRARIES_COULDNT_ZOD_MESSAGE: "The config's `libraries` key's value could not pass validation from zod.";
 export declare const LIBRARIES_SHOULD_BE_RECORD_MESSAGE: "The config `libraries` key's value, if provided, should only be a record (representing library keys paired with their selected variations).";
 export declare const LIBRARIES_MUST_NOT_BE_EMPTY_MESSAGE: "The config `libraries` key's record must not be empty.";
-export declare const LIBRARIES_MUST_SUB_KEY_MESSAGE: "The config `libraries` key's record has one or more keys that do not conform with the Comment Variables subkey (`COMMENTVARIABLES_SUBKEY`) format. This cannot happen when using a `libraryKey` obtained from a conform external library's resolved public Comment Variables data.";
+export declare const LIBRARIES_MUST_SUBKEY_MESSAGE: "The config `libraries` key's record has one or more keys that do not conform with the Comment Variables subkey (`COMMENTVARIABLES_SUBKEY`) format. This cannot happen when using a `libraryKey` obtained from a conform external library's resolved public Comment Variables data.";
 export declare const LIBRARIES_RECORD_MUST_BE_RECORDS_MESSAGE: "The config `libraries` key's record's values must only be records as well (representing Comment Variables keys from external libraries paired with their actual values).";
 export declare const LIBRARIES_RECORDS_MUST_NOT_BE_EMPTY_MESSAGE: "The config `libraries` key's record's records must not be empty.";
 export declare const LIBRARIES_MUST_KEY_MESSAGE: "The config `libraries` key's record's records' keys include one or more keys that do not conform with the Comment Variables key (`COMMENTVARIABLES#KEY`) format. This cannot happen when using a library variation `libraryVariations.<normalizedVariant>` obtained from a conform external library's resolved public Comment Variables data.";
@@ -26,7 +26,7 @@ export declare const LIBRARIES_VALUES_CANNOT_BE_EMPTY_TRIMMED_MESSAGE: "The conf
 export declare const LIBRARIES_COULDNT_ZOD_STATUS: "LIBRARIES_INVALID";
 export declare const LIBRARIES_SHOULD_BE_RECORD_STATUS: "LIBRARIES_NOT_RECORD";
 export declare const LIBRARIES_MUST_NOT_BE_EMPTY_STATUS: "LIBRARIES_EMPTY";
-export declare const LIBRARIES_MUST_SUB_KEY_STATUS: "LIBRARIES_NOT_SUBKEY_CONFORM";
+export declare const LIBRARIES_MUST_SUBKEY_STATUS: "LIBRARIES_NOT_SUBKEY_CONFORM";
 export declare const LIBRARIES_RECORD_MUST_BE_RECORDS_STATUS: "LIBRARIES_RECORD_NOT_RECORDS";
 export declare const LIBRARIES_RECORDS_MUST_NOT_BE_EMPTY_STATUS: "LIBRARIES_RECORDS_EMPTY";
 export declare const LIBRARIES_MUST_KEY_STATUS: "LIBRARIES_NOT_KEY_CONFORM";

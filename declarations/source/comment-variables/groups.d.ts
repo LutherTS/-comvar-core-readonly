@@ -79,7 +79,7 @@ export declare const errorConfigMessages: {
         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTNOTBEEMPTY";
         readonly value: "The config `libraries` key's record must not be empty.";
     };
-    readonly librariesMustSubKey: {
+    readonly librariesMustSubkey: {
         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#MESSAGES#LIBRARIESMUSTSUBKEY";
         readonly value: "The config `libraries` key's record has one or more keys that do not conform with the Comment Variables subkey (`COMMENTVARIABLES_SUBKEY`) format. This cannot happen when using a `libraryKey` obtained from a conform external library's resolved public Comment Variables data.";
     };
@@ -117,7 +117,7 @@ export declare const errorConfigStatuses: {
         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTNOTBEEMPTY";
         readonly value: "LIBRARIES_EMPTY";
     };
-    readonly librariesMustSubKey: {
+    readonly librariesMustSubkey: {
         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#CONFIG#STATUSES#LIBRARIESMUSTSUBKEY";
         readonly value: "LIBRARIES_NOT_SUBKEY_CONFORM";
     };

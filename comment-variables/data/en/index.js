@@ -132,6 +132,7 @@ export const enData = /** @type {const} */ ({
       },
     },
   },
+
   composedVariablesExclusives: {
     words: {},
     phrases: {},

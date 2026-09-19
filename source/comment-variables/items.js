@@ -142,7 +142,7 @@ export const DEFAULT_CONFIG_FILE_NAME = strings.defaultConfigFileName.value;
  */
 export const PACKAGE_JSON_FILE_NAME = strings.packageJsonFileName.value;
 
-// string identifiers
+/* string identifiers */
 
 export const $COMMENT_IDENTIFIER = stringIdentifiers._COMMENT.value;
 export const SUBKEY_SEPARATOR_IDENTIFIER =
@@ -152,7 +152,7 @@ export const DEFAULT_CONFIG_FILE_NAME_IDENTIFIER =
 export const PACKAGE_JSON_FILE_NAME_IDENTIFIER =
   stringIdentifiers.packageJsonFileName.value;
 
-// regex identifiers
+/* regex identifiers */
 
 export const CONFIG_DATA_KEY_REGEX_IDENTIFIER =
   regexIdentifiers.configDataKeyRegex.value;

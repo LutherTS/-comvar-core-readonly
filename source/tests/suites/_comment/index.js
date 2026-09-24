@@ -16,8 +16,8 @@ export const $COMMENT__Suite = (/** @type {$COMMENT__Type} */ $COMMENT) => {
   describe($COMMENT_IDENTIFIER, () => {
     // initial tests
     it(`should be a string`, () => {
-      const $COMMENTType = typeof $COMMENT;
-      assert.strictEqual($COMMENTType, "string");
+      const $COMMENT__Type = typeof $COMMENT;
+      assert.strictEqual($COMMENT__Type, "string");
     });
   });
 };

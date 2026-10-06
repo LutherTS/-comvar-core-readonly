@@ -12,12 +12,12 @@ import {
 } from "../../../comment-variables/items.js";
 
 /**
- * @typedef {import("../../../types/index.ts").ConfigDataKeyRegex} ConfigDataKeyRegex
- * @typedef {import("../../../types/index.ts").ConfigDataSubkeyRegex} ConfigDataSubkeyRegex
- * @typedef {import("../../../types/index.ts").FlattenedConfigDataKeyLocalRegex} FlattenedConfigDataKeyLocalRegex
- * @typedef {import("../../../types/index.ts").FlattenedConfigDataKeyGlobalRegex} FlattenedConfigDataKeyGlobalRegex
- * @typedef {import("../../../types/index.ts").FlattenedConfigDataPlaceholderLocalRegex} FlattenedConfigDataPlaceholderLocalRegex
- * @typedef {import("../../../types/index.ts").FlattenedConfigDataPlaceholderGlobalRegex} FlattenedConfigDataPlaceholderGlobalRegex
+ * @typedef {import("../../../types/index.ts").ConfigDataKeyRegexType} ConfigDataKeyRegex
+ * @typedef {import("../../../types/index.ts").ConfigDataSubkeyRegexType} ConfigDataSubkeyRegex
+ * @typedef {import("../../../types/index.ts").FlattenedConfigDataKeyLocalRegexType} FlattenedConfigDataKeyLocalRegex
+ * @typedef {import("../../../types/index.ts").FlattenedConfigDataKeyGlobalRegexType} FlattenedConfigDataKeyGlobalRegex
+ * @typedef {import("../../../types/index.ts").FlattenedConfigDataPlaceholderLocalRegexType} FlattenedConfigDataPlaceholderLocalRegex
+ * @typedef {import("../../../types/index.ts").FlattenedConfigDataPlaceholderGlobalRegexType} FlattenedConfigDataPlaceholderGlobalRegex
  */
 
 /* regexSuites */

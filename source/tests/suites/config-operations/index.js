@@ -13,7 +13,7 @@ import {
 } from "../../../comment-variables/items.js";
 
 /**
- * @typedef {import("../../../types/index.ts").ResolveConfigReadonly} ResolveConfigReadonly
+ * @typedef {import("../../../types/index.ts").ResolveConfigReadonlyType} ResolveConfigReadonly
  */
 
 /* configOperationsSuite */

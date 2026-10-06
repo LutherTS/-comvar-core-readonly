@@ -22,7 +22,7 @@ import type {
   librariesStaticErrorStatuses,
 } from "../constants/errors/config/index.js";
 
-export type ResolveConfigReadonly = typeof resolveConfigReadonly;
+export type ResolveConfigReadonlyType = typeof resolveConfigReadonly;
 
 export type ResolveConfigReadonlyReturnType = ReturnType<
   typeof resolveConfigReadonly
@@ -51,20 +51,20 @@ export type DefaultConfigFileName = typeof DEFAULT_CONFIG_FILE_NAME;
 
 export type PackageJsonFileName = typeof PACKAGE_JSON_FILE_NAME;
 
-export type ConfigDataKeyRegex = typeof configDataKeyRegex;
+export type ConfigDataKeyRegexType = typeof configDataKeyRegex;
 
-export type ConfigDataSubkeyRegex = typeof configDataSubkeyRegex;
+export type ConfigDataSubkeyRegexType = typeof configDataSubkeyRegex;
 
-export type FlattenedConfigDataKeyLocalRegex =
+export type FlattenedConfigDataKeyLocalRegexType =
   typeof flattenedConfigDataKeyLocalRegex;
 
-export type FlattenedConfigDataKeyGlobalRegex =
+export type FlattenedConfigDataKeyGlobalRegexType =
   typeof flattenedConfigDataKeyGlobalRegex;
 
-export type FlattenedConfigDataPlaceholderLocalRegex =
+export type FlattenedConfigDataPlaceholderLocalRegexType =
   typeof flattenedConfigDataPlaceholderLocalRegex;
 
-export type FlattenedConfigDataPlaceholderGlobalRegex =
+export type FlattenedConfigDataPlaceholderGlobalRegexType =
   typeof flattenedConfigDataPlaceholderGlobalRegex;
 
 export type ConfigModule = {

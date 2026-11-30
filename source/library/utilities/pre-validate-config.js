@@ -72,7 +72,7 @@ export const preValidateConfig = (/** @type {ConfigModule} */ configModule) => {
   const { code } = configModule;
 
   return /** @type {const} */ ({
-    config,
+    config: /** @type {Record<string, unknown>} */ (config.default ?? config), // because some config, notable in Next.js, may be imported in some kind of CJS, which accesses it's data at a default property
     code,
     ...successTrue,
   });

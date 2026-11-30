@@ -89,8 +89,8 @@ export const validateInput = async (/** @type {string} */ configPath) => {
     const importFreshResults = await importFresh(configPath);
     configModule.default = importFreshResults.default;
     configModule.code = fs.readFileSync(configPath, "utf8");
-    // oxlint-disable-next-line eslint/no-unused-vars
-  } catch (_error) {
+  } catch (error) {
+    console.error(error); // There may be interop issues when importing CommonJS files, which happened to me with libraryVariables. But the truth is, library variables should preferably be provided via JSON. Importing via JS literally results in importing and resolving entire packages just to get that data.
     return makeSuccessFalseTypeError(
       `ERROR. ${CONFIG_MODULE_COULDNT_RESOLVE_MESSAGE}`,
       inputStaticErrorMessages_errorStatuses[
